@@ -1,0 +1,11 @@
+$ sysml-render <all 96 example files> --gv "CauseAndEffectExample" --gv "MedicalDeviceFailure" --iv "MedicalDeviceFailure::medicalDevice" --out "rendered/Cause and Effect Examples" --format drawio,svg,png --check --quiet
+
+gv_CauseAndEffectExample: 13 top-level nodes, 4 edges, layout ok, repeatable → gv_CauseAndEffectExample.svg, gv_CauseAndEffectExample.png, gv_CauseAndEffectExample.drawio
+gv_MedicalDeviceFailure: 1 top-level nodes, 0 edges, layout ok, repeatable → gv_MedicalDeviceFailure.svg, gv_MedicalDeviceFailure.png, gv_MedicalDeviceFailure.drawio
+iv_MedicalDeviceFailure_medicalDevice: 1 top-level nodes, 0 edges, layout ok, repeatable → iv_MedicalDeviceFailure_medicalDevice.svg, iv_MedicalDeviceFailure_medicalDevice.png, iv_MedicalDeviceFailure_medicalDevice.drawio
+note: --check covers layout geometry and repeatability only; it does not confirm that every model element or relationship is drawn. Compare the diagrams with the model.
+
+--- stderr ---
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Cause and Effect Examples/MedicalDeviceFailure.sysml:16: connector '<anon>' has fewer than two ends; skipped
+
+exit 0

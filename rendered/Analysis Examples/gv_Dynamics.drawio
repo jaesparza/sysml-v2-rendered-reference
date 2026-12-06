@@ -1,0 +1,82 @@
+<mxfile host="sysml-v2-render" agent="sysml-v2-render" version="24.7.17" compressed="false">
+  <diagram id="Dynamics" name="Dynamics">
+    <mxGraphModel dx="0" dy="0" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="690" pageHeight="840" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="frame" value="&lt;b&gt;gv [package] Dynamics&lt;/b&gt;" style="shape=umlFrame;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=4;width=156;height=26;fillColor=none;strokeColor=#000000;fontSize=12;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="0" y="0" width="663" height="816" as="geometry"/>
+        </mxCell>
+        <mxCell id="Dynamics-Power" value="«calc def»&lt;br&gt;&lt;b&gt;Power&lt;/b&gt;" style="rounded=0;arcSize=14;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="634" width="145" height="154" as="geometry"/>
+        </mxCell>
+        <mxCell id="Dynamics-Power--items-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="Dynamics-Power" connectable="0">
+          <mxGeometry x="0" y="47" width="145" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="Dynamics-Power--items" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;items&lt;/div&gt;&lt;div&gt;in whlpwr : PowerValue&lt;/div&gt;&lt;div&gt;in Cd : Real&lt;/div&gt;&lt;div&gt;in Cf : Real&lt;/div&gt;&lt;div&gt;in tm : MassValue&lt;/div&gt;&lt;div&gt;in v : SpeedValue&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="Dynamics-Power" connectable="0">
+          <mxGeometry x="0" y="49" width="145" height="105" as="geometry"/>
+        </mxCell>
+        <mxCell id="Dynamics-Acceleration" value="«calc def»&lt;br&gt;&lt;b&gt;Acceleration&lt;/b&gt;" style="rounded=0;arcSize=17;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="197" y="634" width="120" height="122" as="geometry"/>
+        </mxCell>
+        <mxCell id="Dynamics-Acceleration--items-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="Dynamics-Acceleration" connectable="0">
+          <mxGeometry x="0" y="47" width="120" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="Dynamics-Acceleration--items" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;items&lt;/div&gt;&lt;div&gt;in dt : TimeValue&lt;/div&gt;&lt;div&gt;in tm : MassValue&lt;/div&gt;&lt;div&gt;in tp : PowerValue&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="Dynamics-Acceleration" connectable="0">
+          <mxGeometry x="0" y="49" width="120" height="73" as="geometry"/>
+        </mxCell>
+        <mxCell id="Dynamics-Velocity" value="«calc def»&lt;br&gt;&lt;b&gt;Velocity&lt;/b&gt;" style="rounded=0;arcSize=16;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="341" y="634" width="147" height="122" as="geometry"/>
+        </mxCell>
+        <mxCell id="Dynamics-Velocity--items-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="Dynamics-Velocity" connectable="0">
+          <mxGeometry x="0" y="47" width="147" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="Dynamics-Velocity--items" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;items&lt;/div&gt;&lt;div&gt;in dt : TimeValue&lt;/div&gt;&lt;div&gt;in v0 : SpeedValue&lt;/div&gt;&lt;div&gt;in a : AccelerationValue&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="Dynamics-Velocity" connectable="0">
+          <mxGeometry x="0" y="49" width="147" height="73" as="geometry"/>
+        </mxCell>
+        <mxCell id="Dynamics-Position" value="«calc def»&lt;br&gt;&lt;b&gt;Position&lt;/b&gt;" style="rounded=0;arcSize=16;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="512" y="634" width="123" height="122" as="geometry"/>
+        </mxCell>
+        <mxCell id="Dynamics-Position--items-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="Dynamics-Position" connectable="0">
+          <mxGeometry x="0" y="47" width="123" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="Dynamics-Position--items" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;items&lt;/div&gt;&lt;div&gt;in dt : TimeValue&lt;/div&gt;&lt;div&gt;in x0 : LengthValue&lt;/div&gt;&lt;div&gt;in v : SpeedValue&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="Dynamics-Position" connectable="0">
+          <mxGeometry x="0" y="49" width="123" height="73" as="geometry"/>
+        </mxCell>
+        <mxCell id="Dynamics-StraightLineVehicleDynamics" value="«action def»&lt;br&gt;&lt;b&gt;StraightLineVehicleDynamics&lt;/b&gt;" style="rounded=0;arcSize=11;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="131" y="54" width="186" height="234" as="geometry"/>
+        </mxCell>
+        <mxCell id="Dynamics-StraightLineVehicleDynamics--attributes-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="Dynamics-StraightLineVehicleDynamics" connectable="0">
+          <mxGeometry x="0" y="47" width="186" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="Dynamics-StraightLineVehicleDynamics--attributes" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;attributes&lt;/div&gt;&lt;div&gt;in dt : TimeValue&lt;/div&gt;&lt;div&gt;in whlpwr : PowerValue&lt;/div&gt;&lt;div&gt;in Cd : Real&lt;/div&gt;&lt;div&gt;in Cf : Real&lt;/div&gt;&lt;div&gt;in tm : MassValue&lt;/div&gt;&lt;div&gt;in v_in : SpeedValue&lt;/div&gt;&lt;div&gt;in x_in : LengthValue&lt;/div&gt;&lt;div&gt;out a_out : AccelerationValue&lt;/div&gt;&lt;div&gt;out v_out : SpeedValue&lt;/div&gt;&lt;div&gt;out x_out : LengthValue&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="Dynamics-StraightLineVehicleDynamics" connectable="0">
+          <mxGeometry x="0" y="49" width="186" height="185" as="geometry"/>
+        </mxCell>
+        <mxCell id="Dynamics-dyn1" value="«action»&lt;br&gt;&lt;b&gt;dyn1 : StraightLineVehicleDynamics&lt;/b&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="348" width="336" height="250" as="geometry"/>
+        </mxCell>
+        <mxCell id="Dynamics-dyn1--attributes-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="Dynamics-dyn1" connectable="0">
+          <mxGeometry x="0" y="47" width="336" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="Dynamics-dyn1--attributes" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;attributes&lt;/div&gt;&lt;div&gt;in dt : TimeValue&lt;/div&gt;&lt;div&gt;in whlpwr : PowerValue&lt;/div&gt;&lt;div&gt;in Cd : Real&lt;/div&gt;&lt;div&gt;in Cf : Real&lt;/div&gt;&lt;div&gt;in tm : MassValue&lt;/div&gt;&lt;div&gt;in v_in : SpeedValue&lt;/div&gt;&lt;div&gt;in x_in : LengthValue&lt;/div&gt;&lt;div&gt;tp : PowerValue = Power (whlpwr, Cd, Cf, tm, v_in)&lt;/div&gt;&lt;div&gt;out :&amp;gt;&amp;gt; a_out : AccelerationValue = Acceleration (dt, tm, tp)&lt;/div&gt;&lt;div&gt;out :&amp;gt;&amp;gt; v_out : SpeedValue = Velocity (dt, v_in, a_out)&lt;/div&gt;&lt;div&gt;out :&amp;gt;&amp;gt; x_out : LengthValue = Position (dt, x_in, v_in)&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="Dynamics-dyn1" connectable="0">
+          <mxGeometry x="0" y="49" width="336" height="201" as="geometry"/>
+        </mxCell>
+        <mxCell id="Dynamics-dyn2" value="«action»&lt;br&gt;&lt;b&gt;dyn2 : StraightLineVehicleDynamics&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="404" y="348" width="224" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="typing-Dynamics-dyn1-Dynamics-StraightLineVehicleDynamics" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;dashed=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.3495;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="Dynamics-dyn1" target="Dynamics-StraightLineVehicleDynamics">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="typing-Dynamics-dyn2-Dynamics-StraightLineVehicleDynamics" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;dashed=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.6505;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="Dynamics-dyn2" target="Dynamics-StraightLineVehicleDynamics">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="516" y="318"/>
+              <mxPoint x="252" y="318"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

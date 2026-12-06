@@ -1,0 +1,193 @@
+<mxfile host="sysml-v2-render" agent="sysml-v2-render" version="24.7.17" compressed="false">
+  <diagram id="ConstraintTest" name="ConstraintTest">
+    <mxGraphModel dx="0" dy="0" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1160" pageHeight="740" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="frame" value="&lt;b&gt;gv [package] ConstraintTest&lt;/b&gt;" style="shape=umlFrame;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=4;width=183;height=26;fillColor=none;strokeColor=#000000;fontSize=12;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="0" y="0" width="1134" height="717" as="geometry"/>
+        </mxCell>
+        <mxCell id="ConstraintTest-MassAnalysis" value="«constraint def»&lt;br&gt;&lt;b&gt;MassAnalysis&lt;/b&gt;" style="rounded=0;arcSize=19;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="583" width="219" height="106" as="geometry"/>
+        </mxCell>
+        <mxCell id="ConstraintTest-MassAnalysis--attributes-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="ConstraintTest-MassAnalysis" connectable="0">
+          <mxGeometry x="0" y="47" width="219" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="ConstraintTest-MassAnalysis--attributes" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;attributes&lt;/div&gt;&lt;div&gt;totalMass : MassValue&lt;/div&gt;&lt;div&gt;componentMasses : MassValue [0..*]&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="ConstraintTest-MassAnalysis" connectable="0">
+          <mxGeometry x="0" y="49" width="219" height="57" as="geometry"/>
+        </mxCell>
+        <mxCell id="ConstraintTest-Component" value="«part def»&lt;br&gt;&lt;b&gt;Component&lt;/b&gt;" style="rounded=0;arcSize=22;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="318" width="328" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="ConstraintTest-Component--attributes-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="ConstraintTest-Component" connectable="0">
+          <mxGeometry x="0" y="47" width="328" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="ConstraintTest-Component--attributes" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;attributes&lt;/div&gt;&lt;div&gt;mass : MassValue&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="ConstraintTest-Component" connectable="0">
+          <mxGeometry x="0" y="49" width="328" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="ConstraintTest-vehicle" value="«part»&lt;br&gt;&lt;b&gt;vehicle : Component&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="422" y="113" width="136" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="ConstraintTest-vehicle1a" value="«part»&lt;br&gt;&lt;b&gt;vehicle1a&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="186" y="500" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="ConstraintTest-vehicle1b" value="«part»&lt;br&gt;&lt;b&gt;vehicle1b&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="346" y="500" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="ConstraintTest-MassAnalysis2" value="«constraint def»&lt;br&gt;&lt;b&gt;MassAnalysis2&lt;/b&gt;" style="rounded=0;arcSize=19;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="271" y="583" width="231" height="106" as="geometry"/>
+        </mxCell>
+        <mxCell id="ConstraintTest-MassAnalysis2--items-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="ConstraintTest-MassAnalysis2" connectable="0">
+          <mxGeometry x="0" y="47" width="231" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="ConstraintTest-MassAnalysis2--items" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;items&lt;/div&gt;&lt;div&gt;in totalMass : MassValue&lt;/div&gt;&lt;div&gt;in componentMasses : MassValue [0..*]&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="ConstraintTest-MassAnalysis2" connectable="0">
+          <mxGeometry x="0" y="49" width="231" height="57" as="geometry"/>
+        </mxCell>
+        <mxCell id="ConstraintTest-vehicle2a" value="«part»&lt;br&gt;&lt;b&gt;vehicle2a&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="506" y="500" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="ConstraintTest-vehicle2b" value="«part»&lt;br&gt;&lt;b&gt;vehicle2b&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="666" y="500" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="ConstraintTest-MassAnalysis3" value="«constraint def»&lt;br&gt;&lt;b&gt;MassAnalysis3&lt;/b&gt;" style="rounded=0;arcSize=19;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="874" y="54" width="231" height="106" as="geometry"/>
+        </mxCell>
+        <mxCell id="ConstraintTest-MassAnalysis3--items-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="ConstraintTest-MassAnalysis3" connectable="0">
+          <mxGeometry x="0" y="47" width="231" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="ConstraintTest-MassAnalysis3--items" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;items&lt;/div&gt;&lt;div&gt;in totalMass : MassValue&lt;/div&gt;&lt;div&gt;in componentMasses : MassValue [0..*]&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="ConstraintTest-MassAnalysis3" connectable="0">
+          <mxGeometry x="0" y="49" width="231" height="57" as="geometry"/>
+        </mxCell>
+        <mxCell id="ConstraintTest-massAnalysis3" value="«constraint»&lt;br&gt;&lt;b&gt;massAnalysis3 : MassAnalysis3&lt;/b&gt;" style="rounded=1;arcSize=19;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="874" y="302" width="231" height="106" as="geometry"/>
+        </mxCell>
+        <mxCell id="ConstraintTest-massAnalysis3--items-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="ConstraintTest-massAnalysis3" connectable="0">
+          <mxGeometry x="0" y="47" width="231" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="ConstraintTest-massAnalysis3--items" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;items&lt;/div&gt;&lt;div&gt;in totalMass : MassValue&lt;/div&gt;&lt;div&gt;in componentMasses : MassValue [0..*]&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="ConstraintTest-massAnalysis3" connectable="0">
+          <mxGeometry x="0" y="49" width="231" height="57" as="geometry"/>
+        </mxCell>
+        <mxCell id="ConstraintTest-vehicle3" value="«part»&lt;br&gt;&lt;b&gt;vehicle3&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="826" y="500" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="ConstraintTest-vehicle4" value="«part»&lt;br&gt;&lt;b&gt;vehicle4&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="986" y="500" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="ConstraintTest-massLimitation" value="«constraint»&lt;br&gt;&lt;b&gt;massLimitation&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="526" y="583" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="typing-ConstraintTest-vehicle-ConstraintTest-Component" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;dashed=1;exitX=0.1397;exitY=1;exitDx=0;exitDy=0;entryX=0.1215;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="ConstraintTest-vehicle" target="ConstraintTest-Component">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="441" y="190"/>
+              <mxPoint x="67.9" y="190"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-ConstraintTest-vehicle-ConstraintTest-Component-engine" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;exitX=0.2206;exitY=1;exitDx=0;exitDy=0;entryX=0.2851;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="ConstraintTest-vehicle" target="ConstraintTest-Component">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="452" y="206"/>
+              <mxPoint x="121.5" y="206"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-ConstraintTest-vehicle-ConstraintTest-Component-engine-endlabel" value="engine" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="composition-ConstraintTest-vehicle-ConstraintTest-Component-engine">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="23" y="-13.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-ConstraintTest-vehicle-ConstraintTest-Component-frontAxleAssembly" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;exitX=0.3015;exitY=1;exitDx=0;exitDy=0;entryX=0.6265;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="ConstraintTest-vehicle" target="ConstraintTest-Component">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="463" y="222"/>
+              <mxPoint x="233.5" y="222"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-ConstraintTest-vehicle-ConstraintTest-Component-frontAxleAssembly-endlabel" value="frontAxleAssembly" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="composition-ConstraintTest-vehicle-ConstraintTest-Component-frontAxleAssembly">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="52" y="-13.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-ConstraintTest-vehicle-ConstraintTest-Component-rearAxleAssembly" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;exitX=0.3824;exitY=1;exitDx=0;exitDy=0;entryX=0.9669;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="ConstraintTest-vehicle" target="ConstraintTest-Component">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="474" y="238"/>
+              <mxPoint x="345.1" y="238"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-ConstraintTest-vehicle-ConstraintTest-Component-rearAxleAssembly-endlabel" value="rearAxleAssembly" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="composition-ConstraintTest-vehicle-ConstraintTest-Component-rearAxleAssembly">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="-50.5" y="-30.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="subsetting-ConstraintTest-vehicle1a-ConstraintTest-vehicle" value="{subsets}" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.4632;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="ConstraintTest-vehicle1a" target="ConstraintTest-vehicle">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-17.5" y="-139" as="offset"/>
+            <Array as="points">
+              <mxPoint x="246" y="438"/>
+              <mxPoint x="485" y="438"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="subsetting-ConstraintTest-vehicle1b-ConstraintTest-vehicle" value="{subsets}" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5368;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="ConstraintTest-vehicle1b" target="ConstraintTest-vehicle">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="30" y="-28.5" as="offset"/>
+            <Array as="points">
+              <mxPoint x="406" y="454"/>
+              <mxPoint x="495" y="454"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="subsetting-ConstraintTest-vehicle2a-ConstraintTest-vehicle" value="{subsets}" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.6176;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="ConstraintTest-vehicle2a" target="ConstraintTest-vehicle">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="30" y="46" as="offset"/>
+            <Array as="points">
+              <mxPoint x="566" y="238"/>
+              <mxPoint x="506" y="238"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="subsetting-ConstraintTest-vehicle2b-ConstraintTest-vehicle" value="{subsets}" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.6985;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="ConstraintTest-vehicle2b" target="ConstraintTest-vehicle">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="30" y="31.5" as="offset"/>
+            <Array as="points">
+              <mxPoint x="726" y="470"/>
+              <mxPoint x="637" y="470"/>
+              <mxPoint x="637" y="222"/>
+              <mxPoint x="517" y="222"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="typing-ConstraintTest-massAnalysis3-ConstraintTest-MassAnalysis3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;dashed=1;exitX=0.5022;exitY=0;exitDx=0;exitDy=0;entryX=0.5022;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="ConstraintTest-massAnalysis3" target="ConstraintTest-MassAnalysis3">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="subsetting-ConstraintTest-vehicle3-ConstraintTest-vehicle" value="{subsets}" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.7794;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="ConstraintTest-vehicle3" target="ConstraintTest-vehicle">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="30" y="17" as="offset"/>
+            <Array as="points">
+              <mxPoint x="886" y="454"/>
+              <mxPoint x="708" y="454"/>
+              <mxPoint x="708" y="206"/>
+              <mxPoint x="528" y="206"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="subsetting-ConstraintTest-vehicle4-ConstraintTest-vehicle" value="{subsets}" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.8603;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="ConstraintTest-vehicle4" target="ConstraintTest-vehicle">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="30" y="2.5" as="offset"/>
+            <Array as="points">
+              <mxPoint x="1046" y="438"/>
+              <mxPoint x="779" y="438"/>
+              <mxPoint x="779" y="190"/>
+              <mxPoint x="539" y="190"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

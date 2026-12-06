@@ -1,0 +1,49 @@
+<mxfile host="sysml-v2-render" agent="sysml-v2-render" version="24.7.17" compressed="false">
+  <diagram id="MetadataTest" name="MetadataTest">
+    <mxGraphModel dx="0" dy="0" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="490" pageHeight="440" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="frame" value="&lt;b&gt;gv [package] MetadataTest&lt;/b&gt;" style="shape=umlFrame;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=4;width=178;height=26;fillColor=none;strokeColor=#000000;fontSize=12;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="0" y="0" width="464" height="420" as="geometry"/>
+        </mxCell>
+        <mxCell id="MetadataTest-User_Defined_Extensions" value="«package»&lt;br&gt;&lt;b&gt;User Defined Extensions&lt;/b&gt;" style="shape=folder;tabWidth=40;tabHeight=10;tabPosition=left;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=14;fillColor=#fafafa;strokeColor=#000000;fontSize=12;container=1;collapsible=0;recursiveResize=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="54" width="328" height="255" as="geometry"/>
+        </mxCell>
+        <mxCell id="MetadataTest-User_Defined_Extensions-ClassificationLevel" value="«enum def»&lt;br&gt;&lt;b&gt;ClassificationLevel&lt;/b&gt;" style="rounded=0;arcSize=22;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="MetadataTest-User_Defined_Extensions">
+          <mxGeometry x="124.5" y="149" width="183" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="MetadataTest-User_Defined_Extensions-ClassificationLevel--enumerations-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="MetadataTest-User_Defined_Extensions-ClassificationLevel" connectable="0">
+          <mxGeometry x="0" y="47" width="183" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="MetadataTest-User_Defined_Extensions-ClassificationLevel--enumerations" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;enumerations&lt;/div&gt;&lt;div&gt;secret : ClassificationLevel = 2&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="MetadataTest-User_Defined_Extensions-ClassificationLevel" connectable="0">
+          <mxGeometry x="0" y="49" width="183" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="MetadataTest-User_Defined_Extensions-Classified" value="«metadata def»&lt;br&gt;&lt;b&gt;Classified&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="MetadataTest-User_Defined_Extensions">
+          <mxGeometry x="156" y="65" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="MetadataTest-User_Defined_Extensions-Security" value="«metadata def»&lt;br&gt;&lt;b&gt;Security&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="MetadataTest-User_Defined_Extensions">
+          <mxGeometry x="16" y="65" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="MetadataTest-x" value="«part»&lt;br&gt;&lt;b&gt;x&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="345" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="MetadataTest-y" value="«part»&lt;br&gt;&lt;b&gt;y&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="172" y="345" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="MetadataTest-z" value="«part»&lt;br&gt;&lt;b&gt;z&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="316" y="345" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="reference-MetadataTest-User_Defined_Extensions-Classified-MetadataTest-User_Defined_Extensions-ClassificationLevel-classificationLevel" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=diamondThin;startFill=0;startSize=14;endArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="MetadataTest-User_Defined_Extensions-Classified" target="MetadataTest-User_Defined_Extensions-ClassificationLevel">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="reference-MetadataTest-User_Defined_Extensions-Classified-MetadataTest-User_Defined_Extensions-ClassificationLevel-classificationLevel-endlabel" value="classificationLevel" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="reference-MetadataTest-User_Defined_Extensions-Classified-MetadataTest-User_Defined_Extensions-ClassificationLevel-classificationLevel">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="50.5" y="-13.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

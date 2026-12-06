@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="527" height="488" viewBox="0 0 527 488" font-family="Helvetica, Arial, sans-serif" font-size="12">
+<rect x="0" y="0" width="527" height="488" fill="#ffffff"/>
+<g id="frame" class="frame"><rect x="1" y="1" width="525" height="486" fill="none" stroke="#000000" stroke-width="1"/>
+<path d="M1 27 H356 L366 17 V1" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="9" y="19" font-weight="bold" font-size="12">iv [part] ServerSequenceOutsideRealization_2::realization_2</text></g>
+<g id="content" class="content" transform="translate(17,43)">
+<g id="realization_2" class="node usage">
+<rect x="12" y="12" width="469" height="404" rx="10" ry="10" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<text x="246.5" y="32" text-anchor="middle" font-size="11">«part»</text>
+<text x="246.5" y="48" text-anchor="middle" font-weight="bold">realization_2 : PubSubSequence</text>
+</g>
+<g id="realization_2-producer" class="node usage">
+<rect x="28" y="67" width="203" height="176" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="129.5" y="87" text-anchor="middle" font-size="11">«part»</text>
+<text x="129.5" y="103" text-anchor="middle" font-weight="bold">producer</text>
+<line x1="28" y1="114" x2="231" y2="114" stroke="#000000" stroke-width="1"/>
+<text x="129.5" y="130" text-anchor="middle" font-size="11" font-style="italic">items</text>
+<text x="36" y="146">^somePublication</text>
+<line x1="28" y1="157" x2="231" y2="157" stroke="#000000" stroke-width="1"/>
+<text x="129.5" y="173" text-anchor="middle" font-size="11" font-style="italic">ports</text>
+<text x="36" y="189">^publicationPort : ~PublicationPort</text>
+<line x1="28" y1="200" x2="231" y2="200" stroke="#000000" stroke-width="1"/>
+<text x="129.5" y="216" text-anchor="middle" font-size="11" font-style="italic">attributes</text>
+<text x="36" y="232">^someTopic : String</text>
+</g>
+<g id="realization_2-server" class="node usage">
+<rect x="255" y="67" width="210" height="106" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="360" y="87" text-anchor="middle" font-size="11">«part»</text>
+<text x="360" y="103" text-anchor="middle" font-weight="bold">server</text>
+<line x1="255" y1="114" x2="465" y2="114" stroke="#000000" stroke-width="1"/>
+<text x="360" y="130" text-anchor="middle" font-size="11" font-style="italic">ports</text>
+<text x="263" y="146">^publicationPort : PublicationPort</text>
+<text x="263" y="162">^subscriptionPort : SubscriptionPort</text>
+</g>
+<g id="realization_2-consumer" class="node usage">
+<rect x="28" y="267" width="217" height="133" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="136.5" y="287" text-anchor="middle" font-size="11">«part»</text>
+<text x="136.5" y="303" text-anchor="middle" font-weight="bold">consumer</text>
+<line x1="28" y1="314" x2="245" y2="314" stroke="#000000" stroke-width="1"/>
+<text x="136.5" y="330" text-anchor="middle" font-size="11" font-style="italic">ports</text>
+<text x="36" y="346">^subscriptionPort : ~SubscriptionPort</text>
+<line x1="28" y1="357" x2="245" y2="357" stroke="#000000" stroke-width="1"/>
+<text x="136.5" y="373" text-anchor="middle" font-size="11" font-style="italic">attributes</text>
+<text x="36" y="389">^myTopic : String</text>
+</g>
+</g></svg>

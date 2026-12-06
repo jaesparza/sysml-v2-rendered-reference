@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="254" height="131" viewBox="0 0 254 131" font-family="Helvetica, Arial, sans-serif" font-size="12">
+<rect x="0" y="0" width="254" height="131" fill="#ffffff"/>
+<g id="frame" class="frame"><rect x="1" y="1" width="252" height="129" fill="none" stroke="#000000" stroke-width="1"/>
+<path d="M1 27 H171 L181 17 V1" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="9" y="19" font-weight="bold" font-size="12">gv [package] CommentTest</text></g>
+<g id="content" class="content" transform="translate(17,43)">
+<g id="CommentTest-A" class="node def">
+<rect x="12" y="12" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="72" y="32" text-anchor="middle" font-size="11">«part def»</text>
+<text x="72" y="48" text-anchor="middle" font-weight="bold">A</text>
+</g>
+</g></svg>

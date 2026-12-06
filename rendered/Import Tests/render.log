@@ -1,0 +1,13 @@
+$ sysml-render <all 96 example files> --gv "AliasImport" --gv "CircularImport" --gv "PrivateImportTest" --gv "QualifiedNameImportTest" --out "rendered/Import Tests" --format drawio,svg,png --check --quiet
+
+gv_AliasImport: 2 top-level nodes, 1 edges, layout ok, repeatable → gv_AliasImport.svg, gv_AliasImport.png, gv_AliasImport.drawio
+gv_CircularImport: 6 top-level nodes, 6 edges, layout 1 warning, repeatable → gv_CircularImport.svg, gv_CircularImport.png, gv_CircularImport.drawio
+gv_PrivateImportTest: 6 top-level nodes, 2 edges, layout ok, repeatable → gv_PrivateImportTest.svg, gv_PrivateImportTest.png, gv_PrivateImportTest.drawio
+gv_QualifiedNameImportTest: 2 top-level nodes, 1 edges, layout ok, repeatable → gv_QualifiedNameImportTest.svg, gv_QualifiedNameImportTest.png, gv_QualifiedNameImportTest.drawio
+note: --check covers layout geometry and repeatability only; it does not confirm that every model element or relationship is drawn. Compare the diagrams with the model.
+
+--- stderr ---
+warning: gv_CircularImport: edges 'x : A→A' and 'y : B→B' cross
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Import Tests/PrivateImportTest.sysml:31: cannot resolve type 'A' of part 'z1'
+
+exit 0

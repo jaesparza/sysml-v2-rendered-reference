@@ -1,0 +1,37 @@
+$ sysml-render <all 96 example files> --gv "CarWithEnvelopingShape" --gv "CarWithShapeAndCSG" --gv "ExternalShapeRefExample" --gv "SimpleQuadcopter" --gv "VehicleGeometryAndCoordinateFrames" --out "rendered/Geometry Examples" --format drawio,svg,png --check --quiet
+
+gv_CarWithEnvelopingShape: 1 top-level nodes, 0 edges, layout ok, repeatable → gv_CarWithEnvelopingShape.svg, gv_CarWithEnvelopingShape.png, gv_CarWithEnvelopingShape.drawio
+gv_CarWithShapeAndCSG: 2 top-level nodes, 1 edges, layout ok, repeatable → gv_CarWithShapeAndCSG.svg, gv_CarWithShapeAndCSG.png, gv_CarWithShapeAndCSG.drawio
+gv_ExternalShapeRefExample: 2 top-level nodes, 0 edges, layout ok, repeatable → gv_ExternalShapeRefExample.svg, gv_ExternalShapeRefExample.png, gv_ExternalShapeRefExample.drawio
+gv_SimpleQuadcopter: 5 top-level nodes, 9 edges, layout 1 error, 2 warnings, repeatable → gv_SimpleQuadcopter.svg, gv_SimpleQuadcopter.png, gv_SimpleQuadcopter.drawio
+gv_VehicleGeometryAndCoordinateFrames: 5 top-level nodes, 7 edges, layout 1 error, 3 warnings, repeatable → gv_VehicleGeometryAndCoordinateFrames.svg, gv_VehicleGeometryAndCoordinateFrames.png, gv_VehicleGeometryAndCoordinateFrames.drawio
+note: --check covers layout geometry and repeatability only; it does not confirm that every model element or relationship is drawn. Compare the diagrams with the model.
+
+--- stderr ---
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Geometry Examples/CarWithEnvelopingShape.sysml:11: cannot resolve type 'Box' of item 'boundingBox'
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Geometry Examples/CarWithShapeAndCSG.sysml:12: cannot resolve general type 'SpatialItem' of 'Car'
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Geometry Examples/CarWithShapeAndCSG.sysml:35: cannot resolve general type 'SpatialItem' of 'Engine'
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Geometry Examples/ExternalShapeRefExample.sysml:18: cannot resolve type 'Shell' of item 'shape'
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Geometry Examples/ExternalShapeRefExample.sysml:25: cannot resolve type 'Box' of item 'envelopingBoxBatteryUnit'
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Geometry Examples/SimpleQuadcopter.sysml:14: cannot resolve type 'SpatialItem' of part 'motorShape'
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Geometry Examples/SimpleQuadcopter.sysml:21: cannot resolve general type 'SpatialItem' of 'Strut'
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Geometry Examples/SimpleQuadcopter.sysml:55: cannot resolve general type 'SpatialItem' of 'PropellerMotorAssy'
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Geometry Examples/SimpleQuadcopter.sysml:84: cannot resolve general type 'SpatialItem' of 'Camera'
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Geometry Examples/SimpleQuadcopter.sysml:114: cannot resolve type 'SpatialItem' of part 'quadCopter'
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Geometry Examples/SimpleQuadcopter.sysml:15: cannot resolve type 'Cylinder' of item 'shape'
+error: gv_SimpleQuadcopter: labels 'propellerMotorAssy2' and 'propellerMotorAssy3' overlap
+warning: gv_SimpleQuadcopter: edge 'propellerMotorAssy3' runs over label 'propellerMotorAssy2'
+warning: gv_SimpleQuadcopter: edge 'propellerMotorAssy4' runs over label 'propellerMotorAssy3'
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Geometry Examples/VehicleGeometryAndCoordinateFrames.sysml:21: cannot resolve general type 'SpatialItem' of 'Vehicle'
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Geometry Examples/VehicleGeometryAndCoordinateFrames.sysml:23: cannot resolve general type 'SpatialItem' of 'Chassis'
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Geometry Examples/VehicleGeometryAndCoordinateFrames.sysml:27: cannot resolve general type 'SpatialItem' of 'Wheel'
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Geometry Examples/VehicleGeometryAndCoordinateFrames.sysml:67: cannot resolve general type 'SpatialItem' of 'LugBolt'
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Geometry Examples/VehicleGeometryAndCoordinateFrames.sysml:74: cannot resolve type 'SpatialItem' of part 'vehicle'
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Geometry Examples/VehicleGeometryAndCoordinateFrames.sysml:37: cannot resolve type 'Cylinder' of item 'shape'
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Geometry Examples/VehicleGeometryAndCoordinateFrames.sysml:68: cannot resolve type 'Cylinder' of item 'shape'
+error: gv_VehicleGeometryAndCoordinateFrames: labels 'rightFrontWheel [1]' and 'leftRearWheel [1]' overlap
+warning: gv_VehicleGeometryAndCoordinateFrames: edge 'leftRearWheel [1]' runs over label 'rightFrontWheel [1]'
+warning: gv_VehicleGeometryAndCoordinateFrames: edge 'rightRearWheel [1]' runs over label 'rightFrontWheel [1]'
+warning: gv_VehicleGeometryAndCoordinateFrames: edge 'rightRearWheel [1]' runs over label 'leftRearWheel [1]'
+
+exit 2

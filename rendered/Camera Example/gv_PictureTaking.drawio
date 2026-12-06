@@ -1,0 +1,43 @@
+<mxfile host="sysml-v2-render" agent="sysml-v2-render" version="24.7.17" compressed="false">
+  <diagram id="PictureTaking" name="PictureTaking">
+    <mxGraphModel dx="0" dy="0" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="680" pageHeight="210" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="frame" value="&lt;b&gt;gv [package] PictureTaking&lt;/b&gt;" style="shape=umlFrame;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=4;width=178;height=26;fillColor=none;strokeColor=#000000;fontSize=12;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="0" y="0" width="656" height="188" as="geometry"/>
+        </mxCell>
+        <mxCell id="PictureTaking-Exposure" value="«part def»&lt;br&gt;&lt;b&gt;Exposure&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="83.5" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="PictureTaking-Focus" value="«action def»&lt;br&gt;&lt;b&gt;Focus&lt;/b&gt;" style="rounded=0;arcSize=22;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="188" y="62" width="120" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="PictureTaking-Focus--items-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="PictureTaking-Focus" connectable="0">
+          <mxGeometry x="0" y="47" width="120" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="PictureTaking-Focus--items" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;items&lt;/div&gt;&lt;div&gt;out xrsl : Exposure&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="PictureTaking-Focus" connectable="0">
+          <mxGeometry x="0" y="49" width="120" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="PictureTaking-Shoot" value="«action def»&lt;br&gt;&lt;b&gt;Shoot&lt;/b&gt;" style="rounded=0;arcSize=22;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="348" y="62" width="120" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="PictureTaking-Shoot--items-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="PictureTaking-Shoot" connectable="0">
+          <mxGeometry x="0" y="47" width="120" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="PictureTaking-Shoot--items" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;items&lt;/div&gt;&lt;div&gt;in xsf : Exposure&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="PictureTaking-Shoot" connectable="0">
+          <mxGeometry x="0" y="49" width="120" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="PictureTaking-takePicture" value="«action»&lt;br&gt;&lt;b&gt;takePicture&lt;/b&gt;" style="rounded=1;arcSize=19;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="508" y="54" width="120" height="106" as="geometry"/>
+        </mxCell>
+        <mxCell id="PictureTaking-takePicture--actions-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="PictureTaking-takePicture" connectable="0">
+          <mxGeometry x="0" y="47" width="120" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="PictureTaking-takePicture--actions" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;actions&lt;/div&gt;&lt;div&gt;focus : Focus [1]&lt;/div&gt;&lt;div&gt;shoot : Shoot [1]&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="PictureTaking-takePicture" connectable="0">
+          <mxGeometry x="0" y="49" width="120" height="57" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

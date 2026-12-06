@@ -1,0 +1,168 @@
+<mxfile host="sysml-v2-render" agent="sysml-v2-render" version="24.7.17" compressed="false">
+  <diagram id="AnalysisIndividualExample" name="AnalysisIndividualExample">
+    <mxGraphModel dx="0" dy="0" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1640" pageHeight="840" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="frame" value="&lt;b&gt;gv [package] AnalysisIndividualExample&lt;/b&gt;" style="shape=umlFrame;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=4;width=251;height=26;fillColor=none;strokeColor=#000000;fontSize=12;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="0" y="0" width="1618" height="814" as="geometry"/>
+        </mxCell>
+        <mxCell id="AnalysisIndividualExample-VehicleQuantities" value="«package»&lt;br&gt;&lt;b&gt;VehicleQuantities&lt;/b&gt;" style="shape=folder;tabWidth=40;tabHeight=10;tabPosition=left;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=14;fillColor=#fafafa;strokeColor=#000000;fontSize=12;container=1;collapsible=0;recursiveResize=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="133.5" width="728" height="270" as="geometry"/>
+        </mxCell>
+        <mxCell id="AnalysisIndividualExample-VehicleQuantities-DistancePerVolumeUnit" value="«attribute def»&lt;br&gt;&lt;b&gt;DistancePerVolumeUnit&lt;/b&gt;" style="rounded=0;arcSize=16;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="AnalysisIndividualExample-VehicleQuantities">
+          <mxGeometry x="492" y="65" width="220" height="122" as="geometry"/>
+        </mxCell>
+        <mxCell id="AnalysisIndividualExample-VehicleQuantities-DistancePerVolumeUnit--attributes-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="AnalysisIndividualExample-VehicleQuantities-DistancePerVolumeUnit" connectable="0">
+          <mxGeometry x="0" y="47" width="220" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="AnalysisIndividualExample-VehicleQuantities-DistancePerVolumeUnit--attributes" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;attributes&lt;/div&gt;&lt;div&gt;distancePF : QuantityPowerFactor [1]&lt;/div&gt;&lt;div&gt;volumePF : QuantityPowerFactor [1]&lt;/div&gt;&lt;div&gt;:&amp;gt;&amp;gt; quantityDimension&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="AnalysisIndividualExample-VehicleQuantities-DistancePerVolumeUnit" connectable="0">
+          <mxGeometry x="0" y="49" width="220" height="73" as="geometry"/>
+        </mxCell>
+        <mxCell id="AnalysisIndividualExample-VehicleQuantities-DistancePerVolumeValue" value="«attribute def»&lt;br&gt;&lt;b&gt;DistancePerVolumeValue&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="AnalysisIndividualExample-VehicleQuantities">
+          <mxGeometry x="167" y="102.5" width="165" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="AnalysisIndividualExample-VehicleQuantities-gallon" value="«attribute»&lt;br&gt;&lt;b&gt;gallon : VolumeUnit&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="AnalysisIndividualExample-VehicleQuantities">
+          <mxGeometry x="16" y="102.5" width="131" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="AnalysisIndividualExample-VehicleQuantities-mpg" value="«attribute»&lt;br&gt;&lt;b&gt;mpg : DistancePerVolumeUnit&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="AnalysisIndividualExample-VehicleQuantities">
+          <mxGeometry x="506.5" y="207" width="191" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="AnalysisIndividualExample-VehicleQuantities-hp" value="«attribute»&lt;br&gt;&lt;b&gt;hp : PowerUnit&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="AnalysisIndividualExample-VehicleQuantities">
+          <mxGeometry x="352" y="102.5" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="AnalysisIndividualExample-VehicleModel" value="«package»&lt;br&gt;&lt;b&gt;VehicleModel&lt;/b&gt;" style="shape=folder;tabWidth=40;tabHeight=10;tabPosition=left;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=14;fillColor=#fafafa;strokeColor=#000000;fontSize=12;container=1;collapsible=0;recursiveResize=0;" vertex="1" parent="1">
+          <mxGeometry x="796" y="54" width="230" height="424" as="geometry"/>
+        </mxCell>
+        <mxCell id="AnalysisIndividualExample-VehicleModel-Vehicle" value="«part def»&lt;br&gt;&lt;b&gt;Vehicle&lt;/b&gt;" style="rounded=0;arcSize=22;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="AnalysisIndividualExample-VehicleModel">
+          <mxGeometry x="33.8" y="65" width="130" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="AnalysisIndividualExample-VehicleModel-Vehicle--attributes-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="AnalysisIndividualExample-VehicleModel-Vehicle" connectable="0">
+          <mxGeometry x="0" y="47" width="130" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="AnalysisIndividualExample-VehicleModel-Vehicle--attributes" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;attributes&lt;/div&gt;&lt;div&gt;power :&amp;gt; ISQ::power&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="AnalysisIndividualExample-VehicleModel-Vehicle" connectable="0">
+          <mxGeometry x="0" y="49" width="130" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="AnalysisIndividualExample-VehicleModel-Engine" value="«part def»&lt;br&gt;&lt;b&gt;Engine&lt;/b&gt;" style="rounded=0;arcSize=19;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="AnalysisIndividualExample-VehicleModel">
+          <mxGeometry x="41.5" y="302" width="158" height="106" as="geometry"/>
+        </mxCell>
+        <mxCell id="AnalysisIndividualExample-VehicleModel-Engine--attributes-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="AnalysisIndividualExample-VehicleModel-Engine" connectable="0">
+          <mxGeometry x="0" y="47" width="158" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="AnalysisIndividualExample-VehicleModel-Engine--attributes" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;attributes&lt;/div&gt;&lt;div&gt;peakPower :&amp;gt; ISQ::power&lt;/div&gt;&lt;div&gt;fuelEfficiency : Real&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="AnalysisIndividualExample-VehicleModel-Engine" connectable="0">
+          <mxGeometry x="0" y="49" width="158" height="57" as="geometry"/>
+        </mxCell>
+        <mxCell id="AnalysisIndividualExample-VehicleModel-vehicle_c1" value="«part»&lt;br&gt;&lt;b&gt;vehicle_c1 : Vehicle&lt;/b&gt;" style="rounded=1;arcSize=22;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="AnalysisIndividualExample-VehicleModel">
+          <mxGeometry x="27" y="175" width="187" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="AnalysisIndividualExample-VehicleModel-vehicle_c1--attributes-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="AnalysisIndividualExample-VehicleModel-vehicle_c1" connectable="0">
+          <mxGeometry x="0" y="47" width="187" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="AnalysisIndividualExample-VehicleModel-vehicle_c1--attributes" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;attributes&lt;/div&gt;&lt;div&gt;:&amp;gt;&amp;gt; power = engine.peakPower&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="AnalysisIndividualExample-VehicleModel-vehicle_c1" connectable="0">
+          <mxGeometry x="0" y="49" width="187" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="AnalysisIndividualExample-FuelEconomyAnalysisModel" value="«package»&lt;br&gt;&lt;b&gt;FuelEconomyAnalysisModel&lt;/b&gt;" style="shape=folder;tabWidth=40;tabHeight=10;tabPosition=left;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=14;fillColor=#fafafa;strokeColor=#000000;fontSize=12;container=1;collapsible=0;recursiveResize=0;" vertex="1" parent="1">
+          <mxGeometry x="1066" y="291" width="524" height="187" as="geometry"/>
+        </mxCell>
+        <mxCell id="AnalysisIndividualExample-FuelEconomyAnalysisModel-FuelConsumption" value="«action def»&lt;br&gt;&lt;b&gt;FuelConsumption&lt;/b&gt;" style="rounded=0;arcSize=19;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="AnalysisIndividualExample-FuelEconomyAnalysisModel">
+          <mxGeometry x="16" y="65" width="257" height="106" as="geometry"/>
+        </mxCell>
+        <mxCell id="AnalysisIndividualExample-FuelEconomyAnalysisModel-FuelConsumption--items-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="AnalysisIndividualExample-FuelEconomyAnalysisModel-FuelConsumption" connectable="0">
+          <mxGeometry x="0" y="47" width="257" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="AnalysisIndividualExample-FuelEconomyAnalysisModel-FuelConsumption--items" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;items&lt;/div&gt;&lt;div&gt;in power : PowerValue [*]&lt;/div&gt;&lt;div&gt;out fuelEconomy : DistancePerVolumeValue&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="AnalysisIndividualExample-FuelEconomyAnalysisModel-FuelConsumption" connectable="0">
+          <mxGeometry x="0" y="49" width="257" height="57" as="geometry"/>
+        </mxCell>
+        <mxCell id="AnalysisIndividualExample-FuelEconomyAnalysisModel-FuelEconomyAnalysis" value="«analysis case def»&lt;br&gt;&lt;b&gt;FuelEconomyAnalysis&lt;/b&gt;" style="rounded=0;arcSize=22;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="AnalysisIndividualExample-FuelEconomyAnalysisModel">
+          <mxGeometry x="293" y="81" width="215" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="AnalysisIndividualExample-FuelEconomyAnalysisModel-FuelEconomyAnalysis--actions-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="AnalysisIndividualExample-FuelEconomyAnalysisModel-FuelEconomyAnalysis" connectable="0">
+          <mxGeometry x="0" y="47" width="215" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="AnalysisIndividualExample-FuelEconomyAnalysisModel-FuelEconomyAnalysis--actions" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;actions&lt;/div&gt;&lt;div&gt;fuelConsumption : FuelConsumption&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="AnalysisIndividualExample-FuelEconomyAnalysisModel-FuelEconomyAnalysis" connectable="0">
+          <mxGeometry x="0" y="49" width="215" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="AnalysisIndividualExample-IndividualAnalysisModel" value="«package»&lt;br&gt;&lt;b&gt;IndividualAnalysisModel&lt;/b&gt;" style="shape=folder;tabWidth=40;tabHeight=10;tabPosition=left;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=14;fillColor=#fafafa;strokeColor=#000000;fontSize=12;container=1;collapsible=0;recursiveResize=0;" vertex="1" parent="1">
+          <mxGeometry x="736" y="548" width="698.5" height="238" as="geometry"/>
+        </mxCell>
+        <mxCell id="AnalysisIndividualExample-IndividualAnalysisModel-Vehicle_1" value="«part def»&lt;br&gt;&lt;b&gt;Vehicle_1&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="AnalysisIndividualExample-IndividualAnalysisModel">
+          <mxGeometry x="16" y="65" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="AnalysisIndividualExample-IndividualAnalysisModel-Engine_1" value="«part def»&lt;br&gt;&lt;b&gt;Engine_1&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="AnalysisIndividualExample-IndividualAnalysisModel">
+          <mxGeometry x="156" y="65" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="AnalysisIndividualExample-IndividualAnalysisModel-FuelEconomyAnalysis_1" value="«analysis case def»&lt;br&gt;&lt;b&gt;FuelEconomyAnalysis_1&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="AnalysisIndividualExample-IndividualAnalysisModel">
+          <mxGeometry x="450" y="65" width="160" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="AnalysisIndividualExample-IndividualAnalysisModel-FuelConsumption_1" value="«action def»&lt;br&gt;&lt;b&gt;FuelConsumption_1&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="AnalysisIndividualExample-IndividualAnalysisModel">
+          <mxGeometry x="296" y="65" width="134" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="AnalysisIndividualExample-IndividualAnalysisModel-fuelEconomyAnalysis_1" value="«analysis case»&lt;br&gt;&lt;b&gt;fuelEconomyAnalysis_1 : FuelEconomyAnalysis_1&lt;/b&gt;" style="rounded=1;arcSize=22;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="AnalysisIndividualExample-IndividualAnalysisModel">
+          <mxGeometry x="377.5" y="132" width="305" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="AnalysisIndividualExample-IndividualAnalysisModel-fuelEconomyAnalysis_1--actions-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="AnalysisIndividualExample-IndividualAnalysisModel-fuelEconomyAnalysis_1" connectable="0">
+          <mxGeometry x="0" y="47" width="305" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="AnalysisIndividualExample-IndividualAnalysisModel-fuelEconomyAnalysis_1--actions" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;actions&lt;/div&gt;&lt;div&gt;:&amp;gt;&amp;gt; fuelConsumption : FuelConsumption_1&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="AnalysisIndividualExample-IndividualAnalysisModel-fuelEconomyAnalysis_1" connectable="0">
+          <mxGeometry x="0" y="49" width="305" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="typing-AnalysisIndividualExample-VehicleQuantities-mpg-AnalysisIndividualExample-VehicleQuantities-DistancePerVolumeUnit" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;dashed=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="AnalysisIndividualExample-VehicleQuantities-mpg" target="AnalysisIndividualExample-VehicleQuantities-DistancePerVolumeUnit">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="typing-AnalysisIndividualExample-VehicleModel-vehicle_c1-AnalysisIndividualExample-VehicleModel-Vehicle" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;dashed=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.6667;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="AnalysisIndividualExample-VehicleModel-vehicle_c1" target="AnalysisIndividualExample-VehicleModel-Vehicle">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-AnalysisIndividualExample-VehicleModel-vehicle_c1-AnalysisIndividualExample-VehicleModel-Engine-engine__1_" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="AnalysisIndividualExample-VehicleModel-vehicle_c1" target="AnalysisIndividualExample-VehicleModel-Engine">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-AnalysisIndividualExample-VehicleModel-vehicle_c1-AnalysisIndividualExample-VehicleModel-Engine-engine__1_-endlabel" value="engine [1]" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="composition-AnalysisIndividualExample-VehicleModel-vehicle_c1-AnalysisIndividualExample-VehicleModel-Engine-engine__1_">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="30.5" y="-13.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="specialization-AnalysisIndividualExample-IndividualAnalysisModel-Vehicle_1-AnalysisIndividualExample-VehicleModel-Vehicle" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.3333;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="AnalysisIndividualExample-IndividualAnalysisModel-Vehicle_1" target="AnalysisIndividualExample-VehicleModel-Vehicle">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="812" y="219"/>
+              <mxPoint x="873.2" y="219"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="specialization-AnalysisIndividualExample-IndividualAnalysisModel-Engine_1-AnalysisIndividualExample-VehicleModel-Engine" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="AnalysisIndividualExample-IndividualAnalysisModel-Engine_1" target="AnalysisIndividualExample-VehicleModel-Engine">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="952" y="513"/>
+              <mxPoint x="917" y="513"/>
+              <mxPoint x="917" y="483"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="specialization-AnalysisIndividualExample-IndividualAnalysisModel-FuelEconomyAnalysis_1-AnalysisIndividualExample-FuelEconomyAnalysisModel-FuelEconomyAnalysis" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="AnalysisIndividualExample-IndividualAnalysisModel-FuelEconomyAnalysis_1" target="AnalysisIndividualExample-FuelEconomyAnalysisModel-FuelEconomyAnalysis">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1266" y="513"/>
+              <mxPoint x="1467" y="513"/>
+              <mxPoint x="1467" y="483"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="specialization-AnalysisIndividualExample-IndividualAnalysisModel-FuelConsumption_1-AnalysisIndividualExample-FuelEconomyAnalysisModel-FuelConsumption" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="AnalysisIndividualExample-IndividualAnalysisModel-FuelConsumption_1" target="AnalysisIndividualExample-FuelEconomyAnalysisModel-FuelConsumption">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1099" y="513"/>
+              <mxPoint x="1211" y="513"/>
+              <mxPoint x="1211" y="483"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="typing-AnalysisIndividualExample-IndividualAnalysisModel-fuelEconomyAnalysis_1-AnalysisIndividualExample-IndividualAnalysisModel-FuelEconomyAnalysis_1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;dashed=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="AnalysisIndividualExample-IndividualAnalysisModel-fuelEconomyAnalysis_1" target="AnalysisIndividualExample-IndividualAnalysisModel-FuelEconomyAnalysis_1">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

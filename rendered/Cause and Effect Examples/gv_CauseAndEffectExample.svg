@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="392" viewBox="0 0 700 392" font-family="Helvetica, Arial, sans-serif" font-size="12">
+<rect x="0" y="0" width="700" height="392" fill="#ffffff"/>
+<g id="frame" class="frame"><rect x="1" y="1" width="698" height="390" fill="none" stroke="#000000" stroke-width="1"/>
+<path d="M1 27 H233 L243 17 V1" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="9" y="19" font-weight="bold" font-size="12">gv [package] CauseAndEffectExample</text></g>
+<g id="content" class="content" transform="translate(17,43)">
+<g id="CauseAndEffectExample-Causer1" class="node def">
+<rect x="14" y="12" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="74" y="32" text-anchor="middle" font-size="11">«part def»</text>
+<text x="74" y="48" text-anchor="middle" font-weight="bold">Causer1</text>
+</g>
+<g id="CauseAndEffectExample-Causer2" class="node def">
+<rect x="178" y="12" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="238" y="32" text-anchor="middle" font-size="11">«part def»</text>
+<text x="238" y="48" text-anchor="middle" font-weight="bold">Causer2</text>
+</g>
+<g id="CauseAndEffectExample-Effected1" class="node def">
+<rect x="349" y="12" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="409" y="32" text-anchor="middle" font-size="11">«part def»</text>
+<text x="409" y="48" text-anchor="middle" font-weight="bold">Effected1</text>
+</g>
+<g id="CauseAndEffectExample-Effected2" class="node def">
+<rect x="526" y="12" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="586" y="32" text-anchor="middle" font-size="11">«part def»</text>
+<text x="586" y="48" text-anchor="middle" font-weight="bold">Effected2</text>
+</g>
+<g id="CauseAndEffectExample-MultiCauseEffect" class="node def">
+<rect x="12" y="202" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="72" y="222" text-anchor="middle" font-size="11">«connection def»</text>
+<text x="72" y="238" text-anchor="middle" font-weight="bold">MultiCauseEffect</text>
+</g>
+<g id="CauseAndEffectExample-causer1" class="node usage">
+<rect x="12" y="119" width="124" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="74" y="139" text-anchor="middle" font-size="11">«part»</text>
+<text x="74" y="155" text-anchor="middle" font-weight="bold">causer1 : Causer1</text>
+</g>
+<g id="CauseAndEffectExample-causer2" class="node usage">
+<rect x="176" y="119" width="124" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="238" y="139" text-anchor="middle" font-size="11">«part»</text>
+<text x="238" y="155" text-anchor="middle" font-weight="bold">causer2 : Causer2</text>
+</g>
+<g id="CauseAndEffectExample-effected1" class="node usage">
+<rect x="340" y="119" width="137" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="408.5" y="139" text-anchor="middle" font-size="11">«part»</text>
+<text x="408.5" y="155" text-anchor="middle" font-weight="bold">effected1 : Effected1</text>
+</g>
+<g id="CauseAndEffectExample-effected2" class="node usage">
+<rect x="517" y="119" width="137" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="585.5" y="139" text-anchor="middle" font-size="11">«part»</text>
+<text x="585.5" y="155" text-anchor="middle" font-weight="bold">effected2 : Effected2</text>
+</g>
+<g id="CauseAndEffectExample-a" class="node usage">
+<rect x="156" y="202" width="120" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="216" y="222" text-anchor="middle" font-size="11">«occurrence»</text>
+<text x="216" y="238" text-anchor="middle" font-weight="bold">a</text>
+</g>
+<g id="CauseAndEffectExample-b" class="node usage">
+<rect x="300" y="202" width="120" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="360" y="222" text-anchor="middle" font-size="11">«item»</text>
+<text x="360" y="238" text-anchor="middle" font-weight="bold">b</text>
+</g>
+<g id="CauseAndEffectExample-c" class="node usage">
+<rect x="444" y="202" width="120" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="504" y="222" text-anchor="middle" font-size="11">«part»</text>
+<text x="504" y="238" text-anchor="middle" font-weight="bold">c</text>
+</g>
+<g id="CauseAndEffectExample-d" class="node usage">
+<rect x="12" y="273" width="120" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="72" y="293" text-anchor="middle" font-size="11">«action»</text>
+<text x="72" y="309" text-anchor="middle" font-weight="bold">d</text>
+</g>
+<g id="typing-CauseAndEffectExample-causer1-CauseAndEffectExample-Causer1" class="edge typing">
+<polyline points="74,119 74,59" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="6,4"/>
+<polygon points="74,59 80,71 68,71" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+<g id="typing-CauseAndEffectExample-causer2-CauseAndEffectExample-Causer2" class="edge typing">
+<polyline points="238,119 238,59" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="6,4"/>
+<polygon points="238,59 244,71 232,71" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+<g id="typing-CauseAndEffectExample-effected1-CauseAndEffectExample-Effected1" class="edge typing">
+<polyline points="409,119 409,59" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="6,4"/>
+<polygon points="409,59 415,71 403,71" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+<g id="typing-CauseAndEffectExample-effected2-CauseAndEffectExample-Effected2" class="edge typing">
+<polyline points="586,119 586,59" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="6,4"/>
+<polygon points="586,59 592,71 580,71" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+</g></svg>

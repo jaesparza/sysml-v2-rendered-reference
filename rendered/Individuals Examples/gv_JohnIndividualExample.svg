@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="407" viewBox="0 0 540 407" font-family="Helvetica, Arial, sans-serif" font-size="12">
+<rect x="0" y="0" width="540" height="407" fill="#ffffff"/>
+<g id="frame" class="frame"><rect x="1" y="1" width="538" height="405" fill="none" stroke="#000000" stroke-width="1"/>
+<path d="M1 27 H222 L232 17 V1" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="9" y="19" font-weight="bold" font-size="12">gv [package] JohnIndividualExample</text></g>
+<g id="content" class="content" transform="translate(17,43)">
+<g id="JohnIndividualExample-Person" class="node def">
+<rect x="12" y="138" width="167" height="90" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="95.5" y="158" text-anchor="middle" font-size="11">«item def»</text>
+<text x="95.5" y="174" text-anchor="middle" font-weight="bold">Person</text>
+<line x1="12" y1="185" x2="179" y2="185" stroke="#000000" stroke-width="1"/>
+<text x="95.5" y="201" text-anchor="middle" font-size="11" font-style="italic">attributes</text>
+<text x="20" y="217">age : ScalarValues::Natural</text>
+</g>
+<g id="JohnIndividualExample-John" class="node def">
+<rect x="36" y="288" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="96" y="308" text-anchor="middle" font-size="11">«item def»</text>
+<text x="96" y="324" text-anchor="middle" font-weight="bold">John</text>
+</g>
+<g id="JohnIndividualExample-Country" class="node def">
+<rect x="53" y="12" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="113" y="32" text-anchor="middle" font-size="11">«item def»</text>
+<text x="113" y="48" text-anchor="middle" font-weight="bold">Country</text>
+</g>
+<g id="JohnIndividualExample-UnitedStates" class="node def">
+<rect x="276" y="128.5" width="137" height="90" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="344.5" y="148.5" text-anchor="middle" font-size="11">«item def»</text>
+<text x="344.5" y="164.5" text-anchor="middle" font-weight="bold">UnitedStates</text>
+<line x1="276" y1="175.5" x2="413" y2="175.5" stroke="#000000" stroke-width="1"/>
+<text x="344.5" y="191.5" text-anchor="middle" font-size="11" font-style="italic">parts</text>
+<text x="284" y="207.5">:&gt;&gt; presidentOfUS [1]</text>
+</g>
+<g id="JohnIndividualExample-UnitedStatesWithJohnAsPresident" class="node usage">
+<rect x="196" y="288" width="298" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="345" y="308" text-anchor="middle" font-size="11">«item»</text>
+<text x="345" y="324" text-anchor="middle" font-weight="bold">UnitedStatesWithJohnAsPresident : UnitedStates</text>
+</g>
+<g id="specialization-JohnIndividualExample-John-JohnIndividualExample-Person" class="edge specialization">
+<polyline points="96,288 96,228" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="96,228 102,240 90,240" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+<g id="reference-JohnIndividualExample-Country-JohnIndividualExample-Person-presidentOfCountry__0..1_" class="edge reference">
+<polyline points="96,59 96,138" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="96,59 101,65 96,71 91,65" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="163.5" y="129" text-anchor="middle" font-size="11">presidentOfCountry [0..1]</text>
+</g>
+<g id="specialization-JohnIndividualExample-UnitedStates-JohnIndividualExample-Country" class="edge specialization">
+<polyline points="345,128.5 345,89 130,89 130,59" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="130,59 136,71 124,71" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+<g id="typing-JohnIndividualExample-UnitedStatesWithJohnAsPresident-JohnIndividualExample-UnitedStates" class="edge typing">
+<polyline points="345,288 345,218.5" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="6,4"/>
+<polygon points="345,218.5 351,230.5 339,230.5" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+</g></svg>

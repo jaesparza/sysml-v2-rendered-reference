@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="354" height="473" viewBox="0 0 354 473" font-family="Helvetica, Arial, sans-serif" font-size="12">
+<rect x="0" y="0" width="354" height="473" fill="#ffffff"/>
+<g id="frame" class="frame"><rect x="1" y="1" width="352" height="471" fill="none" stroke="#000000" stroke-width="1"/>
+<path d="M1 27 H143 L153 17 V1" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="9" y="19" font-weight="bold" font-size="12">gv [package] ViewTest</text></g>
+<g id="content" class="content" transform="translate(17,43)">
+<g id="ViewTest-P" class="node package">
+<rect x="12" y="202" width="40" height="10" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<rect x="12" y="212" width="296" height="118" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<text x="160" y="232" text-anchor="middle" font-size="11">«package»</text>
+<text x="160" y="248" text-anchor="middle" font-weight="bold">P</text>
+</g>
+<g id="ViewTest-P-p1" class="node usage">
+<rect x="28" y="267" width="120" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="88" y="287" text-anchor="middle" font-size="11">«part»</text>
+<text x="88" y="303" text-anchor="middle" font-weight="bold">p1</text>
+</g>
+<g id="ViewTest-P-p2" class="node usage">
+<rect x="172" y="267" width="120" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="232" y="287" text-anchor="middle" font-size="11">«part»</text>
+<text x="232" y="303" text-anchor="middle" font-weight="bold">p2</text>
+</g>
+<g id="ViewTest-S" class="node def">
+<rect x="12" y="354" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="72" y="374" text-anchor="middle" font-size="11">«part def»</text>
+<text x="72" y="390" text-anchor="middle" font-weight="bold">S</text>
+</g>
+<g id="ViewTest-C" class="node def">
+<rect x="12" y="12" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="72" y="32" text-anchor="middle" font-size="11">«concern def»</text>
+<text x="72" y="48" text-anchor="middle" font-weight="bold">C</text>
+</g>
+<g id="ViewTest-c" class="node usage">
+<rect x="12" y="119" width="120" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="72" y="139" text-anchor="middle" font-size="11">«concern»</text>
+<text x="72" y="155" text-anchor="middle" font-weight="bold">c : C</text>
+</g>
+<g id="typing-ViewTest-c-ViewTest-C" class="edge typing">
+<polyline points="72,119 72,59" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="6,4"/>
+<polygon points="72,59 78,71 66,71" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+</g></svg>

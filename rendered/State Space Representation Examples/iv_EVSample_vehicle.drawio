@@ -1,0 +1,132 @@
+<mxfile host="sysml-v2-render" agent="sysml-v2-render" version="24.7.17" compressed="false">
+  <diagram id="EVSample::vehicle" name="EVSample::vehicle">
+    <mxGraphModel dx="0" dy="0" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1140" pageHeight="650" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="frame" value="&lt;b&gt;iv [part] EVSample::vehicle&lt;/b&gt;" style="shape=umlFrame;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=4;width=176;height=26;fillColor=none;strokeColor=#000000;fontSize=12;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="0" y="0" width="1120" height="621" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle" value="«part»&lt;br&gt;&lt;b&gt;vehicle : Vehicle&lt;/b&gt;" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#fafafa;strokeColor=#000000;fontSize=12;container=1;collapsible=0;recursiveResize=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="54" width="1064" height="539" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle--attributes-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="vehicle" connectable="0">
+          <mxGeometry x="0" y="47" width="1064" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle--attributes" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;attributes&lt;/div&gt;&lt;div&gt;:&amp;gt;&amp;gt; mass = 1000 [kg]&lt;/div&gt;&lt;div&gt;airFrictionCoefficient = 0.2&lt;/div&gt;&lt;div&gt;efficiency&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="vehicle" connectable="0">
+          <mxGeometry x="0" y="49" width="1064" height="73" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle--actions-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="vehicle" connectable="0">
+          <mxGeometry x="0" y="122" width="1064" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle--actions" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;actions&lt;/div&gt;&lt;div&gt;vehicleBehavior : ContinuousStateSpaceDynamics&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="vehicle" connectable="0">
+          <mxGeometry x="0" y="124" width="1064" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle-battery" value="«part»&lt;br&gt;&lt;b&gt;battery : Battery&lt;/b&gt;" style="rounded=1;arcSize=11;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="vehicle">
+          <mxGeometry x="16" y="342" width="290" height="181" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle-battery--attributes-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="vehicle-battery" connectable="0">
+          <mxGeometry x="0" y="47" width="290" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle-battery--attributes" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;attributes&lt;/div&gt;&lt;div&gt;^baseVoltage :&amp;gt; ISQ::electricPotential&lt;/div&gt;&lt;div&gt;^socInit : ScalarValues::Real&lt;/div&gt;&lt;div&gt;^capacity :&amp;gt; ISQ::electricCharge&lt;/div&gt;&lt;div&gt;^internalResistance :&amp;gt; ISQ::resistance&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="vehicle-battery" connectable="0">
+          <mxGeometry x="0" y="49" width="290" height="89" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle-battery--actions-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="vehicle-battery" connectable="0">
+          <mxGeometry x="0" y="138" width="290" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle-battery--actions" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;actions&lt;/div&gt;&lt;div&gt;batteryBehavior : ContinuousStateSpaceDynamics&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="vehicle-battery" connectable="0">
+          <mxGeometry x="0" y="140" width="290" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle-battery-batteryBehavior.output" value="→" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=10;spacing=0;spacingTop=-2;" vertex="1" parent="vehicle-battery">
+          <mxGeometry x="1" y="0.5" width="12" height="12" relative="1" as="geometry">
+            <mxPoint x="-6" y="-6" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vehicle-battery-batteryBehavior.output-label" value="batteryBehavior.output : BatteryOutput" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=11;spacing=0;whiteSpace=nowrap;" vertex="1" parent="vehicle-battery-batteryBehavior.output" connectable="0">
+          <mxGeometry x="13" y="13" width="190" height="15" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle-motor" value="«part»&lt;br&gt;&lt;b&gt;motor : Motor&lt;/b&gt;" style="rounded=1;arcSize=13;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="vehicle">
+          <mxGeometry x="764" y="173" width="284" height="149" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle-motor--attributes-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="vehicle-motor" connectable="0">
+          <mxGeometry x="0" y="47" width="284" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle-motor--attributes" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;attributes&lt;/div&gt;&lt;div&gt;^motR :&amp;gt; ISQ::resistance&lt;/div&gt;&lt;div&gt;^motL :&amp;gt; ISQ::inductance&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="vehicle-motor" connectable="0">
+          <mxGeometry x="0" y="49" width="284" height="57" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle-motor--actions-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="vehicle-motor" connectable="0">
+          <mxGeometry x="0" y="106" width="284" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle-motor--actions" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;actions&lt;/div&gt;&lt;div&gt;motorBehavior : ContinuousStateSpaceDynamics&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="vehicle-motor" connectable="0">
+          <mxGeometry x="0" y="108" width="284" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle-motor-motorBehavior.input" value="→" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=10;spacing=0;spacingTop=-2;" vertex="1" parent="vehicle-motor">
+          <mxGeometry x="0" y="0.6801" width="12" height="12" relative="1" as="geometry">
+            <mxPoint x="-6" y="-6" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vehicle-motor-motorBehavior.input-label" value="motorBehavior.input : MotorInput" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontSize=11;spacing=0;whiteSpace=nowrap;" vertex="1" parent="vehicle-motor-motorBehavior.input" connectable="0">
+          <mxGeometry x="-164" y="13" width="163" height="15" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle-motor-motorBehavior.output" value="←" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=10;spacing=0;spacingTop=-2;" vertex="1" parent="vehicle-motor">
+          <mxGeometry x="0" y="0.3199" width="12" height="12" relative="1" as="geometry">
+            <mxPoint x="-6" y="-6" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vehicle-motor-motorBehavior.output-label" value="motorBehavior.output : MotorOutput" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontSize=11;spacing=0;whiteSpace=nowrap;" vertex="1" parent="vehicle-motor-motorBehavior.output" connectable="0">
+          <mxGeometry x="-179" y="-16" width="178" height="15" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle-tire" value="«part»&lt;br&gt;&lt;b&gt;tire : Tire&lt;/b&gt;" style="rounded=1;arcSize=13;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="vehicle">
+          <mxGeometry x="36" y="173" width="270" height="149" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle-tire--attributes-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="vehicle-tire" connectable="0">
+          <mxGeometry x="0" y="47" width="270" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle-tire--attributes" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;attributes&lt;/div&gt;&lt;div&gt;^radius :&amp;gt; ISQ::length&lt;/div&gt;&lt;div&gt;^moment :&amp;gt; ISQ::momentOfInertia&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="vehicle-tire" connectable="0">
+          <mxGeometry x="0" y="49" width="270" height="57" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle-tire--actions-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="vehicle-tire" connectable="0">
+          <mxGeometry x="0" y="106" width="270" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle-tire--actions" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;actions&lt;/div&gt;&lt;div&gt;tireBehavior : ContinuousStateSpaceDynamics&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="vehicle-tire" connectable="0">
+          <mxGeometry x="0" y="108" width="270" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle-tire-tireBehavior.input" value="←" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=10;spacing=0;spacingTop=-2;" vertex="1" parent="vehicle-tire">
+          <mxGeometry x="1" y="0.3199" width="12" height="12" relative="1" as="geometry">
+            <mxPoint x="-6" y="-6" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vehicle-tire-tireBehavior.input-label" value="tireBehavior.input : TireInput" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=11;spacing=0;whiteSpace=nowrap;" vertex="1" parent="vehicle-tire-tireBehavior.input" connectable="0">
+          <mxGeometry x="13" y="-16" width="141" height="15" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle-tire-tireBehavior.output" value="→" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=10;spacing=0;spacingTop=-2;" vertex="1" parent="vehicle-tire">
+          <mxGeometry x="1" y="0.6801" width="12" height="12" relative="1" as="geometry">
+            <mxPoint x="-6" y="-6" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vehicle-tire-tireBehavior.output-label" value="tireBehavior.output : TireOutput" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=11;spacing=0;whiteSpace=nowrap;" vertex="1" parent="vehicle-tire-tireBehavior.output" connectable="0">
+          <mxGeometry x="13" y="13" width="156" height="15" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle-anon_flow1" value="«flow»" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=blockThin;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="vehicle-battery-batteryBehavior.output" target="vehicle-motor-motorBehavior.input">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-28" y="55.6" as="offset"/>
+            <Array as="points">
+              <mxPoint x="597" y="486.5"/>
+              <mxPoint x="597" y="328.3"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vehicle-anon_flow2" value="«flow»" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=blockThin;endFill=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="vehicle-motor-motorBehavior.output" target="vehicle-tire-tireBehavior.input">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="6" y="-10.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vehicle-anon_flow3" value="«flow»" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=blockThin;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="vehicle-tire-tireBehavior.output" target="vehicle-motor-motorBehavior.input">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="6" y="10.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

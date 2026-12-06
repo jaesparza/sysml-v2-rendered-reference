@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="466" height="510" viewBox="0 0 466 510" font-family="Helvetica, Arial, sans-serif" font-size="12">
+<rect x="0" y="0" width="466" height="510" fill="#ffffff"/>
+<g id="frame" class="frame"><rect x="1" y="1" width="464" height="508" fill="none" stroke="#000000" stroke-width="1"/>
+<path d="M1 27 H175 L185 17 V1" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="9" y="19" font-weight="bold" font-size="12">gv [package] ParameterTest</text></g>
+<g id="content" class="content" transform="translate(17,43)">
+<g id="ParameterTest-A" class="node def">
+<rect x="12" y="12" width="145" height="106" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="84.5" y="32" text-anchor="middle" font-size="11">«attribute def»</text>
+<text x="84.5" y="48" text-anchor="middle" font-weight="bold">A</text>
+<line x1="12" y1="59" x2="157" y2="59" stroke="#000000" stroke-width="1"/>
+<text x="84.5" y="75" text-anchor="middle" font-size="11" font-style="italic">attributes</text>
+<text x="20" y="91">x : ScalarValues::String</text>
+<text x="20" y="107">y : A</text>
+</g>
+<g id="ParameterTest-a" class="node usage">
+<rect x="25" y="178" width="120" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="85" y="198" text-anchor="middle" font-size="11">«attribute»</text>
+<text x="85" y="214" text-anchor="middle" font-weight="bold">a : A</text>
+</g>
+<g id="ParameterTest-F" class="node def">
+<rect x="12" y="261" width="165" height="106" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="94.5" y="281" text-anchor="middle" font-size="11">«calc def»</text>
+<text x="94.5" y="297" text-anchor="middle" font-weight="bold">F</text>
+<line x1="12" y1="308" x2="177" y2="308" stroke="#000000" stroke-width="1"/>
+<text x="94.5" y="324" text-anchor="middle" font-size="11" font-style="italic">items</text>
+<text x="20" y="340">in p : A</text>
+<text x="20" y="356">in q : ScalarValues::Integer</text>
+</g>
+<g id="ParameterTest-f" class="node usage">
+<rect x="201" y="261" width="120" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="261" y="281" text-anchor="middle" font-size="11">«attribute»</text>
+<text x="261" y="297" text-anchor="middle" font-weight="bold">f</text>
+</g>
+<g id="ParameterTest-g" class="node usage">
+<rect x="12" y="391" width="120" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="72" y="411" text-anchor="middle" font-size="11">«attribute»</text>
+<text x="72" y="427" text-anchor="middle" font-weight="bold">g</text>
+</g>
+<g id="ParameterTest-b" class="node usage">
+<rect x="156" y="391" width="120" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="216" y="411" text-anchor="middle" font-size="11">«attribute»</text>
+<text x="216" y="427" text-anchor="middle" font-weight="bold">b</text>
+</g>
+<g id="ParameterTest-c" class="node usage">
+<rect x="300" y="391" width="120" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="360" y="411" text-anchor="middle" font-size="11">«attribute»</text>
+<text x="360" y="427" text-anchor="middle" font-weight="bold">c</text>
+</g>
+<g id="typing-ParameterTest-a-ParameterTest-A" class="edge typing">
+<polyline points="85,178 85,118" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="6,4"/>
+<polygon points="85,118 91,130 79,130" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+</g></svg>

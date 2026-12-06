@@ -1,0 +1,14 @@
+$ sysml-render <all 96 example files> --gv "VehicleVariabilityModel" --out "rendered/Variability Examples" --format drawio,svg,png --check --quiet
+
+gv_VehicleVariabilityModel: 3 top-level nodes, 22 edges, layout 6 warnings, repeatable → gv_VehicleVariabilityModel.svg, gv_VehicleVariabilityModel.png, gv_VehicleVariabilityModel.drawio
+note: --check covers layout geometry and repeatability only; it does not confirm that every model element or relationship is drawn. Compare the diagrams with the model.
+
+--- stderr ---
+warning: gv_VehicleVariabilityModel: edge ':>> transmission [1]' runs over label ':>> engine [1]'
+warning: gv_VehicleVariabilityModel: edge 'providePowerFamily : ProvidePower→ProvidePower' has 5 bends
+warning: gv_VehicleVariabilityModel: edges 'vehicle : Vehicle→Vehicle' and '{subsets}' cross
+warning: gv_VehicleVariabilityModel: edges 'transmission [1]' and 'cylinder [2..*]' cross
+warning: gv_VehicleVariabilityModel: edges 'engine : Engine→Engine' and '{subsets}' cross
+warning: gv_VehicleVariabilityModel: edges 'transmission : Transmission→Transmission' and ':>> transmission [1]' cross
+
+exit 0

@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1053" height="623" viewBox="0 0 1053 623" font-family="Helvetica, Arial, sans-serif" font-size="12">
+<rect x="0" y="0" width="1053" height="623" fill="#ffffff"/>
+<g id="frame" class="frame"><rect x="1" y="1" width="1051" height="621" fill="none" stroke="#000000" stroke-width="1"/>
+<path d="M1 27 H229 L239 17 V1" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="9" y="19" font-weight="bold" font-size="12">gv [package] MassConstraintExample</text></g>
+<g id="content" class="content" transform="translate(17,43)">
+<g id="MassConstraintExample-Engine" class="node def">
+<rect x="506" y="276" width="120" height="90" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="566" y="296" text-anchor="middle" font-size="11">«part def»</text>
+<text x="566" y="312" text-anchor="middle" font-weight="bold">Engine</text>
+<line x1="506" y1="323" x2="626" y2="323" stroke="#000000" stroke-width="1"/>
+<text x="566" y="339" text-anchor="middle" font-size="11" font-style="italic">attributes</text>
+<text x="514" y="355">m :&gt; mass</text>
+</g>
+<g id="MassConstraintExample-Transmission" class="node def">
+<rect x="666" y="276" width="127" height="90" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="729.5" y="296" text-anchor="middle" font-size="11">«part def»</text>
+<text x="729.5" y="312" text-anchor="middle" font-weight="bold">Transmission</text>
+<line x1="666" y1="323" x2="793" y2="323" stroke="#000000" stroke-width="1"/>
+<text x="729.5" y="339" text-anchor="middle" font-size="11" font-style="italic">attributes</text>
+<text x="674" y="355">m :&gt; mass</text>
+</g>
+<g id="MassConstraintExample-Vehicle1" class="node def">
+<rect x="486" y="28" width="201" height="90" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="586.5" y="48" text-anchor="middle" font-size="11">«part def»</text>
+<text x="586.5" y="64" text-anchor="middle" font-weight="bold">Vehicle1</text>
+<line x1="486" y1="75" x2="687" y2="75" stroke="#000000" stroke-width="1"/>
+<text x="586.5" y="91" text-anchor="middle" font-size="11" font-style="italic">attributes</text>
+<text x="494" y="107">m : MassValue = eng.m + trans.m</text>
+</g>
+<g id="MassConstraintExample-Vehicle2" class="node def">
+<rect x="887" y="28" width="120" height="90" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="947" y="48" text-anchor="middle" font-size="11">«part def»</text>
+<text x="947" y="64" text-anchor="middle" font-weight="bold">Vehicle2</text>
+<line x1="887" y1="75" x2="1007" y2="75" stroke="#000000" stroke-width="1"/>
+<text x="947" y="91" text-anchor="middle" font-size="11" font-style="italic">attributes</text>
+<text x="895" y="107">m : MassValue</text>
+</g>
+<g id="MassConstraintExample-MassConstraint3" class="node def">
+<rect x="12" y="402" width="193" height="106" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="108.5" y="422" text-anchor="middle" font-size="11">«constraint def»</text>
+<text x="108.5" y="438" text-anchor="middle" font-weight="bold">MassConstraint3</text>
+<line x1="12" y1="449" x2="205" y2="449" stroke="#000000" stroke-width="1"/>
+<text x="108.5" y="465" text-anchor="middle" font-size="11" font-style="italic">items</text>
+<text x="20" y="481">in totalMass : MassValue</text>
+<text x="20" y="497">in partMasses : MassValue [0..*]</text>
+</g>
+<g id="MassConstraintExample-Vehicle3" class="node def">
+<rect x="229" y="402" width="120" height="149" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="289" y="422" text-anchor="middle" font-size="11">«part def»</text>
+<text x="289" y="438" text-anchor="middle" font-weight="bold">Vehicle3</text>
+<line x1="229" y1="449" x2="349" y2="449" stroke="#000000" stroke-width="1"/>
+<text x="289" y="465" text-anchor="middle" font-size="11" font-style="italic">parts</text>
+<text x="237" y="481">eng</text>
+<text x="237" y="497">trans</text>
+<line x1="229" y1="508" x2="349" y2="508" stroke="#000000" stroke-width="1"/>
+<text x="289" y="524" text-anchor="middle" font-size="11" font-style="italic">attributes</text>
+<text x="237" y="540">m : MassValue</text>
+</g>
+<g id="MassConstraintExample-MassConstraint4" class="node def">
+<rect x="12" y="12" width="193" height="106" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="108.5" y="32" text-anchor="middle" font-size="11">«constraint def»</text>
+<text x="108.5" y="48" text-anchor="middle" font-weight="bold">MassConstraint4</text>
+<line x1="12" y1="59" x2="205" y2="59" stroke="#000000" stroke-width="1"/>
+<text x="108.5" y="75" text-anchor="middle" font-size="11" font-style="italic">items</text>
+<text x="20" y="91">in totalMass : MassValue</text>
+<text x="20" y="107">in partMasses : MassValue [0..*]</text>
+</g>
+<g id="MassConstraintExample-mc" class="node usage">
+<rect x="12" y="260" width="193" height="106" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="108.5" y="280" text-anchor="middle" font-size="11">«constraint»</text>
+<text x="108.5" y="296" text-anchor="middle" font-weight="bold">mc : MassConstraint4</text>
+<line x1="12" y1="307" x2="205" y2="307" stroke="#000000" stroke-width="1"/>
+<text x="108.5" y="323" text-anchor="middle" font-size="11" font-style="italic">items</text>
+<text x="20" y="339">in totalMass : MassValue</text>
+<text x="20" y="355">in partMasses : MassValue [0..*]</text>
+</g>
+<g id="MassConstraintExample-Vehicle4" class="node def">
+<rect x="727" y="28" width="120" height="90" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="787" y="48" text-anchor="middle" font-size="11">«part def»</text>
+<text x="787" y="64" text-anchor="middle" font-weight="bold">Vehicle4</text>
+<line x1="727" y1="75" x2="847" y2="75" stroke="#000000" stroke-width="1"/>
+<text x="787" y="91" text-anchor="middle" font-size="11" font-style="italic">attributes</text>
+<text x="735" y="107">m : MassValue</text>
+</g>
+<g id="MassConstraintExample-MassLimit" class="node def">
+<rect x="373" y="402" width="154" height="106" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="450" y="422" text-anchor="middle" font-size="11">«constraint def»</text>
+<text x="450" y="438" text-anchor="middle" font-weight="bold">MassLimit</text>
+<line x1="373" y1="449" x2="527" y2="449" stroke="#000000" stroke-width="1"/>
+<text x="450" y="465" text-anchor="middle" font-size="11" font-style="italic">items</text>
+<text x="381" y="481">in mass : MassValue</text>
+<text x="381" y="497">in maxMass : MassValue</text>
+</g>
+<g id="MassConstraintExample-Vehicle5" class="node def">
+<rect x="245" y="28" width="201" height="90" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="345.5" y="48" text-anchor="middle" font-size="11">«part def»</text>
+<text x="345.5" y="64" text-anchor="middle" font-weight="bold">Vehicle5</text>
+<line x1="245" y1="75" x2="446" y2="75" stroke="#000000" stroke-width="1"/>
+<text x="345.5" y="91" text-anchor="middle" font-size="11" font-style="italic">attributes</text>
+<text x="253" y="107">m : MassValue = eng.m + trans.m</text>
+</g>
+<g id="composition-MassConstraintExample-Vehicle1-MassConstraintExample-Engine-eng" class="edge composition">
+<polyline points="556,118 556,276" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="556,118 561,124 556,130 551,124" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="571.5" y="267" text-anchor="middle" font-size="11">eng</text>
+</g>
+<g id="composition-MassConstraintExample-Vehicle1-MassConstraintExample-Transmission-trans" class="edge composition">
+<polyline points="617,118 617,148 707,148 707,276" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="617,118 622,124 617,130 612,124" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="725.5" y="267" text-anchor="middle" font-size="11">trans</text>
+</g>
+<g id="composition-MassConstraintExample-Vehicle2-MassConstraintExample-Engine-eng" class="edge composition">
+<polyline points="930,118 930,180 616,180 616,276" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="930,118 935,124 930,130 925,124" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="631.5" y="267" text-anchor="middle" font-size="11">eng</text>
+</g>
+<g id="composition-MassConstraintExample-Vehicle2-MassConstraintExample-Transmission-trans" class="edge composition">
+<polyline points="964,118 964,212 783,212 783,276" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="964,118 969,124 964,130 959,124" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="801.5" y="267" text-anchor="middle" font-size="11">trans</text>
+</g>
+<g id="typing-MassConstraintExample-mc-MassConstraintExample-MassConstraint4" class="edge typing">
+<polyline points="109,260 109,118" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="6,4"/>
+<polygon points="109,118 115,130 103,130" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+<g id="composition-MassConstraintExample-Vehicle4-MassConstraintExample-Engine-eng" class="edge composition">
+<polyline points="770,118 770,164 586,164 586,276" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="770,118 775,124 770,130 765,124" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="601.5" y="267" text-anchor="middle" font-size="11">eng</text>
+</g>
+<g id="composition-MassConstraintExample-Vehicle4-MassConstraintExample-Transmission-trans" class="edge composition">
+<polyline points="804,118 804,196 745,196 745,276" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="804,118 809,124 804,130 799,124" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="763.5" y="267" text-anchor="middle" font-size="11">trans</text>
+</g>
+<g id="composition-MassConstraintExample-Vehicle5-MassConstraintExample-Engine-eng" class="edge composition">
+<polyline points="315,118 315,212 517,212 517,276" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="315,118 320,124 315,130 310,124" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="532.5" y="267" text-anchor="middle" font-size="11">eng</text>
+</g>
+<g id="composition-MassConstraintExample-Vehicle5-MassConstraintExample-Transmission-trans" class="edge composition">
+<polyline points="376,118 376,196 676,196 676,276" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="376,118 381,124 376,130 371,124" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="657.5" y="250" text-anchor="middle" font-size="11">trans</text>
+</g>
+</g></svg>

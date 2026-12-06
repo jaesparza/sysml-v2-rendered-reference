@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1336" height="822" viewBox="0 0 1336 822" font-family="Helvetica, Arial, sans-serif" font-size="12">
+<rect x="0" y="0" width="1336" height="822" fill="#ffffff"/>
+<g id="frame" class="frame"><rect x="1" y="1" width="1334" height="820" fill="none" stroke="#000000" stroke-width="1"/>
+<path d="M1 27 H364 L374 17 V1" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="9" y="19" font-weight="bold" font-size="12">iv [part] SimpleVehicleModel::MissionContext::missionContext</text></g>
+<g id="content" class="content" transform="translate(17,43)">
+<g id="missionContext" class="node usage">
+<rect x="12" y="12" width="1278" height="738" rx="10" ry="10" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<text x="651" y="32" text-anchor="middle" font-size="11">«part»</text>
+<text x="651" y="48" text-anchor="middle" font-weight="bold">missionContext : ContextDefinitions::MissionContext</text>
+<line x1="12" y1="59" x2="1290" y2="59" stroke="#000000" stroke-width="1"/>
+<text x="651" y="75" text-anchor="middle" font-size="11" font-style="italic">attributes</text>
+<text x="20" y="91">transportTime :&gt; ISQ::time</text>
+<text x="20" y="107">^time : TimeValue</text>
+<text x="20" y="123">^spatialCF : CartesianSpatial3dCoordinateFrame [1]</text>
+<text x="20" y="139">^velocityCF : CartesianVelocity3dCoordinateFrame [1] = spatialCF / s</text>
+<text x="20" y="155">^accelarationCF : CartesianAcceleration3dCoordinateFrame [1] = velocityCF / s</text>
+</g>
+<g id="missionContext-road" class="node usage">
+<rect x="38" y="335.17" width="197" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="136.5" y="355.17" text-anchor="middle" font-size="11">«part»</text>
+<text x="136.5" y="371.17" text-anchor="middle" font-weight="bold">road : ContextDefinitions::Road</text>
+</g>
+<g id="missionContext-driver" class="node usage">
+<rect x="28" y="525.83" width="207" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="131.5" y="545.83" text-anchor="middle" font-size="11">«part»</text>
+<text x="131.5" y="561.83" text-anchor="middle" font-weight="bold">driver : ContextDefinitions::Driver</text>
+</g>
+<g id="missionContext-passenger1" class="node usage">
+<rect x="52" y="268.17" width="269" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="186.5" y="288.17" text-anchor="middle" font-size="11">«part»</text>
+<text x="186.5" y="304.17" text-anchor="middle" font-weight="bold">passenger1 : ContextDefinitions::Passenger</text>
+</g>
+<g id="missionContext-vehicle_b_1" class="node usage">
+<rect x="541" y="174" width="733" height="560" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="907.5" y="194" text-anchor="middle" font-size="11">«part»</text>
+<text x="907.5" y="210" text-anchor="middle" font-weight="bold">vehicle_b_1</text>
+<line x1="541" y1="221" x2="1274" y2="221" stroke="#000000" stroke-width="1"/>
+<text x="907.5" y="237" text-anchor="middle" font-size="11" font-style="italic">parts</text>
+<text x="549" y="253">^fuelTank : FuelTank</text>
+<text x="549" y="269">^frontAxleAssembly : AxleAssembly</text>
+<text x="549" y="285">^rearAxleAssembly : AxleAssembly</text>
+<text x="549" y="301">^starterMotor : StarterMotor</text>
+<text x="549" y="317">^engine : Engine</text>
+<text x="549" y="333">^transmission : Transmission</text>
+<text x="549" y="349">^driveshaft : Driveshaft</text>
+<text x="549" y="365">^vehicleSoftware : VehicleSoftware</text>
+<text x="549" y="381">^speedSensor : SpeedSensor</text>
+<text x="549" y="397">^bodyAssy : BodyAssy</text>
+<text x="549" y="413">^interior</text>
+<line x1="541" y1="424" x2="1274" y2="424" stroke="#000000" stroke-width="1"/>
+<text x="907.5" y="440" text-anchor="middle" font-size="11" font-style="italic">ports</text>
+<text x="549" y="456">^fuelCmdPort : FuelCmdPort</text>
+<text x="549" y="472">^setSpeedPort : ~SetSpeedPort</text>
+<text x="549" y="488">^statusPort : StatusPort</text>
+<line x1="541" y1="499" x2="1274" y2="499" stroke="#000000" stroke-width="1"/>
+<text x="907.5" y="515" text-anchor="middle" font-size="11" font-style="italic">attributes</text>
+<text x="549" y="531">:&gt;&gt; position3dVector = (0, 0, 0) [spatialCF]</text>
+<text x="549" y="547">^mass = dryMass + cargoMass + fuelTank.fuel.fuelMass</text>
+<text x="549" y="563">^dryMass = sum (partMasses)</text>
+<text x="549" y="579">^cargoMass = 0 [kg]</text>
+<text x="549" y="595">^partMasses = (fuelTank.mass, frontAxleAssembly.mass, rearAxleAssembly.mass, engine.mass, transmission.mass, driveshaft.mass)</text>
+<text x="549" y="611">^avgFuelEconomy :&gt; distancePerVolume</text>
+<text x="549" y="627">^position :&gt; ISQ::length</text>
+<text x="549" y="643">^velocity :&gt; ISQ::speed</text>
+<text x="549" y="659">^acceleration :&gt; ISQ::acceleration</text>
+<text x="549" y="675">^electricalPower :&gt; ISQ::power</text>
+<text x="549" y="691">^Tmax :&gt; ISQ::temperature</text>
+<text x="549" y="707">^maintenanceTime : Time::DateTime</text>
+<text x="549" y="723">^brakePedalDepressed : Boolean</text>
+</g>
+<g id="missionContext-anon_connection1" class="edge connection">
+<polyline points="241,549.33 535,549.33" fill="none" stroke="#000000" stroke-width="1"/>
+</g>
+<g id="missionContext-anon_connection2" class="edge connection">
+<polyline points="235,358.67 535,358.67" fill="none" stroke="#000000" stroke-width="1"/>
+</g>
+<g id="missionContext-driver-handPort" class="port">
+<rect x="229" y="543.33" width="12" height="12" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="235" y="552.83" text-anchor="middle" font-size="10">→</text>
+<text x="242" y="568.33" text-anchor="start" font-size="11">handPort : HandPort</text>
+</g>
+<g id="missionContext-vehicle_b_1-ignitionCmdPort" class="port">
+<rect x="535" y="543.33" width="12" height="12" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="541" y="552.83" text-anchor="middle" font-size="10">→</text>
+<text x="534" y="568.33" text-anchor="end" font-size="11">ignitionCmdPort : IgnitionCmdPort</text>
+</g>
+<g id="missionContext-vehicle_b_1-vehicleToRoadPort" class="port">
+<rect x="535" y="352.67" width="12" height="12" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="534" y="348.67" text-anchor="end" font-size="11">vehicleToRoadPort</text>
+</g>
+</g></svg>

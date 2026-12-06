@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="812" viewBox="0 0 1060 812" font-family="Helvetica, Arial, sans-serif" font-size="12">
+<rect x="0" y="0" width="1060" height="812" fill="#ffffff"/>
+<g id="frame" class="frame"><rect x="1" y="1" width="1058" height="810" fill="none" stroke="#000000" stroke-width="1"/>
+<path d="M1 27 H170 L180 17 V1" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="9" y="19" font-weight="bold" font-size="12">gv [package] AHFProfileLib</text></g>
+<g id="content" class="content" transform="translate(17,43)">
+<g id="AHFProfileLib-SD" class="node def">
+<rect x="154" y="12" width="150" height="122" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="229" y="32" text-anchor="middle" font-size="11">«port def»</text>
+<text x="229" y="48" text-anchor="middle" font-weight="bold">SD</text>
+<line x1="154" y1="59" x2="304" y2="59" stroke="#000000" stroke-width="1"/>
+<text x="229" y="75" text-anchor="middle" font-size="11" font-style="italic">attributes</text>
+<text x="162" y="91">serviceDefinition : String</text>
+<text x="162" y="107">serviceURL : String</text>
+<text x="162" y="123">intrfce_protocol : String</text>
+</g>
+<g id="AHFProfileLib-SysLocalCloudsDesign" class="node def">
+<rect x="390" y="87" width="151" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="465.5" y="107" text-anchor="middle" font-size="11">«part def»</text>
+<text x="465.5" y="123" text-anchor="middle" font-weight="bold">SysLocalCloudsDesign</text>
+</g>
+<g id="AHFProfileLib-system_of_systems" class="node usage">
+<rect x="762" y="363" width="252" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="888" y="383" text-anchor="middle" font-size="11">«part»</text>
+<text x="888" y="399" text-anchor="middle" font-weight="bold">system_of_systems : SysLocalCloudsDD</text>
+</g>
+<g id="AHFProfileLib-LocalCloudDesign" class="node def">
+<rect x="351" y="222.67" width="184" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="443" y="242.67" text-anchor="middle" font-size="11">«part def»</text>
+<text x="443" y="258.67" text-anchor="middle" font-weight="bold">LocalCloudDesign</text>
+</g>
+<g id="AHFProfileLib-SysD" class="node def">
+<rect x="295" y="363" width="130" height="165" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="360" y="383" text-anchor="middle" font-size="11">«part def»</text>
+<text x="360" y="399" text-anchor="middle" font-weight="bold">SysD</text>
+<line x1="295" y1="410" x2="425" y2="410" stroke="#000000" stroke-width="1"/>
+<text x="360" y="426" text-anchor="middle" font-size="11" font-style="italic">ports</text>
+<text x="303" y="442">services : SD [1..*]</text>
+<line x1="295" y1="453" x2="425" y2="453" stroke="#000000" stroke-width="1"/>
+<text x="360" y="469" text-anchor="middle" font-size="11" font-style="italic">attributes</text>
+<text x="303" y="485">systemname : String</text>
+<text x="303" y="501">address : String</text>
+<text x="303" y="517">portno : Integer</text>
+</g>
+<g id="AHFProfileLib-IDD" class="node def">
+<rect x="12" y="194" width="139" height="90" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="81.5" y="214" text-anchor="middle" font-size="11">«port def»</text>
+<text x="81.5" y="230" text-anchor="middle" font-weight="bold">IDD</text>
+<line x1="12" y1="241" x2="151" y2="241" stroke="#000000" stroke-width="1"/>
+<text x="81.5" y="257" text-anchor="middle" font-size="11" font-style="italic">attributes</text>
+<text x="20" y="273">encoding_kind : String</text>
+</g>
+<g id="AHFProfileLib-SDDD" class="node def">
+<rect x="191" y="194" width="120" height="90" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="251" y="214" text-anchor="middle" font-size="11">«port def»</text>
+<text x="251" y="230" text-anchor="middle" font-weight="bold">SDDD</text>
+<line x1="191" y1="241" x2="311" y2="241" stroke="#000000" stroke-width="1"/>
+<text x="251" y="257" text-anchor="middle" font-size="11" font-style="italic">ports</text>
+<text x="199" y="273">idds : IDD [*]</text>
+</g>
+<g id="AHFProfileLib-SysLocalCloudsDD" class="node def">
+<rect x="575" y="222.67" width="130" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="640" y="242.67" text-anchor="middle" font-size="11">«part def»</text>
+<text x="640" y="258.67" text-anchor="middle" font-weight="bold">SysLocalCloudsDD</text>
+</g>
+<g id="AHFProfileLib-LocalCloudDD" class="node def">
+<rect x="476" y="396" width="222" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="587" y="416" text-anchor="middle" font-size="11">«part def»</text>
+<text x="587" y="432" text-anchor="middle" font-weight="bold">LocalCloudDD</text>
+</g>
+<g id="AHFProfileLib-SysDD" class="node def">
+<rect x="314" y="607" width="129" height="133" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="378.5" y="627" text-anchor="middle" font-size="11">«part def»</text>
+<text x="378.5" y="643" text-anchor="middle" font-weight="bold">SysDD</text>
+<line x1="314" y1="654" x2="443" y2="654" stroke="#000000" stroke-width="1"/>
+<text x="378.5" y="670" text-anchor="middle" font-size="11" font-style="italic">ports</text>
+<text x="322" y="686">:&gt;&gt; services : SDDD</text>
+<line x1="314" y1="697" x2="443" y2="697" stroke="#000000" stroke-width="1"/>
+<text x="378.5" y="713" text-anchor="middle" font-size="11" font-style="italic">actions</text>
+<text x="322" y="729">ServiceMethod [1..*]</text>
+</g>
+<g id="composition-AHFProfileLib-SysLocalCloudsDesign-AHFProfileLib-LocalCloudDesign-locclouds__1..__" class="edge composition">
+<polyline points="443,134 443,222.67" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="443,134 448,140 443,146 438,140" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="485" y="213.67" text-anchor="middle" font-size="11">locclouds [1..*]</text>
+</g>
+<g id="typing-AHFProfileLib-system_of_systems-AHFProfileLib-SysLocalCloudsDD" class="edge typing">
+<polyline points="888,363 888,314 659,314 659,269.67" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="6,4"/>
+<polygon points="659,269.67 665,281.67 653,281.67" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+<g id="composition-AHFProfileLib-LocalCloudDesign-AHFProfileLib-SysD-systems__1..__" class="edge composition">
+<polyline points="387.5,269.67 387.5,363" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="387.5,269.67 392.5,275.67 387.5,281.67 382.5,275.67" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="427" y="354" text-anchor="middle" font-size="11">systems [1..*]</text>
+</g>
+<g id="specialization-AHFProfileLib-IDD-AHFProfileLib-SD" class="edge specialization">
+<polyline points="82,194 82,164 207,164 207,134" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="207,134 213,146 201,146" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+<g id="specialization-AHFProfileLib-SDDD-AHFProfileLib-SD" class="edge specialization">
+<polyline points="251,194 251,134" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="251,134 257,146 245,146" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+<g id="specialization-AHFProfileLib-SysLocalCloudsDD-AHFProfileLib-SysLocalCloudsDesign" class="edge specialization">
+<polyline points="640,222.67 640,164 488,164 488,134" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="488,134 494,146 482,146" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+<g id="composition-AHFProfileLib-SysLocalCloudsDD-AHFProfileLib-LocalCloudDD-____locclouds__1..__" class="edge composition">
+<polyline points="621,269.67 621,396" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="621,269.67 626,275.67 621,281.67 616,275.67" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="672.5" y="387" text-anchor="middle" font-size="11">:&gt;&gt; locclouds [1..*]</text>
+</g>
+<g id="specialization-AHFProfileLib-LocalCloudDD-AHFProfileLib-LocalCloudDesign" class="edge specialization">
+<polyline points="512,396 512,269.67" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="512,269.67 518,281.67 506,281.67" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+<g id="composition-AHFProfileLib-LocalCloudDD-AHFProfileLib-SysDD-____systems__1..__" class="edge composition">
+<polyline points="587,443 587,558 433,558 433,607" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="587,443 592,449 587,455 582,449" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="481.5" y="598" text-anchor="middle" font-size="11">:&gt;&gt; systems [1..*]</text>
+</g>
+<g id="specialization-AHFProfileLib-SysDD-AHFProfileLib-SysD" class="edge specialization">
+<polyline points="360,607 360,528" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="360,528 366,540 354,540" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+</g></svg>

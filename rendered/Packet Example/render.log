@@ -1,0 +1,7 @@
+$ sysml-render <all 96 example files> --gv "Packet Usage" --gv "Packets" --out "rendered/Packet Example" --format drawio,svg,png --check --quiet
+
+gv_Packet_Usage: 3 top-level nodes, 0 edges, layout ok, repeatable → gv_Packet_Usage.svg, gv_Packet_Usage.png, gv_Packet_Usage.drawio
+gv_Packets: 4 top-level nodes, 1 edges, layout ok, repeatable → gv_Packets.svg, gv_Packets.png, gv_Packets.drawio
+note: --check covers layout geometry and repeatability only; it does not confirm that every model element or relationship is drawn. Compare the diagrams with the model.
+
+exit 0

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="338" height="453" viewBox="0 0 338 453" font-family="Helvetica, Arial, sans-serif" font-size="12">
+<rect x="0" y="0" width="338" height="453" fill="#ffffff"/>
+<g id="frame" class="frame"><rect x="1" y="1" width="336" height="451" fill="none" stroke="#000000" stroke-width="1"/>
+<path d="M1 27 H141 L151 17 V1" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="9" y="19" font-weight="bold" font-size="12">gv [package] ItemTest</text></g>
+<g id="content" class="content" transform="translate(17,43)">
+<g id="ItemTest-f" class="node usage">
+<rect x="172" y="334" width="120" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="232" y="354" text-anchor="middle" font-size="11">«item»</text>
+<text x="232" y="370" text-anchor="middle" font-weight="bold">f : A</text>
+</g>
+<g id="ItemTest-A" class="node def">
+<rect x="67" y="173" width="166" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="150" y="193" text-anchor="middle" font-size="11">«item def»</text>
+<text x="150" y="209" text-anchor="middle" font-weight="bold">A</text>
+</g>
+<g id="ItemTest-B" class="node def">
+<rect x="12" y="334" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="72" y="354" text-anchor="middle" font-size="11">«item def»</text>
+<text x="72" y="370" text-anchor="middle" font-weight="bold" font-style="italic">B</text>
+</g>
+<g id="ItemTest-C" class="node def">
+<rect x="12" y="12" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="72" y="32" text-anchor="middle" font-size="11">«part def»</text>
+<text x="72" y="48" text-anchor="middle" font-weight="bold">C</text>
+</g>
+<g id="ItemTest-P" class="node def">
+<rect x="172" y="12" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="232" y="32" text-anchor="middle" font-size="11">«port def»</text>
+<text x="232" y="48" text-anchor="middle" font-weight="bold">P</text>
+</g>
+<g id="typing-ItemTest-f-ItemTest-A" class="edge typing">
+<polyline points="210,334 210,220" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="6,4"/>
+<polygon points="210,220 216,232 204,232" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+<g id="composition-ItemTest-A-ItemTest-B-b" class="edge composition">
+<polyline points="78,220 78,334" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="78,220 83,226 78,232 73,226" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="87.5" y="325" text-anchor="middle" font-size="11">b</text>
+</g>
+<g id="reference-ItemTest-A-ItemTest-C-c" class="edge reference">
+<polyline points="78,173 78,59" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="78,173 73,167 78,161 83,167" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="87" y="77" text-anchor="middle" font-size="11">c</text>
+</g>
+<g id="composition-ItemTest-B-ItemTest-A-a" class="edge composition">
+<polyline points="122,334 122,220" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="122,334 117,328 122,322 127,328" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="131.5" y="238" text-anchor="middle" font-size="11">a</text>
+</g>
+<g id="reference-ItemTest-C-ItemTest-A-y" class="edge reference">
+<polyline points="116.5,59 116.5,173" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="116.5,59 121.5,65 116.5,71 111.5,65" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="125.5" y="164" text-anchor="middle" font-size="11">y</text>
+</g>
+<g id="reference-ItemTest-C-ItemTest-B-y" class="edge reference">
+<polyline points="46,59 46,334" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="46,59 51,65 46,71 41,65" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="55" y="325" text-anchor="middle" font-size="11">y</text>
+</g>
+<g id="composition-ItemTest-P-ItemTest-A-a1" class="edge composition">
+<polyline points="215,59 215,108 163.5,108 163.5,173" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="215,59 220,65 215,71 210,65" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="176" y="164" text-anchor="middle" font-size="11">a1</text>
+</g>
+<g id="composition-ItemTest-P-ItemTest-A-a2" class="edge composition">
+<polyline points="249,59 249,124 196.5,124 196.5,173" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="249,59 254,65 249,71 244,65" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="209" y="164" text-anchor="middle" font-size="11">a2</text>
+</g>
+</g></svg>

@@ -1,0 +1,329 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2393.67" height="1768" viewBox="0 0 2393.67 1768" font-family="Helvetica, Arial, sans-serif" font-size="12">
+<rect x="0" y="0" width="2393.67" height="1768" fill="#ffffff"/>
+<g id="frame" class="frame"><rect x="1" y="1" width="2391.67" height="1766" fill="none" stroke="#000000" stroke-width="1"/>
+<path d="M1 27 H223 L233 17 V1" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="9" y="19" font-weight="bold" font-size="12">gv [package] VehicleVariabilityModel</text></g>
+<g id="content" class="content" transform="translate(17,43)">
+<g id="VehicleVariabilityModel-DesignModel" class="node package">
+<rect x="32" y="47" width="40" height="10" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<rect x="32" y="57" width="2315.67" height="725" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<text x="1189.83" y="77" text-anchor="middle" font-size="11">«package»</text>
+<text x="1189.83" y="93" text-anchor="middle" font-weight="bold">DesignModel</text>
+</g>
+<g id="VehicleVariabilityModel-DesignModel-PartDefinitions" class="node package">
+<rect x="1136" y="523" width="40" height="10" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<rect x="1136" y="533" width="1164.67" height="198" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<text x="1718.33" y="553" text-anchor="middle" font-size="11">«package»</text>
+<text x="1718.33" y="569" text-anchor="middle" font-weight="bold">PartDefinitions</text>
+</g>
+<g id="VehicleVariabilityModel-DesignModel-PartDefinitions-Vehicle" class="node def">
+<rect x="2164.67" y="668" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="2224.67" y="688" text-anchor="middle" font-size="11">«part def»</text>
+<text x="2224.67" y="704" text-anchor="middle" font-weight="bold">Vehicle</text>
+</g>
+<g id="VehicleVariabilityModel-DesignModel-PartDefinitions-Diameter" class="node def">
+<rect x="1714.67" y="668" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="1774.67" y="688" text-anchor="middle" font-size="11">«attribute def»</text>
+<text x="1774.67" y="704" text-anchor="middle" font-weight="bold">Diameter</text>
+</g>
+<g id="VehicleVariabilityModel-DesignModel-PartDefinitions-Cylinder" class="node def">
+<rect x="1411.67" y="625" width="143" height="90" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="1483.17" y="645" text-anchor="middle" font-size="11">«part def»</text>
+<text x="1483.17" y="661" text-anchor="middle" font-weight="bold">Cylinder</text>
+<line x1="1411.67" y1="672" x2="1554.67" y2="672" stroke="#000000" stroke-width="1"/>
+<text x="1483.17" y="688" text-anchor="middle" font-size="11" font-style="italic">attributes</text>
+<text x="1419.67" y="704">diameter : Diameter [1]</text>
+</g>
+<g id="VehicleVariabilityModel-DesignModel-PartDefinitions-Engine" class="node def">
+<rect x="1854.67" y="648" width="138" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="1923.67" y="668" text-anchor="middle" font-size="11">«part def»</text>
+<text x="1923.67" y="684" text-anchor="middle" font-weight="bold">Engine</text>
+</g>
+<g id="VehicleVariabilityModel-DesignModel-PartDefinitions-Transmission" class="node def">
+<rect x="1152" y="640" width="232" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="1268" y="660" text-anchor="middle" font-size="11">«part def»</text>
+<text x="1268" y="676" text-anchor="middle" font-weight="bold">Transmission</text>
+</g>
+<g id="VehicleVariabilityModel-DesignModel-PartDefinitions-Sunroof" class="node def">
+<rect x="2012.67" y="640" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="2072.67" y="660" text-anchor="middle" font-size="11">«part def»</text>
+<text x="2072.67" y="676" text-anchor="middle" font-weight="bold">Sunroof</text>
+</g>
+<g id="VehicleVariabilityModel-DesignModel-PartDefinitions-AutoPort" class="node def">
+<rect x="1574.67" y="638" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="1634.67" y="658" text-anchor="middle" font-size="11">«port def»</text>
+<text x="1634.67" y="674" text-anchor="middle" font-weight="bold">AutoPort</text>
+</g>
+<g id="VehicleVariabilityModel-DesignModel-PartsTree" class="node package">
+<rect x="1240.33" y="147" width="40" height="10" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<rect x="1240.33" y="157" width="715" height="306" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<text x="1597.83" y="177" text-anchor="middle" font-size="11">«package»</text>
+<text x="1597.83" y="193" text-anchor="middle" font-weight="bold">PartsTree</text>
+</g>
+<g id="VehicleVariabilityModel-DesignModel-PartsTree-vehicle" class="node usage">
+<rect x="1819.33" y="246.4" width="120" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="1879.33" y="266.4" text-anchor="middle" font-size="11">«part»</text>
+<text x="1879.33" y="282.4" text-anchor="middle" font-weight="bold">vehicle : Vehicle</text>
+</g>
+<g id="VehicleVariabilityModel-DesignModel-PartsTree-engine" class="node usage">
+<rect x="1653.83" y="212" width="123" height="90" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="1715.33" y="232" text-anchor="middle" font-size="11">«part»</text>
+<text x="1715.33" y="248" text-anchor="middle" font-weight="bold">engine : Engine</text>
+<line x1="1653.83" y1="259" x2="1776.83" y2="259" stroke="#000000" stroke-width="1"/>
+<text x="1715.33" y="275" text-anchor="middle" font-size="11" font-style="italic">ports</text>
+<text x="1661.83" y="291">autoPort : AutoPort</text>
+</g>
+<g id="VehicleVariabilityModel-DesignModel-PartsTree-4cylEngine" class="node usage">
+<rect x="1585.33" y="357" width="120" height="90" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="1645.33" y="377" text-anchor="middle" font-size="11">«part»</text>
+<text x="1645.33" y="393" text-anchor="middle" font-weight="bold">4cylEngine</text>
+<line x1="1585.33" y1="404" x2="1705.33" y2="404" stroke="#000000" stroke-width="1"/>
+<text x="1645.33" y="420" text-anchor="middle" font-size="11" font-style="italic">parts</text>
+<text x="1593.33" y="436">:&gt;&gt; cylinder [4]</text>
+</g>
+<g id="VehicleVariabilityModel-DesignModel-PartsTree-6cylEngine" class="node usage">
+<rect x="1726.33" y="357" width="120" height="90" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="1786.33" y="377" text-anchor="middle" font-size="11">«part»</text>
+<text x="1786.33" y="393" text-anchor="middle" font-weight="bold">6cylEngine</text>
+<line x1="1726.33" y1="404" x2="1846.33" y2="404" stroke="#000000" stroke-width="1"/>
+<text x="1786.33" y="420" text-anchor="middle" font-size="11" font-style="italic">parts</text>
+<text x="1734.33" y="436">:&gt;&gt; cylinder [6]</text>
+</g>
+<g id="VehicleVariabilityModel-DesignModel-PartsTree-transmission" class="node usage">
+<rect x="1272.5" y="240.67" width="178" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="1361.5" y="260.67" text-anchor="middle" font-size="11">«part»</text>
+<text x="1361.5" y="276.67" text-anchor="middle" font-weight="bold">transmission : Transmission</text>
+</g>
+<g id="VehicleVariabilityModel-DesignModel-PartsTree-manualTransmission" class="node usage">
+<rect x="1427.33" y="357" width="138" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="1496.33" y="377" text-anchor="middle" font-size="11">«part»</text>
+<text x="1496.33" y="393" text-anchor="middle" font-weight="bold">manualTransmission</text>
+</g>
+<g id="VehicleVariabilityModel-DesignModel-PartsTree-automaticTransmission" class="node usage">
+<rect x="1256.33" y="357" width="151" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="1331.83" y="377" text-anchor="middle" font-size="11">«part»</text>
+<text x="1331.83" y="393" text-anchor="middle" font-weight="bold">automaticTransmission</text>
+</g>
+<g id="VehicleVariabilityModel-DesignModel-ActionDefinitions" class="node package">
+<rect x="604" y="335" width="40" height="10" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<rect x="604" y="345" width="432" height="118" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<text x="820" y="365" text-anchor="middle" font-size="11">«package»</text>
+<text x="820" y="381" text-anchor="middle" font-weight="bold">ActionDefinitions</text>
+</g>
+<g id="VehicleVariabilityModel-DesignModel-ActionDefinitions-GenerateTorque" class="node def">
+<rect x="900" y="400" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="960" y="420" text-anchor="middle" font-size="11">«action def»</text>
+<text x="960" y="436" text-anchor="middle" font-weight="bold">GenerateTorque</text>
+</g>
+<g id="VehicleVariabilityModel-DesignModel-ActionDefinitions-AmplifyTorque" class="node def">
+<rect x="760" y="400" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="820" y="420" text-anchor="middle" font-size="11">«action def»</text>
+<text x="820" y="436" text-anchor="middle" font-weight="bold">AmplifyTorque</text>
+</g>
+<g id="VehicleVariabilityModel-DesignModel-ActionDefinitions-ProvidePower" class="node def">
+<rect x="620" y="400" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="680" y="420" text-anchor="middle" font-size="11">«action def»</text>
+<text x="680" y="436" text-anchor="middle" font-weight="bold">ProvidePower</text>
+</g>
+<g id="VehicleVariabilityModel-DesignModel-ActionTree" class="node package">
+<rect x="59" y="523" width="40" height="10" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<rect x="59" y="533" width="1057" height="118" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<text x="587.5" y="553" text-anchor="middle" font-size="11">«package»</text>
+<text x="587.5" y="569" text-anchor="middle" font-weight="bold">ActionTree</text>
+</g>
+<g id="VehicleVariabilityModel-DesignModel-ActionTree-generateTorque4Cyl" class="node usage">
+<rect x="860" y="588" width="240" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="980" y="608" text-anchor="middle" font-size="11">«action»</text>
+<text x="980" y="624" text-anchor="middle" font-weight="bold">generateTorque4Cyl : GenerateTorque</text>
+</g>
+<g id="VehicleVariabilityModel-DesignModel-ActionTree-generateTorque6Cyl" class="node usage">
+<rect x="600" y="588" width="240" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="720" y="608" text-anchor="middle" font-size="11">«action»</text>
+<text x="720" y="624" text-anchor="middle" font-weight="bold">generateTorque6Cyl : GenerateTorque</text>
+</g>
+<g id="VehicleVariabilityModel-DesignModel-ActionTree-amplifyTorqueManual" class="node usage">
+<rect x="345" y="588" width="235" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="462.5" y="608" text-anchor="middle" font-size="11">«action»</text>
+<text x="462.5" y="624" text-anchor="middle" font-weight="bold">amplifyTorqueManual : AmplifyTorque</text>
+</g>
+<g id="VehicleVariabilityModel-DesignModel-ActionTree-amplifyTorqueAutomatic" class="node usage">
+<rect x="75" y="588" width="250" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="200" y="608" text-anchor="middle" font-size="11">«action»</text>
+<text x="200" y="624" text-anchor="middle" font-weight="bold">amplifyTorqueAutomatic : AmplifyTorque</text>
+</g>
+<g id="VehicleVariabilityModel-150__Model" class="node package">
+<rect x="1392" y="927" width="40" height="10" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<rect x="1392" y="937" width="686.33" height="411" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<text x="1735.17" y="957" text-anchor="middle" font-size="11">«package»</text>
+<text x="1735.17" y="973" text-anchor="middle" font-weight="bold">150% Model</text>
+</g>
+<g id="VehicleVariabilityModel-150__Model-PartsTree" class="node package">
+<rect x="1685" y="997" width="40" height="10" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<rect x="1685" y="1007" width="377.33" height="320" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<text x="1873.67" y="1027" text-anchor="middle" font-size="11">«package»</text>
+<text x="1873.67" y="1043" text-anchor="middle" font-weight="bold">PartsTree</text>
+</g>
+<g id="VehicleVariabilityModel-150__Model-PartsTree-DiameterChoices" class="node def">
+<rect x="1701" y="1062" width="148" height="106" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="1775" y="1082" text-anchor="middle" font-size="11">«variation» «attribute def»</text>
+<text x="1775" y="1098" text-anchor="middle" font-weight="bold">DiameterChoices</text>
+<line x1="1701" y1="1109" x2="1849" y2="1109" stroke="#000000" stroke-width="1"/>
+<text x="1775" y="1125" text-anchor="middle" font-size="11" font-style="italic">attributes</text>
+<text x="1709" y="1141">diameterSmall</text>
+<text x="1709" y="1157">diameterLarge</text>
+</g>
+<g id="VehicleVariabilityModel-150__Model-PartsTree-EngineChoices" class="node def">
+<rect x="1816.67" y="1205" width="127" height="106" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="1880.17" y="1225" text-anchor="middle" font-size="11">«variation» «part def»</text>
+<text x="1880.17" y="1241" text-anchor="middle" font-weight="bold">EngineChoices</text>
+<line x1="1816.67" y1="1252" x2="1943.67" y2="1252" stroke="#000000" stroke-width="1"/>
+<text x="1880.17" y="1268" text-anchor="middle" font-size="11" font-style="italic">items</text>
+<text x="1824.67" y="1284">4cylEngine</text>
+<text x="1824.67" y="1300">6cylEngine</text>
+</g>
+<g id="VehicleVariabilityModel-150__Model-PartsTree-vehicleFamily" class="node usage">
+<rect x="1926.33" y="1074" width="120" height="90" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="1986.33" y="1094" text-anchor="middle" font-size="11">«part»</text>
+<text x="1986.33" y="1110" text-anchor="middle" font-weight="bold" font-style="italic">vehicleFamily</text>
+<line x1="1926.33" y1="1121" x2="2046.33" y2="1121" stroke="#000000" stroke-width="1"/>
+<text x="1986.33" y="1137" text-anchor="middle" font-size="11" font-style="italic">parts</text>
+<text x="1934.33" y="1153">:&gt;&gt; sunroof</text>
+</g>
+<g id="VehicleVariabilityModel-150__Model-ActionTree" class="node package">
+<rect x="1408" y="997" width="40" height="10" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<rect x="1408" y="1007" width="257" height="177" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<text x="1536.5" y="1027" text-anchor="middle" font-size="11">«package»</text>
+<text x="1536.5" y="1043" text-anchor="middle" font-weight="bold">ActionTree</text>
+</g>
+<g id="VehicleVariabilityModel-150__Model-ActionTree-providePowerFamily" class="node usage">
+<rect x="1424" y="1062" width="225" height="106" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="1536.5" y="1082" text-anchor="middle" font-size="11">«action»</text>
+<text x="1536.5" y="1098" text-anchor="middle" font-weight="bold">providePowerFamily : ProvidePower</text>
+<line x1="1424" y1="1109" x2="1649" y2="1109" stroke="#000000" stroke-width="1"/>
+<text x="1536.5" y="1125" text-anchor="middle" font-size="11" font-style="italic">actions</text>
+<text x="1432" y="1141">generateTorque : GenerateTorque</text>
+<text x="1432" y="1157">amplifyTorque : AmplifyTorque</text>
+</g>
+<g id="VehicleVariabilityModel-100__Model" class="node package">
+<rect x="1843" y="1493" width="40" height="10" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<rect x="1843" y="1503" width="346" height="193" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<text x="2016" y="1523" text-anchor="middle" font-size="11">«package»</text>
+<text x="2016" y="1539" text-anchor="middle" font-weight="bold">100% Model</text>
+</g>
+<g id="VehicleVariabilityModel-100__Model-vehicle4Cyl" class="node usage">
+<rect x="1859" y="1558" width="314" height="122" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="2016" y="1578" text-anchor="middle" font-size="11">«part»</text>
+<text x="2016" y="1594" text-anchor="middle" font-weight="bold">vehicle4Cyl</text>
+<line x1="1859" y1="1605" x2="2173" y2="1605" stroke="#000000" stroke-width="1"/>
+<text x="2016" y="1621" text-anchor="middle" font-size="11" font-style="italic">parts</text>
+<text x="1867" y="1637">:&gt;&gt; engine = engine :: '4cylEngine'</text>
+<text x="1867" y="1653">:&gt;&gt; transmission = transmission :: manualTransmission</text>
+<text x="1867" y="1669">:&gt;&gt; sunroof = sunroof :: withoutSunroof</text>
+</g>
+<g id="typing-VehicleVariabilityModel-DesignModel-PartsTree-vehicle-VehicleVariabilityModel-DesignModel-PartDefinitions-Vehicle" class="edge typing">
+<polyline points="1879.33,246.4 1879.33,132 2321.67,132 2321.67,746 2224.67,746 2224.67,715" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="6,4"/>
+<polygon points="2224.67,715 2230.67,727 2218.67,727" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+<g id="composition-VehicleVariabilityModel-DesignModel-PartsTree-vehicle-VehicleVariabilityModel-DesignModel-PartDefinitions-Engine-engine__1_" class="edge composition">
+<polyline points="1871.33,293.4 1871.33,648" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="1871.33,293.4 1876.33,299.4 1871.33,305.4 1866.33,299.4" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="1901.83" y="639" text-anchor="middle" font-size="11">engine [1]</text>
+</g>
+<g id="composition-VehicleVariabilityModel-DesignModel-PartsTree-vehicle-VehicleVariabilityModel-DesignModel-PartDefinitions-Transmission-transmission__1_" class="edge composition">
+<polyline points="1843.33,293.4 1843.33,312 1856.33,312 1856.33,543 1326,543 1326,640" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="1843.33,293.4 1848.33,299.4 1843.33,305.4 1838.33,299.4" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="1281" y="631" text-anchor="middle" font-size="11">transmission [1]</text>
+</g>
+<g id="composition-VehicleVariabilityModel-DesignModel-PartsTree-vehicle-VehicleVariabilityModel-DesignModel-PartDefinitions-Sunroof-sunroof__0..1_" class="edge composition">
+<polyline points="1891.33,293.4 1891.33,488 2072.67,488 2072.67,640" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="1891.33,293.4 1896.33,299.4 1891.33,305.4 1886.33,299.4" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="2111.17" y="631" text-anchor="middle" font-size="11">sunroof [0..1]</text>
+</g>
+<g id="typing-VehicleVariabilityModel-DesignModel-PartsTree-engine-VehicleVariabilityModel-DesignModel-PartDefinitions-Engine" class="edge typing">
+<polyline points="1715.33,212 1715.33,122 2331.67,122 2331.67,756 1946.67,756 1946.67,695" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="6,4"/>
+<polygon points="1946.67,695 1952.67,707 1940.67,707" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+<g id="composition-VehicleVariabilityModel-DesignModel-PartsTree-engine-VehicleVariabilityModel-DesignModel-PartDefinitions-Cylinder-cylinder__2..__" class="edge composition">
+<polyline points="1715.33,302 1715.33,478 1483.17,478 1483.17,625" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="1715.33,302 1720.33,308 1715.33,314 1710.33,308" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="1521.17" y="616" text-anchor="middle" font-size="11">cylinder [2..*]</text>
+</g>
+<g id="subsetting-VehicleVariabilityModel-DesignModel-PartsTree-4cylEngine-VehicleVariabilityModel-DesignModel-PartsTree-engine" class="edge subsetting">
+<polyline points="1664.96,357 1664.96,302" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="1664.96,302 1670.96,314 1658.96,314" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="1610.96" y="322" width="50" height="15" fill="#ffffff" stroke="none"/>
+<text x="1635.96" y="334" text-anchor="middle" font-size="11">{subsets}</text>
+</g>
+<g id="subsetting-VehicleVariabilityModel-DesignModel-PartsTree-6cylEngine-VehicleVariabilityModel-DesignModel-PartsTree-engine" class="edge subsetting">
+<polyline points="1766.21,357 1766.21,302" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="1766.21,302 1772.21,314 1760.21,314" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="1770.21" y="322" width="50" height="15" fill="#ffffff" stroke="none"/>
+<text x="1795.21" y="334" text-anchor="middle" font-size="11">{subsets}</text>
+</g>
+<g id="typing-VehicleVariabilityModel-DesignModel-PartsTree-transmission-VehicleVariabilityModel-DesignModel-PartDefinitions-Transmission" class="edge typing">
+<polyline points="1361.5,240.67 1361.5,132 1126,132 1126,746 1268,746 1268,687" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="6,4"/>
+<polygon points="1268,687 1274,699 1262,699" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+<g id="subsetting-VehicleVariabilityModel-DesignModel-PartsTree-manualTransmission-VehicleVariabilityModel-DesignModel-PartsTree-transmission" class="edge subsetting">
+<polyline points="1440.5,357 1440.5,287.67" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="1440.5,287.67 1446.5,299.67 1434.5,299.67" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="1444.5" y="314.83" width="50" height="15" fill="#ffffff" stroke="none"/>
+<text x="1469.5" y="326.83" text-anchor="middle" font-size="11">{subsets}</text>
+</g>
+<g id="subsetting-VehicleVariabilityModel-DesignModel-PartsTree-automaticTransmission-VehicleVariabilityModel-DesignModel-PartsTree-transmission" class="edge subsetting">
+<polyline points="1331.83,357 1331.83,287.67" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="1331.83,287.67 1337.83,299.67 1325.83,299.67" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="1279.83" y="322" width="50" height="15" fill="#ffffff" stroke="none"/>
+<text x="1304.83" y="334" text-anchor="middle" font-size="11">{subsets}</text>
+</g>
+<g id="typing-VehicleVariabilityModel-DesignModel-ActionTree-generateTorque4Cyl-VehicleVariabilityModel-DesignModel-ActionDefinitions-GenerateTorque" class="edge typing">
+<polyline points="980,588 980,447" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="6,4"/>
+<polygon points="980,447 986,459 974,459" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+<g id="typing-VehicleVariabilityModel-DesignModel-ActionTree-generateTorque6Cyl-VehicleVariabilityModel-DesignModel-ActionDefinitions-GenerateTorque" class="edge typing">
+<polyline points="720,588 720,508 940,508 940,447" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="6,4"/>
+<polygon points="940,447 946,459 934,459" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+<g id="typing-VehicleVariabilityModel-DesignModel-ActionTree-amplifyTorqueManual-VehicleVariabilityModel-DesignModel-ActionDefinitions-AmplifyTorque" class="edge typing">
+<polyline points="462.5,588 462.5,498 840,498 840,447" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="6,4"/>
+<polygon points="840,447 846,459 834,459" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+<g id="typing-VehicleVariabilityModel-DesignModel-ActionTree-amplifyTorqueAutomatic-VehicleVariabilityModel-DesignModel-ActionDefinitions-AmplifyTorque" class="edge typing">
+<polyline points="200,588 200,488 800,488 800,447" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="6,4"/>
+<polygon points="800,447 806,459 794,459" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+<g id="specialization-VehicleVariabilityModel-150__Model-PartsTree-DiameterChoices-VehicleVariabilityModel-DesignModel-PartDefinitions-Diameter" class="edge specialization">
+<polyline points="1775,1062 1774.67,715" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="1774.67,715 1780.68,726.99 1768.68,727.01" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+<g id="specialization-VehicleVariabilityModel-150__Model-PartsTree-EngineChoices-VehicleVariabilityModel-DesignModel-PartDefinitions-Engine" class="edge specialization">
+<polyline points="1879.83,1205 1879.83,695" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="1879.83,695 1885.83,707 1873.83,707" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+<g id="subsetting-VehicleVariabilityModel-150__Model-PartsTree-vehicleFamily-VehicleVariabilityModel-DesignModel-PartsTree-vehicle" class="edge subsetting">
+<polyline points="1986.33,1074 1986,817 2311,817 2310.67,478 1915.33,478 1915.33,293.4" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="1915.33,293.4 1921.33,305.4 1909.33,305.4" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="1991" y="847" width="50" height="15" fill="#ffffff" stroke="none"/>
+<text x="2016" y="859" text-anchor="middle" font-size="11">{subsets}</text>
+</g>
+<g id="composition-VehicleVariabilityModel-150__Model-PartsTree-vehicleFamily-VehicleVariabilityModel-150__Model-PartsTree-EngineChoices-____engine__1_" class="edge composition">
+<polyline points="1956.33,1164 1956.33,1178 1933.67,1178 1933.67,1205" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="1956.33,1164 1961.33,1170 1956.33,1176 1951.33,1170" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="1973.67" y="1196" text-anchor="middle" font-size="11">:&gt;&gt; engine [1]</text>
+</g>
+<g id="composition-VehicleVariabilityModel-150__Model-PartsTree-vehicleFamily-VehicleVariabilityModel-DesignModel-PartDefinitions-Transmission-____transmission__1_" class="edge composition">
+<polyline points="1986.33,1164 1986,1383 12,1383 12,12 1210,12 1210,640" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="1986.33,1164 1991.32,1170.01 1986.32,1176 1981.32,1169.99" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="1264" y="614" text-anchor="middle" font-size="11">:&gt;&gt; transmission [1]</text>
+</g>
+<g id="typing-VehicleVariabilityModel-150__Model-ActionTree-providePowerFamily-VehicleVariabilityModel-DesignModel-ActionDefinitions-ProvidePower" class="edge typing">
+<polyline points="1536.5,1062 1536.5,922 1537,892 48,892 48,478 680,478 680,447" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="6,4"/>
+<polygon points="680,447 686,459 674,459" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+<g id="subsetting-VehicleVariabilityModel-100__Model-vehicle4Cyl-VehicleVariabilityModel-150__Model-PartsTree-vehicleFamily" class="edge subsetting">
+<polyline points="2016,1558 2016.33,1164" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="2016.33,1164 2022.32,1176.01 2010.32,1175.99" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="2021" y="1413" width="50" height="15" fill="#ffffff" stroke="none"/>
+<text x="2046" y="1425" text-anchor="middle" font-size="11">{subsets}</text>
+</g>
+</g></svg>

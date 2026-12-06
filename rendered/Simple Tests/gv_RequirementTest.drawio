@@ -1,0 +1,60 @@
+<mxfile host="sysml-v2-render" agent="sysml-v2-render" version="24.7.17" compressed="false">
+  <diagram id="RequirementTest" name="RequirementTest">
+    <mxGraphModel dx="0" dy="0" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="490" pageHeight="530" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="frame" value="&lt;b&gt;gv [package] RequirementTest&lt;/b&gt;" style="shape=umlFrame;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=4;width=198;height=26;fillColor=none;strokeColor=#000000;fontSize=12;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="0" y="0" width="464" height="504" as="geometry"/>
+        </mxCell>
+        <mxCell id="RequirementTest-C" value="«constraint def»&lt;br&gt;&lt;b&gt;C&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="54" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="RequirementTest-c" value="«constraint»&lt;br&gt;&lt;b&gt;c : C&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="161" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="RequirementTest-R" value="«requirement def»&lt;br&gt;&lt;b&gt;R&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="244" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="RequirementTest-R1" value="«requirement def»&lt;br&gt;&lt;b&gt;R1&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="188" y="54" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="RequirementTest-p" value="«part»&lt;br&gt;&lt;b&gt;p&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="172" y="244" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="RequirementTest-q" value="«part»&lt;br&gt;&lt;b&gt;q&lt;/b&gt;" style="rounded=1;arcSize=22;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="315" width="120" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="RequirementTest-q--requirements-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="RequirementTest-q" connectable="0">
+          <mxGeometry x="0" y="47" width="120" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="RequirementTest-q--requirements" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;requirements&lt;/div&gt;&lt;div&gt;r : R&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="RequirementTest-q" connectable="0">
+          <mxGeometry x="0" y="49" width="120" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="RequirementTest-r1" value="«requirement»&lt;br&gt;&lt;b&gt;r1 : R1&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="188" y="161" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="RequirementTest-c1" value="«constraint»&lt;br&gt;&lt;b&gt;c1&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="172" y="315" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="RequirementTest-c2" value="«constraint»&lt;br&gt;&lt;b&gt;c2&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="429" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="RequirementTest-c3" value="«concern»&lt;br&gt;&lt;b&gt;c3&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="172" y="429" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="RequirementTest-R2" value="«requirement def»&lt;br&gt;&lt;b&gt;R2&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="316" y="429" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="typing-RequirementTest-c-RequirementTest-C" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;dashed=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="RequirementTest-c" target="RequirementTest-C">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="typing-RequirementTest-r1-RequirementTest-R1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;dashed=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="RequirementTest-r1" target="RequirementTest-R1">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

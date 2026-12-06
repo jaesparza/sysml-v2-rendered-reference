@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1002" height="426" viewBox="0 0 1002 426" font-family="Helvetica, Arial, sans-serif" font-size="12">
+<rect x="0" y="0" width="1002" height="426" fill="#ffffff"/>
+<g id="frame" class="frame"><rect x="1" y="1" width="1000" height="424" fill="none" stroke="#000000" stroke-width="1"/>
+<path d="M1 27 H171 L181 17 V1" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="9" y="19" font-weight="bold" font-size="12">gv [package] CircularImport</text></g>
+<g id="content" class="content" transform="translate(17,43)">
+<g id="CircularImport-P1" class="node package">
+<rect x="644" y="12" width="40" height="10" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<rect x="644" y="22" width="152" height="118" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<text x="720" y="42" text-anchor="middle" font-size="11">«package»</text>
+<text x="720" y="58" text-anchor="middle" font-weight="bold">P1</text>
+</g>
+<g id="CircularImport-P1-A" class="node def">
+<rect x="660" y="77" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="720" y="97" text-anchor="middle" font-size="11">«part def»</text>
+<text x="720" y="113" text-anchor="middle" font-weight="bold">A</text>
+</g>
+<g id="CircularImport-P2" class="node package">
+<rect x="172" y="12" width="40" height="10" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<rect x="172" y="22" width="152" height="118" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<text x="248" y="42" text-anchor="middle" font-size="11">«package»</text>
+<text x="248" y="58" text-anchor="middle" font-weight="bold">P2</text>
+</g>
+<g id="CircularImport-P2-B" class="node def">
+<rect x="188" y="77" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="248" y="97" text-anchor="middle" font-size="11">«part def»</text>
+<text x="248" y="113" text-anchor="middle" font-weight="bold">B</text>
+</g>
+<g id="CircularImport-Test1" class="node package">
+<rect x="172" y="226" width="40" height="10" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<rect x="172" y="236" width="292" height="118" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<text x="318" y="256" text-anchor="middle" font-size="11">«package»</text>
+<text x="318" y="272" text-anchor="middle" font-weight="bold">Test1</text>
+</g>
+<g id="CircularImport-Test1-x" class="node usage">
+<rect x="328" y="291" width="120" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="388" y="311" text-anchor="middle" font-size="11">«part»</text>
+<text x="388" y="327" text-anchor="middle" font-weight="bold">x : A</text>
+</g>
+<g id="CircularImport-Test1-y" class="node usage">
+<rect x="188" y="291" width="120" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="248" y="311" text-anchor="middle" font-size="11">«part»</text>
+<text x="248" y="327" text-anchor="middle" font-weight="bold">y : B</text>
+</g>
+<g id="CircularImport-Test2" class="node package">
+<rect x="504" y="226" width="40" height="10" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<rect x="504" y="236" width="292" height="118" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<text x="650" y="256" text-anchor="middle" font-size="11">«package»</text>
+<text x="650" y="272" text-anchor="middle" font-weight="bold">Test2</text>
+</g>
+<g id="CircularImport-Test2-x" class="node usage">
+<rect x="660" y="291" width="120" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="720" y="311" text-anchor="middle" font-size="11">«part»</text>
+<text x="720" y="327" text-anchor="middle" font-weight="bold">x : A</text>
+</g>
+<g id="CircularImport-Test2-y" class="node usage">
+<rect x="520" y="291" width="120" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="580" y="311" text-anchor="middle" font-size="11">«part»</text>
+<text x="580" y="327" text-anchor="middle" font-weight="bold">y : B</text>
+</g>
+<g id="CircularImport-x" class="node usage">
+<rect x="836" y="226" width="120" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="896" y="246" text-anchor="middle" font-size="11">«part»</text>
+<text x="896" y="262" text-anchor="middle" font-weight="bold">x : P1::A</text>
+</g>
+<g id="CircularImport-y" class="node usage">
+<rect x="12" y="226" width="120" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="72" y="246" text-anchor="middle" font-size="11">«part»</text>
+<text x="72" y="262" text-anchor="middle" font-weight="bold">y : P1::B</text>
+</g>
+<g id="typing-CircularImport-Test1-x-CircularImport-P1-A" class="edge typing">
+<polyline points="388,291 388,175 690,175 690,124" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="6,4"/>
+<polygon points="690,124 696,136 684,136" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+<g id="typing-CircularImport-Test1-y-CircularImport-P2-B" class="edge typing">
+<polyline points="248,291 248,124" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="6,4"/>
+<polygon points="248,124 254,136 242,136" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+<g id="typing-CircularImport-Test2-x-CircularImport-P1-A" class="edge typing">
+<polyline points="720,291 720,124" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="6,4"/>
+<polygon points="720,124 726,136 714,136" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+<g id="typing-CircularImport-Test2-y-CircularImport-P2-B" class="edge typing">
+<polyline points="580,291 580,191 278,191 278,124" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="6,4"/>
+<polygon points="278,124 284,136 272,136" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+<g id="typing-CircularImport-x-CircularImport-P1-A" class="edge typing">
+<polyline points="896,226 896,175 750,175 750,124" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="6,4"/>
+<polygon points="750,124 756,136 744,136" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+<g id="typing-CircularImport-y-CircularImport-P2-B" class="edge typing">
+<polyline points="72,226 72,175 218,175 218,124" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="6,4"/>
+<polygon points="218,124 224,136 212,136" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+</g></svg>

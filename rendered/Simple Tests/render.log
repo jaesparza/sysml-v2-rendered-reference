@@ -1,0 +1,63 @@
+$ sysml-render <all 96 example files> --gv "ActionTest" --gv "AliasTest" --gv "AllocationTest" --gv "AnalysisTest" --gv "AssignmentTest" --gv "CalculationExample" --gv "CommentTest" --gv "ConjugationTest" --gv "ConnectionTest" --gv "ConstraintTest" --gv "DefaultValueTest" --gv "DependencyTest" --gv "EnumerationTest" --gv "Q" --gv "ImportTest" --gv "IndividualTest" --gv "InterfaceTest" --gv "ItemTest" --gv "MetadataTest" --gv "MultiplicityTest" --gv "OccurrenceTest" --gv "ParameterTest" --gv "PartTest" --gv "RequirementTest" --gv "P1" --gv "P2" --gv "P3" --gv "StateTest" --gv "StructuredControlTest" --gv "TextualRepresentationTest" --gv "TradeStudyTest" --gv "UseCaseTest" --gv "VariabilityTest" --gv "VerificationTest" --gv "ViewTest" --iv "ConjugationTest::B1" --iv "ConnectionTest::P" --iv "ConstraintTest::vehicle1a" --iv "ConstraintTest::vehicle2a" --iv "Q::C" --iv "Q::C::b" --iv "Q::e1" --iv "InterfaceTest::A" --out "rendered/Simple Tests" --format drawio,svg,png --check --quiet
+
+gv_ActionTest: 7 top-level nodes, 2 edges, layout ok, repeatable → gv_ActionTest.svg, gv_ActionTest.png, gv_ActionTest.drawio
+gv_AliasTest: 4 top-level nodes, 2 edges, layout ok, repeatable → gv_AliasTest.svg, gv_AliasTest.png, gv_AliasTest.drawio
+gv_AllocationTest: 6 top-level nodes, 3 edges, layout ok, repeatable → gv_AllocationTest.svg, gv_AllocationTest.png, gv_AllocationTest.drawio
+gv_AnalysisTest: 6 top-level nodes, 1 edges, layout ok, repeatable → gv_AnalysisTest.svg, gv_AnalysisTest.png, gv_AnalysisTest.drawio
+gv_AssignmentTest: 6 top-level nodes, 1 edges, layout ok, repeatable → gv_AssignmentTest.svg, gv_AssignmentTest.png, gv_AssignmentTest.drawio
+gv_CalculationExample: 8 top-level nodes, 5 edges, layout ok, repeatable → gv_CalculationExample.svg, gv_CalculationExample.png, gv_CalculationExample.drawio
+gv_CommentTest: 1 top-level nodes, 0 edges, layout ok, repeatable → gv_CommentTest.svg, gv_CommentTest.png, gv_CommentTest.drawio
+gv_ConjugationTest: 5 top-level nodes, 0 edges, layout ok, repeatable → gv_ConjugationTest.svg, gv_ConjugationTest.png, gv_ConjugationTest.drawio
+gv_ConnectionTest: 12 top-level nodes, 1 edges, layout ok, repeatable → gv_ConnectionTest.svg, gv_ConnectionTest.png, gv_ConnectionTest.drawio
+gv_ConstraintTest: 13 top-level nodes, 11 edges, layout ok, repeatable → gv_ConstraintTest.svg, gv_ConstraintTest.png, gv_ConstraintTest.drawio
+gv_DefaultValueTest: 4 top-level nodes, 2 edges, layout ok, repeatable → gv_DefaultValueTest.svg, gv_DefaultValueTest.png, gv_DefaultValueTest.drawio
+gv_DependencyTest: 4 top-level nodes, 4 edges, layout ok, repeatable → gv_DependencyTest.svg, gv_DependencyTest.png, gv_DependencyTest.drawio
+gv_EnumerationTest: 10 top-level nodes, 5 edges, layout ok, repeatable → gv_EnumerationTest.svg, gv_EnumerationTest.png, gv_EnumerationTest.drawio
+gv_Q: 8 top-level nodes, 5 edges, layout ok, repeatable → gv_Q.svg, gv_Q.png, gv_Q.drawio
+gv_ImportTest: 2 top-level nodes, 2 edges, layout ok, repeatable → gv_ImportTest.svg, gv_ImportTest.png, gv_ImportTest.drawio
+gv_IndividualTest: 10 top-level nodes, 3 edges, layout ok, repeatable → gv_IndividualTest.svg, gv_IndividualTest.png, gv_IndividualTest.drawio
+gv_InterfaceTest: 5 top-level nodes, 0 edges, layout ok, repeatable → gv_InterfaceTest.svg, gv_InterfaceTest.png, gv_InterfaceTest.drawio
+gv_ItemTest: 5 top-level nodes, 8 edges, layout ok, repeatable → gv_ItemTest.svg, gv_ItemTest.png, gv_ItemTest.drawio
+gv_MetadataTest: 4 top-level nodes, 1 edges, layout ok, repeatable → gv_MetadataTest.svg, gv_MetadataTest.png, gv_MetadataTest.drawio
+gv_MultiplicityTest: 10 top-level nodes, 2 edges, layout ok, repeatable → gv_MultiplicityTest.svg, gv_MultiplicityTest.png, gv_MultiplicityTest.drawio
+gv_OccurrenceTest: 5 top-level nodes, 4 edges, layout ok, repeatable → gv_OccurrenceTest.svg, gv_OccurrenceTest.png, gv_OccurrenceTest.drawio
+gv_ParameterTest: 7 top-level nodes, 1 edges, layout ok, repeatable → gv_ParameterTest.svg, gv_ParameterTest.png, gv_ParameterTest.drawio
+gv_PartTest: 9 top-level nodes, 8 edges, layout ok, repeatable → gv_PartTest.svg, gv_PartTest.png, gv_PartTest.drawio
+gv_RequirementTest: 11 top-level nodes, 2 edges, layout ok, repeatable → gv_RequirementTest.svg, gv_RequirementTest.png, gv_RequirementTest.drawio
+gv_P1: 1 top-level nodes, 0 edges, layout ok, repeatable → gv_P1.svg, gv_P1.png, gv_P1.drawio
+gv_P2: 1 top-level nodes, 0 edges, layout ok, repeatable → gv_P2.svg, gv_P2.png, gv_P2.drawio
+gv_P3: 1 top-level nodes, 0 edges, layout ok, repeatable → gv_P3.svg, gv_P3.png, gv_P3.drawio
+gv_StateTest: 8 top-level nodes, 1 edges, layout ok, repeatable → gv_StateTest.svg, gv_StateTest.png, gv_StateTest.drawio
+gv_StructuredControlTest: 0 top-level nodes, 0 edges, layout ok, repeatable → gv_StructuredControlTest.svg, gv_StructuredControlTest.png, gv_StructuredControlTest.drawio
+gv_TextualRepresentationTest: 2 top-level nodes, 0 edges, layout ok, repeatable → gv_TextualRepresentationTest.svg, gv_TextualRepresentationTest.png, gv_TextualRepresentationTest.drawio
+gv_TradeStudyTest: 4 top-level nodes, 2 edges, layout ok, repeatable → gv_TradeStudyTest.svg, gv_TradeStudyTest.png, gv_TradeStudyTest.drawio
+gv_UseCaseTest: 9 top-level nodes, 3 edges, layout ok, repeatable → gv_UseCaseTest.svg, gv_UseCaseTest.png, gv_UseCaseTest.drawio
+gv_VariabilityTest: 12 top-level nodes, 6 edges, layout ok, repeatable → gv_VariabilityTest.svg, gv_VariabilityTest.png, gv_VariabilityTest.drawio
+gv_VerificationTest: 7 top-level nodes, 2 edges, layout ok, repeatable → gv_VerificationTest.svg, gv_VerificationTest.png, gv_VerificationTest.drawio
+gv_ViewTest: 4 top-level nodes, 1 edges, layout ok, repeatable → gv_ViewTest.svg, gv_ViewTest.png, gv_ViewTest.drawio
+iv_ConjugationTest_B1: 1 top-level nodes, 0 edges, layout ok, repeatable → iv_ConjugationTest_B1.svg, iv_ConjugationTest_B1.png, iv_ConjugationTest_B1.drawio
+iv_ConnectionTest_P: 1 top-level nodes, 6 edges, layout ok, repeatable → iv_ConnectionTest_P.svg, iv_ConnectionTest_P.png, iv_ConnectionTest_P.drawio
+iv_ConstraintTest_vehicle1a: 1 top-level nodes, 0 edges, layout ok, repeatable → iv_ConstraintTest_vehicle1a.svg, iv_ConstraintTest_vehicle1a.png, iv_ConstraintTest_vehicle1a.drawio
+iv_ConstraintTest_vehicle2a: 1 top-level nodes, 0 edges, layout ok, repeatable → iv_ConstraintTest_vehicle2a.svg, iv_ConstraintTest_vehicle2a.png, iv_ConstraintTest_vehicle2a.drawio
+iv_Q_C: 1 top-level nodes, 1 edges, layout ok, repeatable → iv_Q_C.svg, iv_Q_C.png, iv_Q_C.drawio
+iv_Q_C_b: 1 top-level nodes, 2 edges, layout ok, repeatable → iv_Q_C_b.svg, iv_Q_C_b.png, iv_Q_C_b.drawio
+iv_Q_e1: 1 top-level nodes, 0 edges, layout ok, repeatable → iv_Q_e1.svg, iv_Q_e1.png, iv_Q_e1.drawio
+iv_InterfaceTest_A: 1 top-level nodes, 1 edges, layout ok, repeatable → iv_InterfaceTest_A.svg, iv_InterfaceTest_A.png, iv_InterfaceTest_A.drawio
+note: --check covers layout geometry and repeatability only; it does not confirm that every model element or relationship is drawn. Compare the diagrams with the model.
+
+--- stderr ---
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Simple Tests/TradeStudyTest.sysml:9: cannot resolve type 'TradeStudy' of analysis case 'engineTradeStudy'
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Simple Tests/ConjugationTest.sysml:25: connector 'a' has fewer than two ends; skipped
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Simple Tests/ConjugationTest.sysml:29: connector 'i' has fewer than two ends; skipped
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Simple Tests/ConstraintTest.sysml:29: cannot resolve connector end 'massAnalysis.totalMass' in ConstraintTest::vehicle1a
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Simple Tests/ConstraintTest.sysml:30: cannot resolve connector end 'massAnalysis.componentMasses' in ConstraintTest::vehicle1a
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Simple Tests/ConstraintTest.sysml:31: cannot resolve connector end 'massAnalysis.componentMasses' in ConstraintTest::vehicle1a
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Simple Tests/ConstraintTest.sysml:32: cannot resolve connector end 'massAnalysis.componentMasses' in ConstraintTest::vehicle1a
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Simple Tests/ConstraintTest.sysml:52: cannot resolve connector end 'massConstraint.totalMass' in ConstraintTest::vehicle2a
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Simple Tests/ConstraintTest.sysml:53: cannot resolve connector end 'massConstraint.componentMasses' in ConstraintTest::vehicle2a
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Simple Tests/ConstraintTest.sysml:54: cannot resolve connector end 'massConstraint.componentMasses' in ConstraintTest::vehicle2a
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Simple Tests/ConstraintTest.sysml:55: cannot resolve connector end 'massConstraint.componentMasses' in ConstraintTest::vehicle2a
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Simple Tests/FeaturePathTest.sysml:33: cannot place end 'e1.x' of connector '<anon>' (its part is not in the view)
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Simple Tests/InterfaceTest.sysml:24: connector 'i' has fewer than two ends; skipped
+
+exit 0

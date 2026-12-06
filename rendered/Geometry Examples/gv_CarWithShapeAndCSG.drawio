@@ -1,0 +1,58 @@
+<mxfile host="sysml-v2-render" agent="sysml-v2-render" version="24.7.17" compressed="false">
+  <diagram id="CarWithShapeAndCSG" name="CarWithShapeAndCSG">
+    <mxGraphModel dx="0" dy="0" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="430" pageHeight="560" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="frame" value="&lt;b&gt;gv [package] CarWithShapeAndCSG&lt;/b&gt;" style="shape=umlFrame;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=4;width=233;height=26;fillColor=none;strokeColor=#000000;fontSize=12;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="0" y="0" width="402" height="534" as="geometry"/>
+        </mxCell>
+        <mxCell id="CarWithShapeAndCSG-Car" value="«part def»&lt;br&gt;&lt;b&gt;Car&lt;/b&gt;" style="rounded=0;arcSize=15;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="54" width="346" height="133" as="geometry"/>
+        </mxCell>
+        <mxCell id="CarWithShapeAndCSG-Car--items-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="CarWithShapeAndCSG-Car" connectable="0">
+          <mxGeometry x="0" y="47" width="346" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="CarWithShapeAndCSG-Car--items" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;items&lt;/div&gt;&lt;div&gt;:&amp;gt;&amp;gt; shape = new Cuboid (4800 [mm], 1840 [mm], 1350 [mm])&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="CarWithShapeAndCSG-Car" connectable="0">
+          <mxGeometry x="0" y="49" width="346" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="CarWithShapeAndCSG-Car--attributes-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="CarWithShapeAndCSG-Car" connectable="0">
+          <mxGeometry x="0" y="90" width="346" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="CarWithShapeAndCSG-Car--attributes" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;attributes&lt;/div&gt;&lt;div&gt;:&amp;gt;&amp;gt; datum&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="CarWithShapeAndCSG-Car" connectable="0">
+          <mxGeometry x="0" y="92" width="346" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="CarWithShapeAndCSG-Engine" value="«part def»&lt;br&gt;&lt;b&gt;Engine&lt;/b&gt;" style="rounded=0;arcSize=8;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="44" y="266" width="314" height="240" as="geometry"/>
+        </mxCell>
+        <mxCell id="CarWithShapeAndCSG-Engine--parts-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="CarWithShapeAndCSG-Engine" connectable="0">
+          <mxGeometry x="0" y="47" width="314" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="CarWithShapeAndCSG-Engine--parts" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;parts&lt;/div&gt;&lt;div&gt;rawEngineBlock [1] :&amp;gt; subSpatialParts&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="CarWithShapeAndCSG-Engine" connectable="0">
+          <mxGeometry x="0" y="49" width="314" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="CarWithShapeAndCSG-Engine--items-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="CarWithShapeAndCSG-Engine" connectable="0">
+          <mxGeometry x="0" y="90" width="314" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="CarWithShapeAndCSG-Engine--items" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;items&lt;/div&gt;&lt;div&gt;:&amp;gt;&amp;gt; shape [1]&lt;/div&gt;&lt;div&gt;cylinder1 [1] :&amp;gt; subSpatialParts&lt;/div&gt;&lt;div&gt;cylinder2 [1] :&amp;gt; subSpatialParts&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="CarWithShapeAndCSG-Engine" connectable="0">
+          <mxGeometry x="0" y="92" width="314" height="73" as="geometry"/>
+        </mxCell>
+        <mxCell id="CarWithShapeAndCSG-Engine--attributes-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="CarWithShapeAndCSG-Engine" connectable="0">
+          <mxGeometry x="0" y="165" width="314" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="CarWithShapeAndCSG-Engine--attributes" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;attributes&lt;/div&gt;&lt;div&gt;:&amp;gt;&amp;gt; engineCoordinateFrame&lt;/div&gt;&lt;div&gt;rearCylinderSpacing = 90 [mm]&lt;/div&gt;&lt;div&gt;cylinderSpacing = 2 * cylinder1.shape.radius + 20 [mm]&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="CarWithShapeAndCSG-Engine" connectable="0">
+          <mxGeometry x="0" y="167" width="314" height="73" as="geometry"/>
+        </mxCell>
+        <mxCell id="composition-CarWithShapeAndCSG-Car-CarWithShapeAndCSG-Engine-powerSource__1_" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="CarWithShapeAndCSG-Car" target="CarWithShapeAndCSG-Engine">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-CarWithShapeAndCSG-Car-CarWithShapeAndCSG-Engine-powerSource__1_-endlabel" value="powerSource [1]" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="composition-CarWithShapeAndCSG-Car-CarWithShapeAndCSG-Engine-powerSource__1_">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="46.5" y="-13.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

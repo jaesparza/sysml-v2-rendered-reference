@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="906" height="273" viewBox="0 0 906 273" font-family="Helvetica, Arial, sans-serif" font-size="12">
+<rect x="0" y="0" width="906" height="273" fill="#ffffff"/>
+<g id="frame" class="frame"><rect x="1" y="1" width="904" height="271" fill="none" stroke="#000000" stroke-width="1"/>
+<path d="M1 27 H310 L320 17 V1" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="9" y="19" font-weight="bold" font-size="12">gv [package] ProductSelection_OwnedEnds_SysML</text></g>
+<g id="content" class="content" transform="translate(17,43)">
+<g id="ProductSelection_OwnedEnds_SysML-SelectionInfo" class="node def">
+<rect x="204" y="154" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="264" y="174" text-anchor="middle" font-size="11">«item def»</text>
+<text x="264" y="190" text-anchor="middle" font-weight="bold">SelectionInfo</text>
+</g>
+<g id="ProductSelection_OwnedEnds_SysML-ShoppingCart" class="node def">
+<rect x="563" y="154" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="623" y="174" text-anchor="middle" font-size="11">«item def»</text>
+<text x="623" y="190" text-anchor="middle" font-weight="bold">ShoppingCart</text>
+</g>
+<g id="ProductSelection_OwnedEnds_SysML-Product" class="node def">
+<rect x="723" y="154" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="783" y="174" text-anchor="middle" font-size="11">«item def»</text>
+<text x="783" y="190" text-anchor="middle" font-weight="bold">Product</text>
+</g>
+<g id="ProductSelection_OwnedEnds_SysML-ProductSelection" class="node def">
+<rect x="60" y="12" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="120" y="32" text-anchor="middle" font-size="11">«connection def»</text>
+<text x="120" y="48" text-anchor="middle" font-weight="bold">ProductSelection</text>
+</g>
+<g id="ProductSelection_OwnedEnds_SysML-ProductSelection1" class="node def">
+<rect x="220" y="12" width="124" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="282" y="32" text-anchor="middle" font-size="11">«connection def»</text>
+<text x="282" y="48" text-anchor="middle" font-weight="bold">ProductSelection1</text>
+</g>
+<g id="ProductSelection_OwnedEnds_SysML-SingleProductSelection" class="node def">
+<rect x="12" y="154" width="152" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="88" y="174" text-anchor="middle" font-size="11">«connection def»</text>
+<text x="88" y="190" text-anchor="middle" font-weight="bold">SingleProductSelection</text>
+</g>
+<g id="ProductSelection_OwnedEnds_SysML-SingleProductSelection1" class="node def">
+<rect x="364" y="154" width="159" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="443.5" y="174" text-anchor="middle" font-size="11">«connection def»</text>
+<text x="443.5" y="190" text-anchor="middle" font-weight="bold">SingleProductSelection1</text>
+</g>
+<g id="ProductSelection_OwnedEnds_SysML-OnlineCustomer" class="node def">
+<rect x="563" y="12" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="623" y="32" text-anchor="middle" font-size="11">«item def»</text>
+<text x="623" y="48" text-anchor="middle" font-weight="bold">OnlineCustomer</text>
+</g>
+<g id="composition-ProductSelection_OwnedEnds_SysML-ProductSelection-ProductSelection_OwnedEnds_SysML-SelectionInfo-info" class="edge composition">
+<polyline points="137,59 137,89 226,89 226,154" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="137,59 142,65 137,71 132,65" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="241" y="145" text-anchor="middle" font-size="11">info</text>
+</g>
+<g id="composition-ProductSelection_OwnedEnds_SysML-ProductSelection1-ProductSelection_OwnedEnds_SysML-SelectionInfo-info" class="edge composition">
+<polyline points="264,59 264,154" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="264,59 269,65 264,71 259,65" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="279" y="145" text-anchor="middle" font-size="11">info</text>
+</g>
+<g id="specialization-ProductSelection_OwnedEnds_SysML-SingleProductSelection-ProductSelection_OwnedEnds_SysML-ProductSelection" class="edge specialization">
+<polyline points="95.5,154 95.5,59" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="95.5,59 101.5,71 89.5,71" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+<g id="specialization-ProductSelection_OwnedEnds_SysML-SingleProductSelection1-ProductSelection_OwnedEnds_SysML-ProductSelection1" class="edge specialization">
+<polyline points="444,154 444,105 300,105 300,59" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="300,59 306,71 294,71" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+<g id="composition-ProductSelection_OwnedEnds_SysML-OnlineCustomer-ProductSelection_OwnedEnds_SysML-SelectionInfo-info1" class="edge composition">
+<polyline points="597,59 597,89 308,89 308,154" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="597,59 602,65 597,71 592,65" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="326" y="145" text-anchor="middle" font-size="11">info1</text>
+</g>
+<g id="composition-ProductSelection_OwnedEnds_SysML-OnlineCustomer-ProductSelection_OwnedEnds_SysML-ShoppingCart-myCart__1_" class="edge composition">
+<polyline points="623,59 623,154" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="623,59 628,65 623,71 618,65" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="654.5" y="145" text-anchor="middle" font-size="11">myCart [1]</text>
+</g>
+<g id="composition-ProductSelection_OwnedEnds_SysML-OnlineCustomer-ProductSelection_OwnedEnds_SysML-Product-products__0..__" class="edge composition">
+<polyline points="649,59 649,89 783,89 783,154" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="649,59 654,65 649,71 644,65" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="823" y="145" text-anchor="middle" font-size="11">products [0..*]</text>
+</g>
+</g></svg>

@@ -1,0 +1,20 @@
+$ sysml-render <all 96 example files> --gv "AHFCoreLib" --gv "AHFNorway" --gv "AHFProfileLib" --gv "AHFProfileMetadata" --gv "AHFNorwaySequences" --iv "AHFNorwaySequences::AHFN_LocalCloudDD_Seqs" --out "rendered/Arrowhead Framework Example" --format drawio,svg,png --check --quiet
+
+gv_AHFCoreLib: 4 top-level nodes, 2 edges, layout ok, repeatable → gv_AHFCoreLib.svg, gv_AHFCoreLib.png, gv_AHFCoreLib.drawio
+gv_AHFNorway: 8 top-level nodes, 0 edges, layout ok, repeatable → gv_AHFNorway.svg, gv_AHFNorway.png, gv_AHFNorway.drawio
+gv_AHFProfileLib: 10 top-level nodes, 10 edges, layout ok, repeatable → gv_AHFProfileLib.svg, gv_AHFProfileLib.png, gv_AHFProfileLib.drawio
+gv_AHFProfileMetadata: 12 top-level nodes, 4 edges, layout ok, repeatable → gv_AHFProfileMetadata.svg, gv_AHFProfileMetadata.png, gv_AHFProfileMetadata.drawio
+gv_AHFNorwaySequences: 1 top-level nodes, 0 edges, layout ok, repeatable → gv_AHFNorwaySequences.svg, gv_AHFNorwaySequences.png, gv_AHFNorwaySequences.drawio
+iv_AHFNorwaySequences_AHFN_LocalCloudDD_Seqs: 1 top-level nodes, 0 edges, layout ok, repeatable → iv_AHFNorwaySequences_AHFN_LocalCloudDD_Seqs.svg, iv_AHFNorwaySequences_AHFN_LocalCloudDD_Seqs.png, iv_AHFNorwaySequences_AHFN_LocalCloudDD_Seqs.drawio
+note: --check covers layout geometry and repeatability only; it does not confirm that every model element or relationship is drawn. Compare the diagrams with the model.
+
+--- stderr ---
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Arrowhead Framework Example/AHFNorwayTopics.sysml:19: cannot resolve general type 'APISService' of 'APIS_DD'
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Arrowhead Framework Example/AHFProfileLib.sysml:70: cannot resolve import 'Metaobjects::SemanticMetadata'
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Arrowhead Framework Example/AHFProfileLib.sysml:74: cannot resolve general type 'SemanticMetadata' of 'SDMetadata'
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Arrowhead Framework Example/AHFProfileLib.sysml:80: cannot resolve general type 'SemanticMetadata' of 'SysLocalCloudsMetadata'
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Arrowhead Framework Example/AHFProfileLib.sysml:84: cannot resolve general type 'SemanticMetadata' of 'LocalCloudsMetadata'
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Arrowhead Framework Example/AHFProfileLib.sysml:88: cannot resolve general type 'SemanticMetadata' of 'SysDMetadata'
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Arrowhead Framework Example/AHFSequences.sysml:77: cannot resolve connector end 'AHFNorway_LocalCloudDD.TellUConsumer.apisp.APIS_HTTP' in AHFNorwaySequences::AHFN_LocalCloudDD_Seqs
+
+exit 0

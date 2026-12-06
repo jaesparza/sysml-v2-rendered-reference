@@ -1,0 +1,22 @@
+<mxfile host="sysml-v2-render" agent="sysml-v2-render" version="24.7.17" compressed="false">
+  <diagram id="AnalysisAnnotation" name="AnalysisAnnotation">
+    <mxGraphModel dx="0" dy="0" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="300" pageHeight="340" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="frame" value="&lt;b&gt;gv [package] AnalysisAnnotation&lt;/b&gt;" style="shape=umlFrame;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=4;width=208;height=26;fillColor=none;strokeColor=#000000;fontSize=12;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="0" y="0" width="280" height="316" as="geometry"/>
+        </mxCell>
+        <mxCell id="AnalysisAnnotation-ComputeDynamics" value="«action def»&lt;br&gt;&lt;b&gt;ComputeDynamics&lt;/b&gt;" style="rounded=0;arcSize=11;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="54" width="177" height="234" as="geometry"/>
+        </mxCell>
+        <mxCell id="AnalysisAnnotation-ComputeDynamics--items-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="AnalysisAnnotation-ComputeDynamics" connectable="0">
+          <mxGeometry x="0" y="47" width="177" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="AnalysisAnnotation-ComputeDynamics--items" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;items&lt;/div&gt;&lt;div&gt;in dt : TimeValue&lt;/div&gt;&lt;div&gt;in whlpwr : PowerValue&lt;/div&gt;&lt;div&gt;in Cd : Real&lt;/div&gt;&lt;div&gt;in Cf : Real&lt;/div&gt;&lt;div&gt;in tm : MassValue&lt;/div&gt;&lt;div&gt;in v_in : SpeedValue&lt;/div&gt;&lt;div&gt;in x_in : LengthValue&lt;/div&gt;&lt;div&gt;out a_out : AccelerationValue&lt;/div&gt;&lt;div&gt;out v_out : SpeedValue&lt;/div&gt;&lt;div&gt;out x_out : LengthValue&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="AnalysisAnnotation-ComputeDynamics" connectable="0">
+          <mxGeometry x="0" y="49" width="177" height="185" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

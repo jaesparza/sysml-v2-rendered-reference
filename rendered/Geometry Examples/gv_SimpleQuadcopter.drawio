@@ -1,0 +1,183 @@
+<mxfile host="sysml-v2-render" agent="sysml-v2-render" version="24.7.17" compressed="false">
+  <diagram id="SimpleQuadcopter" name="SimpleQuadcopter">
+    <mxGraphModel dx="0" dy="0" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="940" pageHeight="560" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="frame" value="&lt;b&gt;gv [package] SimpleQuadcopter&lt;/b&gt;" style="shape=umlFrame;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=4;width=205;height=26;fillColor=none;strokeColor=#000000;fontSize=12;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="0" y="0" width="917" height="539" as="geometry"/>
+        </mxCell>
+        <mxCell id="SimpleQuadcopter-motorShape" value="«part»&lt;br&gt;&lt;b&gt;motorShape : SpatialItem&lt;/b&gt;" style="rounded=1;arcSize=22;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="107.5" width="164" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="SimpleQuadcopter-motorShape--items-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="SimpleQuadcopter-motorShape" connectable="0">
+          <mxGeometry x="0" y="47" width="164" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="SimpleQuadcopter-motorShape--items" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;items&lt;/div&gt;&lt;div&gt;:&amp;gt;&amp;gt; shape : Cylinder&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="SimpleQuadcopter-motorShape" connectable="0">
+          <mxGeometry x="0" y="49" width="164" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="SimpleQuadcopter-Strut" value="«part def»&lt;br&gt;&lt;b&gt;Strut&lt;/b&gt;" style="rounded=0;arcSize=19;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="33" y="393" width="188" height="106" as="geometry"/>
+        </mxCell>
+        <mxCell id="SimpleQuadcopter-Strut--parts-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="SimpleQuadcopter-Strut" connectable="0">
+          <mxGeometry x="0" y="47" width="188" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="SimpleQuadcopter-Strut--parts" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;parts&lt;/div&gt;&lt;div&gt;rawStrut :&amp;gt; subSpatialParts&lt;/div&gt;&lt;div&gt;motorCutout :&amp;gt; subSpatialParts&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="SimpleQuadcopter-Strut" connectable="0">
+          <mxGeometry x="0" y="49" width="188" height="57" as="geometry"/>
+        </mxCell>
+        <mxCell id="SimpleQuadcopter-PropellerMotorAssy" value="«part def»&lt;br&gt;&lt;b&gt;PropellerMotorAssy&lt;/b&gt;" style="rounded=0;arcSize=19;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="261" y="393" width="346" height="106" as="geometry"/>
+        </mxCell>
+        <mxCell id="SimpleQuadcopter-PropellerMotorAssy--parts-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="SimpleQuadcopter-PropellerMotorAssy" connectable="0">
+          <mxGeometry x="0" y="47" width="346" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="SimpleQuadcopter-PropellerMotorAssy--parts" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;parts&lt;/div&gt;&lt;div&gt;propeller :&amp;gt; subSpatialParts&lt;/div&gt;&lt;div&gt;motor :&amp;gt; subSpatialParts&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="SimpleQuadcopter-PropellerMotorAssy" connectable="0">
+          <mxGeometry x="0" y="49" width="346" height="57" as="geometry"/>
+        </mxCell>
+        <mxCell id="SimpleQuadcopter-Camera" value="«part def»&lt;br&gt;&lt;b&gt;Camera&lt;/b&gt;" style="rounded=0;arcSize=15;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="683" y="378" width="206" height="133" as="geometry"/>
+        </mxCell>
+        <mxCell id="SimpleQuadcopter-Camera--parts-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="SimpleQuadcopter-Camera" connectable="0">
+          <mxGeometry x="0" y="47" width="206" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="SimpleQuadcopter-Camera--parts" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;parts&lt;/div&gt;&lt;div&gt;cameraHousing :&amp;gt; subSpatialParts&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="SimpleQuadcopter-Camera" connectable="0">
+          <mxGeometry x="0" y="49" width="206" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="SimpleQuadcopter-Camera--items-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="SimpleQuadcopter-Camera" connectable="0">
+          <mxGeometry x="0" y="90" width="206" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="SimpleQuadcopter-Camera--items" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;items&lt;/div&gt;&lt;div&gt;fieldOfView :&amp;gt; subSpatialParts&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="SimpleQuadcopter-Camera" connectable="0">
+          <mxGeometry x="0" y="92" width="206" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="SimpleQuadcopter-quadCopter" value="«part»&lt;br&gt;&lt;b&gt;quadCopter : SpatialItem&lt;/b&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="232" y="54" width="205" height="197" as="geometry"/>
+        </mxCell>
+        <mxCell id="SimpleQuadcopter-quadCopter--parts-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="SimpleQuadcopter-quadCopter" connectable="0">
+          <mxGeometry x="0" y="47" width="205" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="SimpleQuadcopter-quadCopter--parts" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;parts&lt;/div&gt;&lt;div&gt;mainBody :&amp;gt; subSpatialParts&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="SimpleQuadcopter-quadCopter" connectable="0">
+          <mxGeometry x="0" y="49" width="205" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="SimpleQuadcopter-quadCopter--attributes-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="SimpleQuadcopter-quadCopter" connectable="0">
+          <mxGeometry x="0" y="90" width="205" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="SimpleQuadcopter-quadCopter--attributes" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;attributes&lt;/div&gt;&lt;div&gt;:&amp;gt;&amp;gt; datum&lt;/div&gt;&lt;div&gt;xStrut : LengthValue = 49.60 [mm]&lt;/div&gt;&lt;div&gt;yStrut : LengthValue = 24.65 [mm]&lt;/div&gt;&lt;div&gt;zStrut : LengthValue = 25 [mm]&lt;/div&gt;&lt;div&gt;zPMAssy : LengthValue = 12 [mm]&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="SimpleQuadcopter-quadCopter" connectable="0">
+          <mxGeometry x="0" y="92" width="205" height="105" as="geometry"/>
+        </mxCell>
+        <mxCell id="composition-SimpleQuadcopter-quadCopter-SimpleQuadcopter-Strut-strut1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;exitX=0.1317;exitY=1;exitDx=0;exitDy=0;entryX=0.1184;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="SimpleQuadcopter-quadCopter" target="SimpleQuadcopter-Strut">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="259" y="281"/>
+              <mxPoint x="55.3" y="281"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-SimpleQuadcopter-quadCopter-SimpleQuadcopter-Strut-strut1-endlabel" value="strut1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="composition-SimpleQuadcopter-quadCopter-SimpleQuadcopter-Strut-strut1">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="20" y="-13.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-SimpleQuadcopter-quadCopter-SimpleQuadcopter-Strut-strut2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;exitX=0.2244;exitY=1;exitDx=0;exitDy=0;entryX=0.3723;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="SimpleQuadcopter-quadCopter" target="SimpleQuadcopter-Strut">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="278" y="297"/>
+              <mxPoint x="103" y="297"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-SimpleQuadcopter-quadCopter-SimpleQuadcopter-Strut-strut2-endlabel" value="strut2" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="composition-SimpleQuadcopter-quadCopter-SimpleQuadcopter-Strut-strut2">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="20" y="-13.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-SimpleQuadcopter-quadCopter-SimpleQuadcopter-Strut-strut3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;exitX=0.3171;exitY=1;exitDx=0;exitDy=0;entryX=0.6277;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="SimpleQuadcopter-quadCopter" target="SimpleQuadcopter-Strut">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="297" y="313"/>
+              <mxPoint x="151" y="313"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-SimpleQuadcopter-quadCopter-SimpleQuadcopter-Strut-strut3-endlabel" value="strut3" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="composition-SimpleQuadcopter-quadCopter-SimpleQuadcopter-Strut-strut3">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="20" y="-13.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-SimpleQuadcopter-quadCopter-SimpleQuadcopter-Strut-strut4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;exitX=0.4098;exitY=1;exitDx=0;exitDy=0;entryX=0.8816;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="SimpleQuadcopter-quadCopter" target="SimpleQuadcopter-Strut">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="316" y="329"/>
+              <mxPoint x="198.7" y="329"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-SimpleQuadcopter-quadCopter-SimpleQuadcopter-Strut-strut4-endlabel" value="strut4" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="composition-SimpleQuadcopter-quadCopter-SimpleQuadcopter-Strut-strut4">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="20" y="-13.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-SimpleQuadcopter-quadCopter-SimpleQuadcopter-PropellerMotorAssy-propellerMotorAssy1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;exitX=0.5024;exitY=1;exitDx=0;exitDy=0;entryX=0.2139;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="SimpleQuadcopter-quadCopter" target="SimpleQuadcopter-PropellerMotorAssy">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-SimpleQuadcopter-quadCopter-SimpleQuadcopter-PropellerMotorAssy-propellerMotorAssy1-endlabel" value="propellerMotorAssy1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="composition-SimpleQuadcopter-quadCopter-SimpleQuadcopter-PropellerMotorAssy-propellerMotorAssy1">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="-56.5" y="-30.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-SimpleQuadcopter-quadCopter-SimpleQuadcopter-PropellerMotorAssy-propellerMotorAssy2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;exitX=0.5902;exitY=1;exitDx=0;exitDy=0;entryX=0.4663;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="SimpleQuadcopter-quadCopter" target="SimpleQuadcopter-PropellerMotorAssy">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="353" y="329"/>
+              <mxPoint x="422.3" y="329"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-SimpleQuadcopter-quadCopter-SimpleQuadcopter-PropellerMotorAssy-propellerMotorAssy2-endlabel" value="propellerMotorAssy2" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="composition-SimpleQuadcopter-quadCopter-SimpleQuadcopter-PropellerMotorAssy-propellerMotorAssy2">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="56.5" y="-13.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-SimpleQuadcopter-quadCopter-SimpleQuadcopter-PropellerMotorAssy-propellerMotorAssy3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;exitX=0.6829;exitY=1;exitDx=0;exitDy=0;entryX=0.7187;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="SimpleQuadcopter-quadCopter" target="SimpleQuadcopter-PropellerMotorAssy">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="372" y="313"/>
+              <mxPoint x="509.7" y="313"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-SimpleQuadcopter-quadCopter-SimpleQuadcopter-PropellerMotorAssy-propellerMotorAssy3-endlabel" value="propellerMotorAssy3" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="composition-SimpleQuadcopter-quadCopter-SimpleQuadcopter-PropellerMotorAssy-propellerMotorAssy3">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="56.5" y="-13.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-SimpleQuadcopter-quadCopter-SimpleQuadcopter-PropellerMotorAssy-propellerMotorAssy4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;exitX=0.7756;exitY=1;exitDx=0;exitDy=0;entryX=0.9711;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="SimpleQuadcopter-quadCopter" target="SimpleQuadcopter-PropellerMotorAssy">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="391" y="297"/>
+              <mxPoint x="597" y="297"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-SimpleQuadcopter-quadCopter-SimpleQuadcopter-PropellerMotorAssy-propellerMotorAssy4-endlabel" value="propellerMotorAssy4" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="composition-SimpleQuadcopter-quadCopter-SimpleQuadcopter-PropellerMotorAssy-propellerMotorAssy4">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="56.5" y="-30.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-SimpleQuadcopter-quadCopter-SimpleQuadcopter-Camera-camera" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;exitX=0.8683;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="SimpleQuadcopter-quadCopter" target="SimpleQuadcopter-Camera">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="410" y="281"/>
+              <mxPoint x="786" y="281"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-SimpleQuadcopter-quadCopter-SimpleQuadcopter-Camera-camera-endlabel" value="camera" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="composition-SimpleQuadcopter-quadCopter-SimpleQuadcopter-Camera-camera">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="24.5" y="-13.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

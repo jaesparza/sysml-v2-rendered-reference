@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="322" height="733" viewBox="0 0 322 733" font-family="Helvetica, Arial, sans-serif" font-size="12">
+<rect x="0" y="0" width="322" height="733" fill="#ffffff"/>
+<g id="frame" class="frame"><rect x="1" y="1" width="320" height="731" fill="none" stroke="#000000" stroke-width="1"/>
+<path d="M1 27 H151 L161 17 V1" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="9" y="19" font-weight="bold" font-size="12">gv [package] ActionTest</text></g>
+<g id="content" class="content" transform="translate(17,43)">
+<g id="ActionTest-A" class="node def">
+<rect x="30" y="181" width="120" height="90" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="90" y="201" text-anchor="middle" font-size="11">«action def»</text>
+<text x="90" y="217" text-anchor="middle" font-weight="bold">A</text>
+<line x1="30" y1="228" x2="150" y2="228" stroke="#000000" stroke-width="1"/>
+<text x="90" y="244" text-anchor="middle" font-size="11" font-style="italic">items</text>
+<text x="38" y="260">in x</text>
+</g>
+<g id="ActionTest-a" class="node usage">
+<rect x="30" y="331" width="120" height="90" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="90" y="351" text-anchor="middle" font-size="11">«action»</text>
+<text x="90" y="367" text-anchor="middle" font-weight="bold">a : A</text>
+<line x1="30" y1="378" x2="150" y2="378" stroke="#000000" stroke-width="1"/>
+<text x="90" y="394" text-anchor="middle" font-size="11" font-style="italic">actions</text>
+<text x="38" y="410">b</text>
+</g>
+<g id="ActionTest-S" class="node def">
+<rect x="12" y="457" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="72" y="477" text-anchor="middle" font-size="11">«attribute def»</text>
+<text x="72" y="493" text-anchor="middle" font-weight="bold">S</text>
+</g>
+<g id="ActionTest-a1" class="node usage">
+<rect x="156" y="457" width="120" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="216" y="477" text-anchor="middle" font-size="11">«action»</text>
+<text x="216" y="493" text-anchor="middle" font-weight="bold">a1</text>
+</g>
+<g id="ActionTest-a2" class="node usage">
+<rect x="12" y="528" width="120" height="133" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="72" y="548" text-anchor="middle" font-size="11">«action»</text>
+<text x="72" y="564" text-anchor="middle" font-weight="bold">a2</text>
+<line x1="12" y1="575" x2="132" y2="575" stroke="#000000" stroke-width="1"/>
+<text x="72" y="591" text-anchor="middle" font-size="11" font-style="italic">items</text>
+<text x="20" y="607">in s : S</text>
+<line x1="12" y1="618" x2="132" y2="618" stroke="#000000" stroke-width="1"/>
+<text x="72" y="634" text-anchor="middle" font-size="11" font-style="italic">actions</text>
+<text x="20" y="650">aa</text>
+</g>
+<g id="ActionTest-b" class="node usage">
+<rect x="12" y="12" width="155" height="90" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="89.5" y="32" text-anchor="middle" font-size="11">«action»</text>
+<text x="89.5" y="48" text-anchor="middle" font-weight="bold">b</text>
+<line x1="12" y1="59" x2="167" y2="59" stroke="#000000" stroke-width="1"/>
+<text x="89.5" y="75" text-anchor="middle" font-size="11" font-style="italic">attributes</text>
+<text x="20" y="91">f : ScalarValues::Boolean</text>
+</g>
+<g id="ActionTest-c" class="node def">
+<rect x="156" y="528" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="216" y="548" text-anchor="middle" font-size="11">«action def»</text>
+<text x="216" y="564" text-anchor="middle" font-weight="bold">c</text>
+</g>
+<g id="typing-ActionTest-a-ActionTest-A" class="edge typing">
+<polyline points="90,331 90,271" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="6,4"/>
+<polygon points="90,271 96,283 84,283" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+<g id="reference-ActionTest-b-ActionTest-A-a" class="edge reference">
+<polyline points="90,102 90,181" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="90,102 95,108 90,114 85,108" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="99.5" y="172" text-anchor="middle" font-size="11">a</text>
+</g>
+</g></svg>

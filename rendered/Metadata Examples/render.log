@@ -1,0 +1,16 @@
+$ sysml-render <all 96 example files> --gv "IssueMetadataExample" --gv "RationaleMetadataExample" --gv "RequirementMetadataExample" --gv "RiskMetadataExample" --gv "VerificationMetadataExample" --out "rendered/Metadata Examples" --format drawio,svg,png --check --quiet
+
+gv_IssueMetadataExample: 5 top-level nodes, 0 edges, layout ok, repeatable → gv_IssueMetadataExample.svg, gv_IssueMetadataExample.png, gv_IssueMetadataExample.drawio
+gv_RationaleMetadataExample: 4 top-level nodes, 2 edges, layout ok, repeatable → gv_RationaleMetadataExample.svg, gv_RationaleMetadataExample.png, gv_RationaleMetadataExample.drawio
+gv_RequirementMetadataExample: 5 top-level nodes, 1 edges, layout ok, repeatable → gv_RequirementMetadataExample.svg, gv_RequirementMetadataExample.png, gv_RequirementMetadataExample.drawio
+gv_RiskMetadataExample: 1 top-level nodes, 0 edges, layout ok, repeatable → gv_RiskMetadataExample.svg, gv_RiskMetadataExample.png, gv_RiskMetadataExample.drawio
+gv_VerificationMetadataExample: 2 top-level nodes, 1 edges, layout ok, repeatable → gv_VerificationMetadataExample.svg, gv_VerificationMetadataExample.png, gv_VerificationMetadataExample.drawio
+note: --check covers layout geometry and repeatability only; it does not confirm that every model element or relationship is drawn. Compare the diagrams with the model.
+
+--- stderr ---
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Metadata Examples/RationaleMetadataExample.sysml:17: cannot resolve type 'TradeStudy' of analysis case 'engineTradeOffAnalysis'
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Metadata Examples/RequirementMetadataExample.sysml:2: cannot resolve import 'Metaobjects::SemanticMetadata'
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Metadata Examples/RequirementMetadataExample.sysml:5: cannot resolve import 'RiskLevelEnum'
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Metadata Examples/RequirementMetadataExample.sysml:9: cannot resolve general type 'SemanticMetadata' of 'goal'
+
+exit 0

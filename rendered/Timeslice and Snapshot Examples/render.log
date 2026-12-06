@@ -1,0 +1,6 @@
+$ sysml-render <all 96 example files> --gv "TimeVaryingAttribute" --out "rendered/Timeslice and Snapshot Examples" --format drawio,svg,png --check --quiet
+
+gv_TimeVaryingAttribute: 2 top-level nodes, 1 edges, layout ok, repeatable → gv_TimeVaryingAttribute.svg, gv_TimeVaryingAttribute.png, gv_TimeVaryingAttribute.drawio
+note: --check covers layout geometry and repeatability only; it does not confirm that every model element or relationship is drawn. Compare the diagrams with the model.
+
+exit 0

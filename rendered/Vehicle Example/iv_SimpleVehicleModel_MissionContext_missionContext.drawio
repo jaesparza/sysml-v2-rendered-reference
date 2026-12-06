@@ -1,0 +1,84 @@
+<mxfile host="sysml-v2-render" agent="sysml-v2-render" version="24.7.17" compressed="false">
+  <diagram id="SimpleVehicleModel::MissionContext::missionContext" name="SimpleVehicleModel::MissionContext::missionContext">
+    <mxGraphModel dx="0" dy="0" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1360" pageHeight="840" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="frame" value="&lt;b&gt;iv [part] SimpleVehicleModel::MissionContext::missionContext&lt;/b&gt;" style="shape=umlFrame;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=4;width=373;height=26;fillColor=none;strokeColor=#000000;fontSize=12;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="0" y="0" width="1334" height="820" as="geometry"/>
+        </mxCell>
+        <mxCell id="missionContext" value="«part»&lt;br&gt;&lt;b&gt;missionContext : ContextDefinitions::MissionContext&lt;/b&gt;" style="rounded=1;arcSize=3;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#fafafa;strokeColor=#000000;fontSize=12;container=1;collapsible=0;recursiveResize=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="54" width="1278" height="738" as="geometry"/>
+        </mxCell>
+        <mxCell id="missionContext--attributes-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="missionContext" connectable="0">
+          <mxGeometry x="0" y="47" width="1278" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="missionContext--attributes" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;attributes&lt;/div&gt;&lt;div&gt;transportTime :&amp;gt; ISQ::time&lt;/div&gt;&lt;div&gt;^time : TimeValue&lt;/div&gt;&lt;div&gt;^spatialCF : CartesianSpatial3dCoordinateFrame [1]&lt;/div&gt;&lt;div&gt;^velocityCF : CartesianVelocity3dCoordinateFrame [1] = spatialCF / s&lt;/div&gt;&lt;div&gt;^accelarationCF : CartesianAcceleration3dCoordinateFrame [1] = velocityCF / s&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="missionContext" connectable="0">
+          <mxGeometry x="0" y="49" width="1278" height="105" as="geometry"/>
+        </mxCell>
+        <mxCell id="missionContext-road" value="«part»&lt;br&gt;&lt;b&gt;road : ContextDefinitions::Road&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="missionContext">
+          <mxGeometry x="26" y="323.2" width="197" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="missionContext-driver" value="«part»&lt;br&gt;&lt;b&gt;driver : ContextDefinitions::Driver&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="missionContext">
+          <mxGeometry x="16" y="513.8" width="207" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="missionContext-driver-handPort" value="→" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=10;spacing=0;spacingTop=-2;" vertex="1" parent="missionContext-driver">
+          <mxGeometry x="1" y="0.5" width="12" height="12" relative="1" as="geometry">
+            <mxPoint x="-6" y="-6" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="missionContext-driver-handPort-label" value="handPort : HandPort" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=11;spacing=0;whiteSpace=nowrap;" vertex="1" parent="missionContext-driver-handPort" connectable="0">
+          <mxGeometry x="13" y="13" width="103" height="15" as="geometry"/>
+        </mxCell>
+        <mxCell id="missionContext-passenger1" value="«part»&lt;br&gt;&lt;b&gt;passenger1 : ContextDefinitions::Passenger&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="missionContext">
+          <mxGeometry x="40" y="256.2" width="269" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="missionContext-vehicle_b_1" value="«part»&lt;br&gt;&lt;b&gt;vehicle_b_1&lt;/b&gt;" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="missionContext">
+          <mxGeometry x="529" y="162" width="733" height="560" as="geometry"/>
+        </mxCell>
+        <mxCell id="missionContext-vehicle_b_1--parts-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="missionContext-vehicle_b_1" connectable="0">
+          <mxGeometry x="0" y="47" width="733" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="missionContext-vehicle_b_1--parts" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;parts&lt;/div&gt;&lt;div&gt;^fuelTank : FuelTank&lt;/div&gt;&lt;div&gt;^frontAxleAssembly : AxleAssembly&lt;/div&gt;&lt;div&gt;^rearAxleAssembly : AxleAssembly&lt;/div&gt;&lt;div&gt;^starterMotor : StarterMotor&lt;/div&gt;&lt;div&gt;^engine : Engine&lt;/div&gt;&lt;div&gt;^transmission : Transmission&lt;/div&gt;&lt;div&gt;^driveshaft : Driveshaft&lt;/div&gt;&lt;div&gt;^vehicleSoftware : VehicleSoftware&lt;/div&gt;&lt;div&gt;^speedSensor : SpeedSensor&lt;/div&gt;&lt;div&gt;^bodyAssy : BodyAssy&lt;/div&gt;&lt;div&gt;^interior&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="missionContext-vehicle_b_1" connectable="0">
+          <mxGeometry x="0" y="49" width="733" height="201" as="geometry"/>
+        </mxCell>
+        <mxCell id="missionContext-vehicle_b_1--ports-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="missionContext-vehicle_b_1" connectable="0">
+          <mxGeometry x="0" y="250" width="733" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="missionContext-vehicle_b_1--ports" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;ports&lt;/div&gt;&lt;div&gt;^fuelCmdPort : FuelCmdPort&lt;/div&gt;&lt;div&gt;^setSpeedPort : ~SetSpeedPort&lt;/div&gt;&lt;div&gt;^statusPort : StatusPort&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="missionContext-vehicle_b_1" connectable="0">
+          <mxGeometry x="0" y="252" width="733" height="73" as="geometry"/>
+        </mxCell>
+        <mxCell id="missionContext-vehicle_b_1--attributes-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="missionContext-vehicle_b_1" connectable="0">
+          <mxGeometry x="0" y="325" width="733" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="missionContext-vehicle_b_1--attributes" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;attributes&lt;/div&gt;&lt;div&gt;:&amp;gt;&amp;gt; position3dVector = (0, 0, 0) [spatialCF]&lt;/div&gt;&lt;div&gt;^mass = dryMass + cargoMass + fuelTank.fuel.fuelMass&lt;/div&gt;&lt;div&gt;^dryMass = sum (partMasses)&lt;/div&gt;&lt;div&gt;^cargoMass = 0 [kg]&lt;/div&gt;&lt;div&gt;^partMasses = (fuelTank.mass, frontAxleAssembly.mass, rearAxleAssembly.mass, engine.mass, transmission.mass, driveshaft.mass)&lt;/div&gt;&lt;div&gt;^avgFuelEconomy :&amp;gt; distancePerVolume&lt;/div&gt;&lt;div&gt;^position :&amp;gt; ISQ::length&lt;/div&gt;&lt;div&gt;^velocity :&amp;gt; ISQ::speed&lt;/div&gt;&lt;div&gt;^acceleration :&amp;gt; ISQ::acceleration&lt;/div&gt;&lt;div&gt;^electricalPower :&amp;gt; ISQ::power&lt;/div&gt;&lt;div&gt;^Tmax :&amp;gt; ISQ::temperature&lt;/div&gt;&lt;div&gt;^maintenanceTime : Time::DateTime&lt;/div&gt;&lt;div&gt;^brakePedalDepressed : Boolean&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="missionContext-vehicle_b_1" connectable="0">
+          <mxGeometry x="0" y="327" width="733" height="233" as="geometry"/>
+        </mxCell>
+        <mxCell id="missionContext-vehicle_b_1-ignitionCmdPort" value="→" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=10;spacing=0;spacingTop=-2;" vertex="1" parent="missionContext-vehicle_b_1">
+          <mxGeometry x="0" y="0.6702" width="12" height="12" relative="1" as="geometry">
+            <mxPoint x="-6" y="-6" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="missionContext-vehicle_b_1-ignitionCmdPort-label" value="ignitionCmdPort : IgnitionCmdPort" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontSize=11;spacing=0;whiteSpace=nowrap;" vertex="1" parent="missionContext-vehicle_b_1-ignitionCmdPort" connectable="0">
+          <mxGeometry x="-170" y="13" width="169" height="15" as="geometry"/>
+        </mxCell>
+        <mxCell id="missionContext-vehicle_b_1-vehicleToRoadPort" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=10;spacing=0;spacingTop=-2;" vertex="1" parent="missionContext-vehicle_b_1">
+          <mxGeometry x="0" y="0.3298" width="12" height="12" relative="1" as="geometry">
+            <mxPoint x="-6" y="-6" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="missionContext-vehicle_b_1-vehicleToRoadPort-label" value="vehicleToRoadPort" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontSize=11;spacing=0;whiteSpace=nowrap;" vertex="1" parent="missionContext-vehicle_b_1-vehicleToRoadPort" connectable="0">
+          <mxGeometry x="-97" y="-16" width="96" height="15" as="geometry"/>
+        </mxCell>
+        <mxCell id="missionContext-anon_connection1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="missionContext-driver-handPort" target="missionContext-vehicle_b_1-ignitionCmdPort">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="missionContext-anon_connection2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="missionContext-road" target="missionContext-vehicle_b_1-vehicleToRoadPort">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

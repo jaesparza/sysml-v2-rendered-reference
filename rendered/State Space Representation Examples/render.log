@@ -1,0 +1,20 @@
+$ sysml-render <all 96 example files> --gv "CartSample" --gv "EVSample" --iv "CartSample::context" --iv "EVSample::vehicle" --out "rendered/State Space Representation Examples" --format drawio,svg,png --check --quiet
+
+gv_CartSample: 3 top-level nodes, 2 edges, layout ok, repeatable → gv_CartSample.svg, gv_CartSample.png, gv_CartSample.drawio
+gv_EVSample: 18 top-level nodes, 12 edges, layout ok, repeatable → gv_EVSample.svg, gv_EVSample.png, gv_EVSample.drawio
+iv_CartSample_context: 1 top-level nodes, 1 edges, layout ok, repeatable → iv_CartSample_context.svg, iv_CartSample_context.png, iv_CartSample_context.drawio
+iv_EVSample_vehicle: 1 top-level nodes, 3 edges, layout ok, repeatable → iv_EVSample_vehicle.svg, iv_EVSample_vehicle.png, iv_EVSample_vehicle.drawio
+note: --check covers layout geometry and repeatability only; it does not confirm that every model element or relationship is drawn. Compare the diagrams with the model.
+
+--- stderr ---
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/State Space Representation Examples/EVSample.sysml:4: cannot resolve import 'StateSpaceRepresentation'
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/State Space Representation Examples/CartSample.sysml:4: cannot resolve import 'StateSpaceRepresentation'
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/State Space Representation Examples/CartSample.sysml:53: cannot resolve type 'ContinuousStateSpaceDynamics' of action 'pusherBehavior'
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/State Space Representation Examples/CartSample.sysml:34: cannot resolve type 'ContinuousStateSpaceDynamics' of action 'cartBehavior'
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/State Space Representation Examples/EVSample.sysml:175: cannot resolve type 'ContinuousStateSpaceDynamics' of action 'batteryBehavior'
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/State Space Representation Examples/EVSample.sysml:188: cannot resolve type 'ContinuousStateSpaceDynamics' of action 'motorBehavior'
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/State Space Representation Examples/EVSample.sysml:200: cannot resolve type 'ContinuousStateSpaceDynamics' of action 'tireBehavior'
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/State Space Representation Examples/EVSample.sysml:164: cannot resolve type 'ContinuousStateSpaceDynamics' of action 'vehicleBehavior'
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/State Space Representation Examples/EVSample.sysml:207: cannot place end 'vehicleBehavior.input' of connector '<anon>' (its part is not in the view)
+
+exit 0

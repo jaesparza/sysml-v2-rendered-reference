@@ -1,0 +1,50 @@
+<mxfile host="sysml-v2-render" agent="sysml-v2-render" version="24.7.17" compressed="false">
+  <diagram id="ParameterTest" name="ParameterTest">
+    <mxGraphModel dx="0" dy="0" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="490" pageHeight="530" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="frame" value="&lt;b&gt;gv [package] ParameterTest&lt;/b&gt;" style="shape=umlFrame;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=4;width=184;height=26;fillColor=none;strokeColor=#000000;fontSize=12;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="0" y="0" width="464" height="508" as="geometry"/>
+        </mxCell>
+        <mxCell id="ParameterTest-A" value="«attribute def»&lt;br&gt;&lt;b&gt;A&lt;/b&gt;" style="rounded=0;arcSize=19;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="54" width="145" height="106" as="geometry"/>
+        </mxCell>
+        <mxCell id="ParameterTest-A--attributes-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="ParameterTest-A" connectable="0">
+          <mxGeometry x="0" y="47" width="145" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="ParameterTest-A--attributes" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;attributes&lt;/div&gt;&lt;div&gt;x : ScalarValues::String&lt;/div&gt;&lt;div&gt;y : A&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="ParameterTest-A" connectable="0">
+          <mxGeometry x="0" y="49" width="145" height="57" as="geometry"/>
+        </mxCell>
+        <mxCell id="ParameterTest-a" value="«attribute»&lt;br&gt;&lt;b&gt;a : A&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="41" y="220" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="ParameterTest-F" value="«calc def»&lt;br&gt;&lt;b&gt;F&lt;/b&gt;" style="rounded=0;arcSize=19;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="303" width="165" height="106" as="geometry"/>
+        </mxCell>
+        <mxCell id="ParameterTest-F--items-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="ParameterTest-F" connectable="0">
+          <mxGeometry x="0" y="47" width="165" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="ParameterTest-F--items" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;items&lt;/div&gt;&lt;div&gt;in p : A&lt;/div&gt;&lt;div&gt;in q : ScalarValues::Integer&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="ParameterTest-F" connectable="0">
+          <mxGeometry x="0" y="49" width="165" height="57" as="geometry"/>
+        </mxCell>
+        <mxCell id="ParameterTest-f" value="«attribute»&lt;br&gt;&lt;b&gt;f&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="217" y="303" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="ParameterTest-g" value="«attribute»&lt;br&gt;&lt;b&gt;g&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="433" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="ParameterTest-b" value="«attribute»&lt;br&gt;&lt;b&gt;b&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="172" y="433" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="ParameterTest-c" value="«attribute»&lt;br&gt;&lt;b&gt;c&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="316" y="433" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="typing-ParameterTest-a-ParameterTest-A" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;dashed=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5034;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="ParameterTest-a" target="ParameterTest-A">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

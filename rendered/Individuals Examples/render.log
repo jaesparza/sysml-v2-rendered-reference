@@ -1,0 +1,7 @@
+$ sysml-render <all 96 example files> --gv "AnalysisIndividualExample" --gv "JohnIndividualExample" --out "rendered/Individuals Examples" --format drawio,svg,png --check --quiet
+
+gv_AnalysisIndividualExample: 4 top-level nodes, 8 edges, layout ok, repeatable → gv_AnalysisIndividualExample.svg, gv_AnalysisIndividualExample.png, gv_AnalysisIndividualExample.drawio
+gv_JohnIndividualExample: 5 top-level nodes, 4 edges, layout ok, repeatable → gv_JohnIndividualExample.svg, gv_JohnIndividualExample.png, gv_JohnIndividualExample.drawio
+note: --check covers layout geometry and repeatability only; it does not confirm that every model element or relationship is drawn. Compare the diagrams with the model.
+
+exit 0

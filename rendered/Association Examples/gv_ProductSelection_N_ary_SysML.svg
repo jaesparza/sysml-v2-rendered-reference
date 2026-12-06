@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="822" height="131" viewBox="0 0 822 131" font-family="Helvetica, Arial, sans-serif" font-size="12">
+<rect x="0" y="0" width="822" height="131" fill="#ffffff"/>
+<g id="frame" class="frame"><rect x="1" y="1" width="820" height="129" fill="none" stroke="#000000" stroke-width="1"/>
+<path d="M1 27 H274 L284 17 V1" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="9" y="19" font-weight="bold" font-size="12">gv [package] ProductSelection_N_ary_SysML</text></g>
+<g id="content" class="content" transform="translate(17,43)">
+<g id="ProductSelection_N_ary_SysML-ShoppingCart" class="node def">
+<rect x="12" y="12" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="72" y="32" text-anchor="middle" font-size="11">«item def»</text>
+<text x="72" y="48" text-anchor="middle" font-weight="bold">ShoppingCart</text>
+</g>
+<g id="ProductSelection_N_ary_SysML-Product" class="node def">
+<rect x="172" y="12" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="232" y="32" text-anchor="middle" font-size="11">«item def»</text>
+<text x="232" y="48" text-anchor="middle" font-weight="bold">Product</text>
+</g>
+<g id="ProductSelection_N_ary_SysML-Account" class="node def">
+<rect x="332" y="12" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="392" y="32" text-anchor="middle" font-size="11">«item def»</text>
+<text x="392" y="48" text-anchor="middle" font-weight="bold">Account</text>
+</g>
+<g id="ProductSelection_N_ary_SysML-ProductSelection" class="node def">
+<rect x="492" y="12" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="552" y="32" text-anchor="middle" font-size="11">«connection def»</text>
+<text x="552" y="48" text-anchor="middle" font-weight="bold">ProductSelection</text>
+</g>
+<g id="ProductSelection_N_ary_SysML-ProductSelection1" class="node def">
+<rect x="652" y="12" width="124" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="714" y="32" text-anchor="middle" font-size="11">«connection def»</text>
+<text x="714" y="48" text-anchor="middle" font-weight="bold">ProductSelection1</text>
+</g>
+</g></svg>

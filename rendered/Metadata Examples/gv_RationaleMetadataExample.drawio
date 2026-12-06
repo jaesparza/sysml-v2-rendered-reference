@@ -1,0 +1,39 @@
+<mxfile host="sysml-v2-render" agent="sysml-v2-render" version="24.7.17" compressed="false">
+  <diagram id="RationaleMetadataExample" name="RationaleMetadataExample">
+    <mxGraphModel dx="0" dy="0" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="490" pageHeight="340" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="frame" value="&lt;b&gt;gv [package] RationaleMetadataExample&lt;/b&gt;" style="shape=umlFrame;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=4;width=256;height=26;fillColor=none;strokeColor=#000000;fontSize=12;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="0" y="0" width="466" height="311" as="geometry"/>
+        </mxCell>
+        <mxCell id="RationaleMetadataExample-engine" value="«part»&lt;br&gt;&lt;b&gt;engine&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="45" y="54" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="RationaleMetadataExample-engine4cyl" value="«part»&lt;br&gt;&lt;b&gt;engine4cyl&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="236" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="RationaleMetadataExample-engine6cyl" value="«part»&lt;br&gt;&lt;b&gt;engine6cyl&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="188" y="236" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="RationaleMetadataExample-engineTradeOffAnalysis" value="«analysis case»&lt;br&gt;&lt;b&gt;engineTradeOffAnalysis : TradeStudy&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="205" y="54" width="233" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="subsetting-RationaleMetadataExample-engine4cyl-RationaleMetadataExample-engine" value="{subsets}" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.3583;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="RationaleMetadataExample-engine4cyl" target="RationaleMetadataExample-engine">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-29" y="0" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="subsetting-RationaleMetadataExample-engine6cyl-RationaleMetadataExample-engine" value="{subsets}" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.6417;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="RationaleMetadataExample-engine6cyl" target="RationaleMetadataExample-engine">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="4.5" y="-37.5" as="offset"/>
+            <Array as="points">
+              <mxPoint x="248" y="206"/>
+              <mxPoint x="122" y="206"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

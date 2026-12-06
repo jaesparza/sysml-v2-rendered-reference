@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="466" height="422" viewBox="0 0 466 422" font-family="Helvetica, Arial, sans-serif" font-size="12">
+<rect x="0" y="0" width="466" height="422" fill="#ffffff"/>
+<g id="frame" class="frame"><rect x="1" y="1" width="464" height="420" fill="none" stroke="#000000" stroke-width="1"/>
+<path d="M1 27 H169 L179 17 V1" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="9" y="19" font-weight="bold" font-size="12">gv [package] MetadataTest</text></g>
+<g id="content" class="content" transform="translate(17,43)">
+<g id="MetadataTest-User_Defined_Extensions" class="node package">
+<rect x="12" y="12" width="40" height="10" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<rect x="12" y="22" width="328" height="245" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<text x="176" y="42" text-anchor="middle" font-size="11">«package»</text>
+<text x="176" y="58" text-anchor="middle" font-weight="bold">User Defined Extensions</text>
+</g>
+<g id="MetadataTest-User_Defined_Extensions-ClassificationLevel" class="node def">
+<rect x="136.5" y="161" width="183" height="90" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="228" y="181" text-anchor="middle" font-size="11">«enum def»</text>
+<text x="228" y="197" text-anchor="middle" font-weight="bold">ClassificationLevel</text>
+<line x1="136.5" y1="208" x2="319.5" y2="208" stroke="#000000" stroke-width="1"/>
+<text x="228" y="224" text-anchor="middle" font-size="11" font-style="italic">enumerations</text>
+<text x="144.5" y="240">secret : ClassificationLevel = 2</text>
+</g>
+<g id="MetadataTest-User_Defined_Extensions-Classified" class="node def">
+<rect x="168" y="77" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="228" y="97" text-anchor="middle" font-size="11">«metadata def»</text>
+<text x="228" y="113" text-anchor="middle" font-weight="bold">Classified</text>
+</g>
+<g id="MetadataTest-User_Defined_Extensions-Security" class="node def">
+<rect x="28" y="77" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="88" y="97" text-anchor="middle" font-size="11">«metadata def»</text>
+<text x="88" y="113" text-anchor="middle" font-weight="bold">Security</text>
+</g>
+<g id="MetadataTest-x" class="node usage">
+<rect x="12" y="303" width="120" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="72" y="323" text-anchor="middle" font-size="11">«part»</text>
+<text x="72" y="339" text-anchor="middle" font-weight="bold">x</text>
+</g>
+<g id="MetadataTest-y" class="node usage">
+<rect x="156" y="303" width="120" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="216" y="323" text-anchor="middle" font-size="11">«part»</text>
+<text x="216" y="339" text-anchor="middle" font-weight="bold">y</text>
+</g>
+<g id="MetadataTest-z" class="node usage">
+<rect x="300" y="303" width="120" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="360" y="323" text-anchor="middle" font-size="11">«part»</text>
+<text x="360" y="339" text-anchor="middle" font-weight="bold">z</text>
+</g>
+<g id="reference-MetadataTest-User_Defined_Extensions-Classified-MetadataTest-User_Defined_Extensions-ClassificationLevel-classificationLevel" class="edge reference">
+<polyline points="228,124 228,161" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="228,124 233,130 228,136 223,130" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="278.5" y="152" text-anchor="middle" font-size="11">classificationLevel</text>
+</g>
+</g></svg>

@@ -1,0 +1,75 @@
+<mxfile host="sysml-v2-render" agent="sysml-v2-render" version="24.7.17" compressed="false">
+  <diagram id="MassRollup" name="MassRollup">
+    <mxGraphModel dx="0" dy="0" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="820" pageHeight="550" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="frame" value="&lt;b&gt;gv [package] MassRollup&lt;/b&gt;" style="shape=umlFrame;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=4;width=167;height=26;fillColor=none;strokeColor=#000000;fontSize=12;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="0" y="0" width="799" height="523" as="geometry"/>
+        </mxCell>
+        <mxCell id="MassRollup-MassedThing" value="«part def»&lt;br&gt;&lt;b&gt;MassedThing&lt;/b&gt;" style="rounded=0;arcSize=19;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="220" y="223" width="224" height="106" as="geometry"/>
+        </mxCell>
+        <mxCell id="MassRollup-MassedThing--attributes-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="MassRollup-MassedThing" connectable="0">
+          <mxGeometry x="0" y="47" width="224" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="MassRollup-MassedThing--attributes" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;attributes&lt;/div&gt;&lt;div&gt;mass :&amp;gt; ISQ::mass&lt;/div&gt;&lt;div&gt;totalMass :&amp;gt; ISQ::mass&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="MassRollup-MassedThing" connectable="0">
+          <mxGeometry x="0" y="49" width="224" height="57" as="geometry"/>
+        </mxCell>
+        <mxCell id="MassRollup-simpleThing" value="«part»&lt;br&gt;&lt;b&gt;simpleThing : MassedThing&lt;/b&gt;" style="rounded=1;arcSize=22;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="389" width="176" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="MassRollup-simpleThing--attributes-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="MassRollup-simpleThing" connectable="0">
+          <mxGeometry x="0" y="47" width="176" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="MassRollup-simpleThing--attributes" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;attributes&lt;/div&gt;&lt;div&gt;:&amp;gt;&amp;gt; totalMass = mass&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="MassRollup-simpleThing" connectable="0">
+          <mxGeometry x="0" y="49" width="176" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="MassRollup-compositeThing" value="«part»&lt;br&gt;&lt;b&gt;compositeThing : MassedThing&lt;/b&gt;" style="rounded=1;arcSize=22;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="212" y="54" width="322" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="MassRollup-compositeThing--attributes-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="MassRollup-compositeThing" connectable="0">
+          <mxGeometry x="0" y="47" width="322" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="MassRollup-compositeThing--attributes" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;attributes&lt;/div&gt;&lt;div&gt;:&amp;gt;&amp;gt; totalMass = mass + sum (subcomponents.totalMass)&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="MassRollup-compositeThing" connectable="0">
+          <mxGeometry x="0" y="49" width="322" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="MassRollup-filteredMassThing" value="«part»&lt;br&gt;&lt;b&gt;filteredMassThing&lt;/b&gt;" style="rounded=1;arcSize=19;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="244" y="389" width="527" height="106" as="geometry"/>
+        </mxCell>
+        <mxCell id="MassRollup-filteredMassThing--attributes-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="MassRollup-filteredMassThing" connectable="0">
+          <mxGeometry x="0" y="47" width="527" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="MassRollup-filteredMassThing--attributes" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;attributes&lt;/div&gt;&lt;div&gt;minMass :&amp;gt; ISQ::mass&lt;/div&gt;&lt;div&gt;:&amp;gt;&amp;gt; totalMass = mass + sum (subcomponents.totalMass.? { in p :&amp;gt; ISQ :: mass ; p &amp;gt; minMass })&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="MassRollup-filteredMassThing" connectable="0">
+          <mxGeometry x="0" y="49" width="527" height="57" as="geometry"/>
+        </mxCell>
+        <mxCell id="typing-MassRollup-simpleThing-MassRollup-MassedThing" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;dashed=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="MassRollup-simpleThing" target="MassRollup-MassedThing">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="116" y="359"/>
+              <mxPoint x="332" y="359"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="typing-MassRollup-compositeThing-MassRollup-MassedThing" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;dashed=1;exitX=0.264;exitY=1;exitDx=0;exitDy=0;entryX=0.3438;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="MassRollup-compositeThing" target="MassRollup-MassedThing">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-MassRollup-compositeThing-MassRollup-MassedThing-subcomponents____" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;exitX=0.4907;exitY=1;exitDx=0;exitDy=0;entryX=0.6696;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="MassRollup-compositeThing" target="MassRollup-MassedThing">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-MassRollup-compositeThing-MassRollup-MassedThing-subcomponents____-endlabel" value="subcomponents [*]" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="composition-MassRollup-compositeThing-MassRollup-MassedThing-subcomponents____">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="52" y="-13.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="subsetting-MassRollup-filteredMassThing-MassRollup-compositeThing" value="{subsets}" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;exitX=0.4459;exitY=0;exitDx=0;exitDy=0;entryX=0.8292;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="MassRollup-filteredMassThing" target="MassRollup-compositeThing">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="29" y="0" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

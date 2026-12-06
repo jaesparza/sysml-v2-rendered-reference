@@ -1,0 +1,68 @@
+<mxfile host="sysml-v2-render" agent="sysml-v2-render" version="24.7.17" compressed="false">
+  <diagram id="CauseAndEffectExample" name="CauseAndEffectExample">
+    <mxGraphModel dx="0" dy="0" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="720" pageHeight="410" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="frame" value="&lt;b&gt;gv [package] CauseAndEffectExample&lt;/b&gt;" style="shape=umlFrame;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=4;width=242;height=26;fillColor=none;strokeColor=#000000;fontSize=12;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="0" y="0" width="698" height="390" as="geometry"/>
+        </mxCell>
+        <mxCell id="CauseAndEffectExample-Causer1" value="«part def»&lt;br&gt;&lt;b&gt;Causer1&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="30" y="54" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="CauseAndEffectExample-Causer2" value="«part def»&lt;br&gt;&lt;b&gt;Causer2&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="194" y="54" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="CauseAndEffectExample-Effected1" value="«part def»&lt;br&gt;&lt;b&gt;Effected1&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="365" y="54" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="CauseAndEffectExample-Effected2" value="«part def»&lt;br&gt;&lt;b&gt;Effected2&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="542" y="54" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="CauseAndEffectExample-MultiCauseEffect" value="«connection def»&lt;br&gt;&lt;b&gt;MultiCauseEffect&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="244" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="CauseAndEffectExample-causer1" value="«part»&lt;br&gt;&lt;b&gt;causer1 : Causer1&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="161" width="124" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="CauseAndEffectExample-causer2" value="«part»&lt;br&gt;&lt;b&gt;causer2 : Causer2&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="192" y="161" width="124" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="CauseAndEffectExample-effected1" value="«part»&lt;br&gt;&lt;b&gt;effected1 : Effected1&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="356" y="161" width="137" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="CauseAndEffectExample-effected2" value="«part»&lt;br&gt;&lt;b&gt;effected2 : Effected2&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="533" y="161" width="137" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="CauseAndEffectExample-a" value="«occurrence»&lt;br&gt;&lt;b&gt;a&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="172" y="244" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="CauseAndEffectExample-b" value="«item»&lt;br&gt;&lt;b&gt;b&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="316" y="244" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="CauseAndEffectExample-c" value="«part»&lt;br&gt;&lt;b&gt;c&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="460" y="244" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="CauseAndEffectExample-d" value="«action»&lt;br&gt;&lt;b&gt;d&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="315" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="typing-CauseAndEffectExample-causer1-CauseAndEffectExample-Causer1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;dashed=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="CauseAndEffectExample-causer1" target="CauseAndEffectExample-Causer1">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="typing-CauseAndEffectExample-causer2-CauseAndEffectExample-Causer2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;dashed=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="CauseAndEffectExample-causer2" target="CauseAndEffectExample-Causer2">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="typing-CauseAndEffectExample-effected1-CauseAndEffectExample-Effected1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;dashed=1;exitX=0.5036;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="CauseAndEffectExample-effected1" target="CauseAndEffectExample-Effected1">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="typing-CauseAndEffectExample-effected2-CauseAndEffectExample-Effected2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;dashed=1;exitX=0.5036;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="CauseAndEffectExample-effected2" target="CauseAndEffectExample-Effected2">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

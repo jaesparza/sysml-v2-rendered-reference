@@ -1,0 +1,77 @@
+<mxfile host="sysml-v2-render" agent="sysml-v2-render" version="24.7.17" compressed="false">
+  <diagram id="ActionTest" name="ActionTest">
+    <mxGraphModel dx="0" dy="0" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="340" pageHeight="760" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="frame" value="&lt;b&gt;gv [package] ActionTest&lt;/b&gt;" style="shape=umlFrame;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=4;width=160;height=26;fillColor=none;strokeColor=#000000;fontSize=12;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="0" y="0" width="320" height="731" as="geometry"/>
+        </mxCell>
+        <mxCell id="ActionTest-A" value="«action def»&lt;br&gt;&lt;b&gt;A&lt;/b&gt;" style="rounded=0;arcSize=22;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="46" y="223" width="120" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="ActionTest-A--items-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="ActionTest-A" connectable="0">
+          <mxGeometry x="0" y="47" width="120" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="ActionTest-A--items" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;items&lt;/div&gt;&lt;div&gt;in x&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="ActionTest-A" connectable="0">
+          <mxGeometry x="0" y="49" width="120" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="ActionTest-a" value="«action»&lt;br&gt;&lt;b&gt;a : A&lt;/b&gt;" style="rounded=1;arcSize=22;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="46" y="373" width="120" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="ActionTest-a--actions-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="ActionTest-a" connectable="0">
+          <mxGeometry x="0" y="47" width="120" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="ActionTest-a--actions" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;actions&lt;/div&gt;&lt;div&gt;b&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="ActionTest-a" connectable="0">
+          <mxGeometry x="0" y="49" width="120" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="ActionTest-S" value="«attribute def»&lt;br&gt;&lt;b&gt;S&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="499" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="ActionTest-a1" value="«action»&lt;br&gt;&lt;b&gt;a1&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="172" y="499" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="ActionTest-a2" value="«action»&lt;br&gt;&lt;b&gt;a2&lt;/b&gt;" style="rounded=1;arcSize=17;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="570" width="120" height="133" as="geometry"/>
+        </mxCell>
+        <mxCell id="ActionTest-a2--items-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="ActionTest-a2" connectable="0">
+          <mxGeometry x="0" y="47" width="120" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="ActionTest-a2--items" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;items&lt;/div&gt;&lt;div&gt;in s : S&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="ActionTest-a2" connectable="0">
+          <mxGeometry x="0" y="49" width="120" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="ActionTest-a2--actions-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="ActionTest-a2" connectable="0">
+          <mxGeometry x="0" y="90" width="120" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="ActionTest-a2--actions" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;actions&lt;/div&gt;&lt;div&gt;aa&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="ActionTest-a2" connectable="0">
+          <mxGeometry x="0" y="92" width="120" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="ActionTest-b" value="«action»&lt;br&gt;&lt;b&gt;b&lt;/b&gt;" style="rounded=1;arcSize=22;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="54" width="155" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="ActionTest-b--attributes-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="ActionTest-b" connectable="0">
+          <mxGeometry x="0" y="47" width="155" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="ActionTest-b--attributes" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;attributes&lt;/div&gt;&lt;div&gt;f : ScalarValues::Boolean&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="ActionTest-b" connectable="0">
+          <mxGeometry x="0" y="49" width="155" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="ActionTest-c" value="«action def»&lt;br&gt;&lt;b&gt;c&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="172" y="570" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="typing-ActionTest-a-ActionTest-A" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;dashed=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="ActionTest-a" target="ActionTest-A">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="reference-ActionTest-b-ActionTest-A-a" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=diamondThin;startFill=0;startSize=14;endArrow=none;exitX=0.5032;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="ActionTest-b" target="ActionTest-A">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="reference-ActionTest-b-ActionTest-A-a-endlabel" value="a" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="reference-ActionTest-b-ActionTest-A-a">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="9.5" y="-13.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

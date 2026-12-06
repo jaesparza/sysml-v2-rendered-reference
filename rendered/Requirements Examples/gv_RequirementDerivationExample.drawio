@@ -1,0 +1,66 @@
+<mxfile host="sysml-v2-render" agent="sysml-v2-render" version="24.7.17" compressed="false">
+  <diagram id="RequirementDerivationExample" name="RequirementDerivationExample">
+    <mxGraphModel dx="0" dy="0" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="380" pageHeight="610" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="frame" value="&lt;b&gt;gv [package] RequirementDerivationExample&lt;/b&gt;" style="shape=umlFrame;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=4;width=280;height=26;fillColor=none;strokeColor=#000000;fontSize=12;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="0" y="0" width="352" height="587" as="geometry"/>
+        </mxCell>
+        <mxCell id="RequirementDerivationExample-Req1" value="«requirement def»&lt;br&gt;&lt;b&gt;Req1&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="370" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="RequirementDerivationExample-Req1_1" value="«requirement def»&lt;br&gt;&lt;b&gt;Req1_1&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="172" y="370" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="RequirementDerivationExample-Req1_2" value="«requirement def»&lt;br&gt;&lt;b&gt;Req1_2&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="441" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="RequirementDerivationExample-Req1_Derivation" value="«connection def»&lt;br&gt;&lt;b&gt;Req1_Derivation&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="172" y="441" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="RequirementDerivationExample-System" value="«part def»&lt;br&gt;&lt;b&gt;System&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="45" y="54" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="RequirementDerivationExample-Subsystem1" value="«part def»&lt;br&gt;&lt;b&gt;Subsystem1&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="287" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="RequirementDerivationExample-Subsystem2" value="«part def»&lt;br&gt;&lt;b&gt;Subsystem2&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="188" y="287" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="RequirementDerivationExample-system" value="«part»&lt;br&gt;&lt;b&gt;system : System&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="45" y="161" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="RequirementDerivationExample-satisfactionContext" value="«part»&lt;br&gt;&lt;b&gt;satisfactionContext&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="512" width="128" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="typing-RequirementDerivationExample-system-RequirementDerivationExample-System" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;dashed=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="RequirementDerivationExample-system" target="RequirementDerivationExample-System">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-RequirementDerivationExample-system-RequirementDerivationExample-Subsystem1-sub1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;exitX=0.3583;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="RequirementDerivationExample-system" target="RequirementDerivationExample-Subsystem1">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-RequirementDerivationExample-system-RequirementDerivationExample-Subsystem1-sub1-endlabel" value="sub1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="composition-RequirementDerivationExample-system-RequirementDerivationExample-Subsystem1-sub1">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="18" y="-13.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-RequirementDerivationExample-system-RequirementDerivationExample-Subsystem2-sub2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;exitX=0.6417;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="RequirementDerivationExample-system" target="RequirementDerivationExample-Subsystem2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="122" y="238"/>
+              <mxPoint x="248" y="238"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-RequirementDerivationExample-system-RequirementDerivationExample-Subsystem2-sub2-endlabel" value="sub2" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="composition-RequirementDerivationExample-system-RequirementDerivationExample-Subsystem2-sub2">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="18" y="-13.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="365" height="392" viewBox="0 0 365 392" font-family="Helvetica, Arial, sans-serif" font-size="12">
+<rect x="0" y="0" width="365" height="392" fill="#ffffff"/>
+<g id="frame" class="frame"><rect x="1" y="1" width="363" height="390" fill="none" stroke="#000000" stroke-width="1"/>
+<path d="M1 27 H266 L276 17 V1" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="9" y="19" font-weight="bold" font-size="12">gv [package] RequirementMetadataExample</text></g>
+<g id="content" class="content" transform="translate(17,43)">
+<g id="RequirementMetadataExample-Goal" class="node def">
+<rect x="12" y="12" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="72" y="32" text-anchor="middle" font-size="11">«requirement def»</text>
+<text x="72" y="48" text-anchor="middle" font-weight="bold">Goal</text>
+</g>
+<g id="RequirementMetadataExample-goals" class="node usage">
+<rect x="12" y="119" width="120" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="72" y="139" text-anchor="middle" font-size="11">«requirement»</text>
+<text x="72" y="155" text-anchor="middle" font-weight="bold">goals : Goal [*]</text>
+</g>
+<g id="RequirementMetadataExample-goal" class="node def">
+<rect x="12" y="202" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="72" y="222" text-anchor="middle" font-size="11">«metadata def»</text>
+<text x="72" y="238" text-anchor="middle" font-weight="bold">goal</text>
+</g>
+<g id="RequirementMetadataExample-vehicleMassRequirement" class="node usage">
+<rect x="156" y="202" width="163" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="237.5" y="222" text-anchor="middle" font-size="11">«requirement»</text>
+<text x="237.5" y="238" text-anchor="middle" font-weight="bold">vehicleMassRequirement</text>
+</g>
+<g id="RequirementMetadataExample-deliverPayload" class="node usage">
+<rect x="12" y="273" width="120" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="72" y="293" text-anchor="middle" font-size="11">«requirement»</text>
+<text x="72" y="309" text-anchor="middle" font-weight="bold">deliverPayload</text>
+</g>
+<g id="typing-RequirementMetadataExample-goals-RequirementMetadataExample-Goal" class="edge typing">
+<polyline points="72,119 72,59" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="6,4"/>
+<polygon points="72,59 78,71 66,71" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+</g></svg>

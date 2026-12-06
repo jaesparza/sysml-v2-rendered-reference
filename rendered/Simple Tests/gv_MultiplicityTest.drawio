@@ -1,0 +1,61 @@
+<mxfile host="sysml-v2-render" agent="sysml-v2-render" version="24.7.17" compressed="false">
+  <diagram id="MultiplicityTest" name="MultiplicityTest">
+    <mxGraphModel dx="0" dy="0" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="380" pageHeight="620" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="frame" value="&lt;b&gt;gv [package] MultiplicityTest&lt;/b&gt;" style="shape=umlFrame;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=4;width=184;height=26;fillColor=none;strokeColor=#000000;fontSize=12;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="0" y="0" width="360" height="591" as="geometry"/>
+        </mxCell>
+        <mxCell id="MultiplicityTest-P" value="«part def»&lt;br&gt;&lt;b&gt;P&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="45" y="54" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="MultiplicityTest-n" value="«attribute»&lt;br&gt;&lt;b&gt;n : ScalarValues::Integer&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="244" width="160" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="MultiplicityTest-a" value="«part»&lt;br&gt;&lt;b&gt;a [1]&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="212" y="244" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="MultiplicityTest-b" value="«part»&lt;br&gt;&lt;b&gt;b : P [0..2]&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="161" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="MultiplicityTest-c" value="«part»&lt;br&gt;&lt;b&gt;c : P [2..*]&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="188" y="161" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="MultiplicityTest-d" value="«part»&lt;br&gt;&lt;b&gt;d [*]&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="315" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="MultiplicityTest-e" value="«part»&lt;br&gt;&lt;b&gt;e [n]&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="172" y="315" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="MultiplicityTest-f" value="«part»&lt;br&gt;&lt;b&gt;f [n..*]&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="386" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="MultiplicityTest-g" value="«part»&lt;br&gt;&lt;b&gt;g [1..n]&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="172" y="386" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="MultiplicityTest-A" value="«attribute def»&lt;br&gt;&lt;b&gt;A&lt;/b&gt;" style="rounded=0;arcSize=19;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="457" width="148" height="106" as="geometry"/>
+        </mxCell>
+        <mxCell id="MultiplicityTest-A--attributes-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="MultiplicityTest-A" connectable="0">
+          <mxGeometry x="0" y="47" width="148" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="MultiplicityTest-A--attributes" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;attributes&lt;/div&gt;&lt;div&gt;i : ScalarValues::Integer&lt;/div&gt;&lt;div&gt;x : A [i]&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="MultiplicityTest-A" connectable="0">
+          <mxGeometry x="0" y="49" width="148" height="57" as="geometry"/>
+        </mxCell>
+        <mxCell id="typing-MultiplicityTest-b-MultiplicityTest-P" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;dashed=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.3583;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="MultiplicityTest-b" target="MultiplicityTest-P">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="typing-MultiplicityTest-c-MultiplicityTest-P" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;dashed=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.6417;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="MultiplicityTest-c" target="MultiplicityTest-P">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="248" y="131"/>
+              <mxPoint x="122" y="131"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,89 @@
+<mxfile host="sysml-v2-render" agent="sysml-v2-render" version="24.7.17" compressed="false">
+  <diagram id="CalculationExample" name="CalculationExample">
+    <mxGraphModel dx="0" dy="0" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="580" pageHeight="560" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="frame" value="&lt;b&gt;gv [package] CalculationExample&lt;/b&gt;" style="shape=umlFrame;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=4;width=213;height=26;fillColor=none;strokeColor=#000000;fontSize=12;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="0" y="0" width="558" height="531" as="geometry"/>
+        </mxCell>
+        <mxCell id="CalculationExample-VehiclePart" value="«part def»&lt;br&gt;&lt;b&gt;VehiclePart&lt;/b&gt;" style="rounded=0;arcSize=22;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="92" y="223" width="120" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="CalculationExample-VehiclePart--attributes-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="CalculationExample-VehiclePart" connectable="0">
+          <mxGeometry x="0" y="47" width="120" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="CalculationExample-VehiclePart--attributes" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;attributes&lt;/div&gt;&lt;div&gt;m : MassValue&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="CalculationExample-VehiclePart" connectable="0">
+          <mxGeometry x="0" y="49" width="120" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="CalculationExample-Vehicle" value="«part def»&lt;br&gt;&lt;b&gt;Vehicle&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="373" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="CalculationExample-vehicle" value="«part»&lt;br&gt;&lt;b&gt;vehicle : Vehicle&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="75" y="97" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="CalculationExample-MassSum" value="«calc def»&lt;br&gt;&lt;b&gt;MassSum&lt;/b&gt;" style="rounded=0;arcSize=22;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="294" y="54" width="193" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="CalculationExample-MassSum--items-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="CalculationExample-MassSum" connectable="0">
+          <mxGeometry x="0" y="47" width="193" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="CalculationExample-MassSum--items" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;items&lt;/div&gt;&lt;div&gt;in partMasses : MassValue [0..*]&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="CalculationExample-MassSum" connectable="0">
+          <mxGeometry x="0" y="49" width="193" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="CalculationExample-ms" value="«calc»&lt;br&gt;&lt;b&gt;ms : MassSum&lt;/b&gt;" style="rounded=1;arcSize=22;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="252" y="223" width="278" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="CalculationExample-ms--items-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="CalculationExample-ms" connectable="0">
+          <mxGeometry x="0" y="47" width="278" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="CalculationExample-ms--items" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;items&lt;/div&gt;&lt;div&gt;in partMasses = (vehicle.eng.m, vehicle.trans.m)&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="CalculationExample-ms" connectable="0">
+          <mxGeometry x="0" y="49" width="278" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="CalculationExample-vehicles" value="«part»&lt;br&gt;&lt;b&gt;vehicles [*]&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="456" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="CalculationExample-masses1" value="«attribute»&lt;br&gt;&lt;b&gt;masses1 [*]&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="172" y="456" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="CalculationExample-masses2" value="«attribute»&lt;br&gt;&lt;b&gt;masses2 [*]&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="316" y="456" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="specialization-CalculationExample-Vehicle-CalculationExample-VehiclePart" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;exitX=0.8375;exitY=0;exitDx=0;exitDy=0;entryX=0.3042;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="CalculationExample-Vehicle" target="CalculationExample-VehiclePart">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="typing-CalculationExample-vehicle-CalculationExample-Vehicle" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;dashed=1;exitX=0.2833;exitY=1;exitDx=0;exitDy=0;entryX=0.3583;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="CalculationExample-vehicle" target="CalculationExample-Vehicle">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="109" y="174"/>
+              <mxPoint x="71" y="174"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-CalculationExample-vehicle-CalculationExample-VehiclePart-eng" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.3583;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="CalculationExample-vehicle" target="CalculationExample-VehiclePart">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-CalculationExample-vehicle-CalculationExample-VehiclePart-eng-endlabel" value="eng" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="composition-CalculationExample-vehicle-CalculationExample-VehiclePart-eng">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="15.5" y="-13.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-CalculationExample-vehicle-CalculationExample-VehiclePart-trans" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.6083;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="CalculationExample-vehicle" target="CalculationExample-VehiclePart">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-CalculationExample-vehicle-CalculationExample-VehiclePart-trans-endlabel" value="trans" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="composition-CalculationExample-vehicle-CalculationExample-VehiclePart-trans">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="18.5" y="-13.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="typing-CalculationExample-ms-CalculationExample-MassSum" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;dashed=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5026;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="CalculationExample-ms" target="CalculationExample-MassSum">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

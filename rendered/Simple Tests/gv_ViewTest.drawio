@@ -1,0 +1,35 @@
+<mxfile host="sysml-v2-render" agent="sysml-v2-render" version="24.7.17" compressed="false">
+  <diagram id="ViewTest" name="ViewTest">
+    <mxGraphModel dx="0" dy="0" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="380" pageHeight="500" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="frame" value="&lt;b&gt;gv [package] ViewTest&lt;/b&gt;" style="shape=umlFrame;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=4;width=152;height=26;fillColor=none;strokeColor=#000000;fontSize=12;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="0" y="0" width="352" height="471" as="geometry"/>
+        </mxCell>
+        <mxCell id="ViewTest-P" value="«package»&lt;br&gt;&lt;b&gt;P&lt;/b&gt;" style="shape=folder;tabWidth=40;tabHeight=10;tabPosition=left;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=14;fillColor=#fafafa;strokeColor=#000000;fontSize=12;container=1;collapsible=0;recursiveResize=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="244" width="296" height="128" as="geometry"/>
+        </mxCell>
+        <mxCell id="ViewTest-P-p1" value="«part»&lt;br&gt;&lt;b&gt;p1&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="ViewTest-P">
+          <mxGeometry x="16" y="65" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="ViewTest-P-p2" value="«part»&lt;br&gt;&lt;b&gt;p2&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="ViewTest-P">
+          <mxGeometry x="160" y="65" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="ViewTest-S" value="«part def»&lt;br&gt;&lt;b&gt;S&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="396" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="ViewTest-C" value="«concern def»&lt;br&gt;&lt;b&gt;C&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="54" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="ViewTest-c" value="«concern»&lt;br&gt;&lt;b&gt;c : C&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="161" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="typing-ViewTest-c-ViewTest-C" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;dashed=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="ViewTest-c" target="ViewTest-C">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

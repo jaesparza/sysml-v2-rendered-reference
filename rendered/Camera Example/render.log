@@ -1,0 +1,6 @@
+$ sysml-render <all 96 example files> --gv "PictureTaking" --out "rendered/Camera Example" --format drawio,svg,png --check --quiet
+
+gv_PictureTaking: 4 top-level nodes, 0 edges, layout ok, repeatable → gv_PictureTaking.svg, gv_PictureTaking.png, gv_PictureTaking.drawio
+note: --check covers layout geometry and repeatability only; it does not confirm that every model element or relationship is drawn. Compare the diagrams with the model.
+
+exit 0

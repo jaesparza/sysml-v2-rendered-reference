@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="819" height="600" viewBox="0 0 819 600" font-family="Helvetica, Arial, sans-serif" font-size="12">
+<rect x="0" y="0" width="819" height="600" fill="#ffffff"/>
+<g id="frame" class="frame"><rect x="1" y="1" width="817" height="598" fill="none" stroke="#000000" stroke-width="1"/>
+<path d="M1 27 H221 L231 17 V1" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="9" y="19" font-weight="bold" font-size="12">gv [package] Vehicle Decomposition</text></g>
+<g id="content" class="content" transform="translate(17,43)">
+<g id="Vehicle_Decomposition-Vehicle" class="node def">
+<rect x="322" y="12" width="174" height="122" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="409" y="32" text-anchor="middle" font-size="11">«part def»</text>
+<text x="409" y="48" text-anchor="middle" font-weight="bold">Vehicle</text>
+<line x1="322" y1="59" x2="496" y2="59" stroke="#000000" stroke-width="1"/>
+<text x="409" y="75" text-anchor="middle" font-size="11" font-style="italic">parts</text>
+<text x="330" y="91">cylinderBR [*] = eng.cyl</text>
+<text x="330" y="107">rollBarBR [*] = chs.rb</text>
+<text x="330" y="123">lugBoltBR [24..32] = chs.w.lb</text>
+</g>
+<g id="Vehicle_Decomposition-Chassis_Assembly" class="node def">
+<rect x="169" y="229" width="124" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="231" y="249" text-anchor="middle" font-size="11">«part def»</text>
+<text x="231" y="265" text-anchor="middle" font-weight="bold">Chassis Assembly</text>
+</g>
+<g id="Vehicle_Decomposition-Wheel" class="node def">
+<rect x="12" y="355" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="72" y="375" text-anchor="middle" font-size="11">«part def»</text>
+<text x="72" y="391" text-anchor="middle" font-weight="bold">Wheel</text>
+</g>
+<g id="Vehicle_Decomposition-LugBolt" class="node def">
+<rect x="12" y="481" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="72" y="501" text-anchor="middle" font-size="11">«part def»</text>
+<text x="72" y="517" text-anchor="middle" font-weight="bold">LugBolt</text>
+</g>
+<g id="Vehicle_Decomposition-RollBar" class="node def">
+<rect x="189" y="355" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="249" y="375" text-anchor="middle" font-size="11">«part def»</text>
+<text x="249" y="391" text-anchor="middle" font-weight="bold">RollBar</text>
+</g>
+<g id="Vehicle_Decomposition-HeavyRollBar" class="node def">
+<rect x="172" y="481" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="232" y="501" text-anchor="middle" font-size="11">«part def»</text>
+<text x="232" y="517" text-anchor="middle" font-weight="bold">HeavyRollBar</text>
+</g>
+<g id="Vehicle_Decomposition-LightRollBar" class="node def">
+<rect x="332" y="481" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="392" y="501" text-anchor="middle" font-size="11">«part def»</text>
+<text x="392" y="517" text-anchor="middle" font-weight="bold">LightRollBar</text>
+</g>
+<g id="Vehicle_Decomposition-Engine" class="node def">
+<rect x="333" y="229" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="393" y="249" text-anchor="middle" font-size="11">«part def»</text>
+<text x="393" y="265" text-anchor="middle" font-weight="bold">Engine</text>
+</g>
+<g id="Vehicle_Decomposition-Cylinder" class="node def">
+<rect x="349" y="355" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="409" y="375" text-anchor="middle" font-size="11">«part def»</text>
+<text x="409" y="391" text-anchor="middle" font-weight="bold">Cylinder</text>
+</g>
+<g id="Vehicle_Decomposition-Vehicle_Model_1" class="node def">
+<rect x="493" y="229" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="553" y="249" text-anchor="middle" font-size="11">«part def»</text>
+<text x="553" y="265" text-anchor="middle" font-weight="bold">Vehicle Model 1</text>
+</g>
+<g id="Vehicle_Decomposition-Vehicle_Model_2" class="node def">
+<rect x="653" y="229" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="713" y="249" text-anchor="middle" font-size="11">«part def»</text>
+<text x="713" y="265" text-anchor="middle" font-weight="bold">Vehicle Model 2</text>
+</g>
+<g id="composition-Vehicle_Decomposition-Vehicle-Vehicle_Decomposition-Chassis_Assembly-chs__1_" class="edge composition">
+<polyline points="362,134 362,164 231,164 231,229" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="362,134 367,140 362,146 357,140" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="253.5" y="220" text-anchor="middle" font-size="11">chs [1]</text>
+</g>
+<g id="composition-Vehicle_Decomposition-Vehicle-Vehicle_Decomposition-Engine-eng__1_" class="edge composition">
+<polyline points="393,134 393,229" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="393,134 398,140 393,146 388,140" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="416" y="220" text-anchor="middle" font-size="11">eng [1]</text>
+</g>
+<g id="composition-Vehicle_Decomposition-Chassis_Assembly-Vehicle_Decomposition-Wheel-w__4_" class="edge composition">
+<polyline points="213,276 213,306 72,306 72,355" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="213,276 218,282 213,288 208,282" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="90" y="346" text-anchor="middle" font-size="11">w [4]</text>
+</g>
+<g id="composition-Vehicle_Decomposition-Chassis_Assembly-Vehicle_Decomposition-RollBar-rb__0..1_" class="edge composition">
+<polyline points="249,276 249,355" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="249,276 254,282 249,288 244,282" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="274" y="346" text-anchor="middle" font-size="11">rb [0..1]</text>
+</g>
+<g id="composition-Vehicle_Decomposition-Wheel-Vehicle_Decomposition-LugBolt-lb__6..10_" class="edge composition">
+<polyline points="72,402 72,481" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="72,402 77,408 72,414 67,408" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="99.5" y="472" text-anchor="middle" font-size="11">lb [6..10]</text>
+</g>
+<g id="specialization-Vehicle_Decomposition-HeavyRollBar-Vehicle_Decomposition-RollBar" class="edge specialization">
+<polyline points="232,481 232,402" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="232,402 238,414 226,414" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+<g id="specialization-Vehicle_Decomposition-LightRollBar-Vehicle_Decomposition-RollBar" class="edge specialization">
+<polyline points="392,481 392,432 266,432 266,402" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="266,402 272,414 260,414" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+<g id="composition-Vehicle_Decomposition-Engine-Vehicle_Decomposition-Cylinder-cyl__4..8_" class="edge composition">
+<polyline points="401,276 401,355" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="401,276 406,282 401,288 396,282" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="427.5" y="346" text-anchor="middle" font-size="11">cyl [4..8]</text>
+</g>
+<g id="specialization-Vehicle_Decomposition-Vehicle_Model_1-Vehicle_Decomposition-Vehicle" class="edge specialization">
+<polyline points="553,229 553,180 425,180 425,134" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="425,134 431,146 419,146" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+<g id="specialization-Vehicle_Decomposition-Vehicle_Model_2-Vehicle_Decomposition-Vehicle" class="edge specialization">
+<polyline points="713,229 713,164 456,164 456,134" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="456,134 462,146 450,146" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+</g></svg>

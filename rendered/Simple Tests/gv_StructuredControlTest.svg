@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="299" height="60" viewBox="0 0 299 60" font-family="Helvetica, Arial, sans-serif" font-size="12">
+<rect x="0" y="0" width="299" height="60" fill="#ffffff"/>
+<g id="frame" class="frame"><rect x="1" y="1" width="297" height="58" fill="none" stroke="#000000" stroke-width="1"/>
+<path d="M1 27 H216 L226 17 V1" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="9" y="19" font-weight="bold" font-size="12">gv [package] StructuredControlTest</text></g>
+<g id="content" class="content" transform="translate(17,43)">
+</g></svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="451" height="402" viewBox="0 0 451 402" font-family="Helvetica, Arial, sans-serif" font-size="12">
+<rect x="0" y="0" width="451" height="402" fill="#ffffff"/>
+<g id="frame" class="frame"><rect x="1" y="1" width="449" height="400" fill="none" stroke="#000000" stroke-width="1"/>
+<path d="M1 27 H204 L214 17 V1" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="9" y="19" font-weight="bold" font-size="12">iv [part] ConstraintTest::vehicle1a</text></g>
+<g id="content" class="content" transform="translate(17,43)">
+<g id="vehicle1a" class="node usage">
+<rect x="12" y="12" width="393" height="318" rx="10" ry="10" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<text x="208.5" y="32" text-anchor="middle" font-size="11">«part»</text>
+<text x="208.5" y="48" text-anchor="middle" font-weight="bold">vehicle1a</text>
+<line x1="12" y1="59" x2="405" y2="59" stroke="#000000" stroke-width="1"/>
+<text x="208.5" y="75" text-anchor="middle" font-size="11" font-style="italic">attributes</text>
+<text x="20" y="91">^mass : MassValue</text>
+</g>
+<g id="vehicle1a-engine" class="node usage">
+<rect x="28" y="110" width="135" height="90" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="95.5" y="130" text-anchor="middle" font-size="11">«part»</text>
+<text x="95.5" y="146" text-anchor="middle" font-weight="bold">engine : Component</text>
+<line x1="28" y1="157" x2="163" y2="157" stroke="#000000" stroke-width="1"/>
+<text x="95.5" y="173" text-anchor="middle" font-size="11" font-style="italic">attributes</text>
+<text x="36" y="189">^mass : MassValue</text>
+</g>
+<g id="vehicle1a-frontAxleAssembly" class="node usage">
+<rect x="187" y="110" width="202" height="90" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="288" y="130" text-anchor="middle" font-size="11">«part»</text>
+<text x="288" y="146" text-anchor="middle" font-weight="bold">frontAxleAssembly : Component</text>
+<line x1="187" y1="157" x2="389" y2="157" stroke="#000000" stroke-width="1"/>
+<text x="288" y="173" text-anchor="middle" font-size="11" font-style="italic">attributes</text>
+<text x="195" y="189">^mass : MassValue</text>
+</g>
+<g id="vehicle1a-rearAxleAssembly" class="node usage">
+<rect x="28" y="224" width="199" height="90" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="127.5" y="244" text-anchor="middle" font-size="11">«part»</text>
+<text x="127.5" y="260" text-anchor="middle" font-weight="bold">rearAxleAssembly : Component</text>
+<line x1="28" y1="271" x2="227" y2="271" stroke="#000000" stroke-width="1"/>
+<text x="127.5" y="287" text-anchor="middle" font-size="11" font-style="italic">attributes</text>
+<text x="36" y="303">^mass : MassValue</text>
+</g>
+</g></svg>

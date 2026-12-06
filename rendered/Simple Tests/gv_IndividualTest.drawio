@@ -1,0 +1,115 @@
+<mxfile host="sysml-v2-render" agent="sysml-v2-render" version="24.7.17" compressed="false">
+  <diagram id="IndividualTest" name="IndividualTest">
+    <mxGraphModel dx="0" dy="0" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="520" pageHeight="590" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="frame" value="&lt;b&gt;gv [package] IndividualTest&lt;/b&gt;" style="shape=umlFrame;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=4;width=179;height=26;fillColor=none;strokeColor=#000000;fontSize=12;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="0" y="0" width="496" height="562" as="geometry"/>
+        </mxCell>
+        <mxCell id="IndividualTest-IO2" value="«occurrence def»&lt;br&gt;&lt;b&gt;IO2&lt;/b&gt;" style="rounded=0;arcSize=22;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="330" width="120" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="IndividualTest-IO2--items-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="IndividualTest-IO2" connectable="0">
+          <mxGeometry x="0" y="47" width="120" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="IndividualTest-IO2--items" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;items&lt;/div&gt;&lt;div&gt;io : IO1&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="IndividualTest-IO2" connectable="0">
+          <mxGeometry x="0" y="49" width="120" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="IndividualTest-II1" value="«item def»&lt;br&gt;&lt;b&gt;II1&lt;/b&gt;" style="rounded=0;arcSize=22;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="172" y="330" width="120" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="IndividualTest-II1--items-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="IndividualTest-II1" connectable="0">
+          <mxGeometry x="0" y="47" width="120" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="IndividualTest-II1--items" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;items&lt;/div&gt;&lt;div&gt;ii : II1&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="IndividualTest-II1" connectable="0">
+          <mxGeometry x="0" y="49" width="120" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="IndividualTest-I" value="«item def»&lt;br&gt;&lt;b&gt;I&lt;/b&gt;" style="rounded=0;arcSize=22;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="54" width="120" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="IndividualTest-I--parts-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="IndividualTest-I" connectable="0">
+          <mxGeometry x="0" y="47" width="120" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="IndividualTest-I--parts" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;parts&lt;/div&gt;&lt;div&gt;i : I&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="IndividualTest-I" connectable="0">
+          <mxGeometry x="0" y="49" width="120" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="IndividualTest-II2" value="«item def»&lt;br&gt;&lt;b&gt;II2&lt;/b&gt;" style="rounded=0;arcSize=22;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="204" width="120" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="IndividualTest-II2--items-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="IndividualTest-II2" connectable="0">
+          <mxGeometry x="0" y="47" width="120" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="IndividualTest-II2--items" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;items&lt;/div&gt;&lt;div&gt;:&amp;gt;&amp;gt; i : II2&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="IndividualTest-II2" connectable="0">
+          <mxGeometry x="0" y="49" width="120" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="IndividualTest-IP1" value="«part def»&lt;br&gt;&lt;b&gt;IP1&lt;/b&gt;" style="rounded=0;arcSize=22;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="316" y="330" width="120" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="IndividualTest-IP1--parts-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="IndividualTest-IP1" connectable="0">
+          <mxGeometry x="0" y="47" width="120" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="IndividualTest-IP1--parts" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;parts&lt;/div&gt;&lt;div&gt;p : IP1&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="IndividualTest-IP1" connectable="0">
+          <mxGeometry x="0" y="49" width="120" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="IndividualTest-P" value="«part def»&lt;br&gt;&lt;b&gt;P&lt;/b&gt;" style="rounded=0;arcSize=22;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="188" y="54" width="120" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="IndividualTest-P--parts-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="IndividualTest-P" connectable="0">
+          <mxGeometry x="0" y="47" width="120" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="IndividualTest-P--parts" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;parts&lt;/div&gt;&lt;div&gt;p : P&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="IndividualTest-P" connectable="0">
+          <mxGeometry x="0" y="49" width="120" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="IndividualTest-IP2" value="«part def»&lt;br&gt;&lt;b&gt;IP2&lt;/b&gt;" style="rounded=0;arcSize=22;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="188" y="204" width="120" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="IndividualTest-IP2--parts-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="IndividualTest-IP2" connectable="0">
+          <mxGeometry x="0" y="47" width="120" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="IndividualTest-IP2--parts" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;parts&lt;/div&gt;&lt;div&gt;:&amp;gt;&amp;gt; p : IP2&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="IndividualTest-IP2" connectable="0">
+          <mxGeometry x="0" y="49" width="120" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="IndividualTest-AP1" value="«action def»&lt;br&gt;&lt;b&gt;AP1&lt;/b&gt;" style="rounded=0;arcSize=22;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="444" width="120" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="IndividualTest-AP1--actions-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="IndividualTest-AP1" connectable="0">
+          <mxGeometry x="0" y="47" width="120" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="IndividualTest-AP1--actions" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;actions&lt;/div&gt;&lt;div&gt;a : AP1&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="IndividualTest-AP1" connectable="0">
+          <mxGeometry x="0" y="49" width="120" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="IndividualTest-A" value="«action def»&lt;br&gt;&lt;b&gt;A&lt;/b&gt;" style="rounded=0;arcSize=22;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="348" y="54" width="120" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="IndividualTest-A--actions-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="IndividualTest-A" connectable="0">
+          <mxGeometry x="0" y="47" width="120" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="IndividualTest-A--actions" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;actions&lt;/div&gt;&lt;div&gt;a : A&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="IndividualTest-A" connectable="0">
+          <mxGeometry x="0" y="49" width="120" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="IndividualTest-IA2" value="«action def»&lt;br&gt;&lt;b&gt;IA2&lt;/b&gt;" style="rounded=0;arcSize=22;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="348" y="204" width="120" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="IndividualTest-IA2--actions-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="IndividualTest-IA2" connectable="0">
+          <mxGeometry x="0" y="47" width="120" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="IndividualTest-IA2--actions" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;actions&lt;/div&gt;&lt;div&gt;:&amp;gt;&amp;gt; a : IA2&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="IndividualTest-IA2" connectable="0">
+          <mxGeometry x="0" y="49" width="120" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="specialization-IndividualTest-II2-IndividualTest-I" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="IndividualTest-II2" target="IndividualTest-I">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="specialization-IndividualTest-IP2-IndividualTest-P" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="IndividualTest-IP2" target="IndividualTest-P">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="specialization-IndividualTest-IA2-IndividualTest-A" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="IndividualTest-IA2" target="IndividualTest-A">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

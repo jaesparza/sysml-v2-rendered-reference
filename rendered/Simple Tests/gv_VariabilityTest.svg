@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="578" height="829" viewBox="0 0 578 829" font-family="Helvetica, Arial, sans-serif" font-size="12">
+<rect x="0" y="0" width="578" height="829" fill="#ffffff"/>
+<g id="frame" class="frame"><rect x="1" y="1" width="576" height="827" fill="none" stroke="#000000" stroke-width="1"/>
+<path d="M1 27 H171 L181 17 V1" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="9" y="19" font-weight="bold" font-size="12">gv [package] VariabilityTest</text></g>
+<g id="content" class="content" transform="translate(17,43)">
+<g id="VariabilityTest-P" class="node def">
+<rect x="90" y="12" width="120" height="90" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="150" y="32" text-anchor="middle" font-size="11">«part def»</text>
+<text x="150" y="48" text-anchor="middle" font-weight="bold">P</text>
+<line x1="90" y1="59" x2="210" y2="59" stroke="#000000" stroke-width="1"/>
+<text x="150" y="75" text-anchor="middle" font-size="11" font-style="italic">attributes</text>
+<text x="98" y="91">a</text>
+</g>
+<g id="VariabilityTest-Q" class="node def">
+<rect x="12" y="347" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="72" y="367" text-anchor="middle" font-size="11">«part def»</text>
+<text x="72" y="383" text-anchor="middle" font-weight="bold">Q</text>
+</g>
+<g id="VariabilityTest-B" class="node def">
+<rect x="12" y="537" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="72" y="557" text-anchor="middle" font-size="11">«attribute def»</text>
+<text x="72" y="573" text-anchor="middle" font-weight="bold">B</text>
+</g>
+<g id="VariabilityTest-V" class="node def">
+<rect x="76" y="199.5" width="127" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="139.5" y="219.5" text-anchor="middle" font-size="11">«variation» «part def»</text>
+<text x="139.5" y="235.5" text-anchor="middle" font-weight="bold">V</text>
+</g>
+<g id="VariabilityTest-q" class="node usage">
+<rect x="12" y="454" width="120" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="72" y="474" text-anchor="middle" font-size="11">«part»</text>
+<text x="72" y="490" text-anchor="middle" font-weight="bold">q : Q</text>
+</g>
+<g id="VariabilityTest-v" class="node usage">
+<rect x="243" y="178" width="120" height="90" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="303" y="198" text-anchor="middle" font-size="11">«variation» «part»</text>
+<text x="303" y="214" text-anchor="middle" font-weight="bold">v : P</text>
+<line x1="243" y1="225" x2="363" y2="225" stroke="#000000" stroke-width="1"/>
+<text x="303" y="241" text-anchor="middle" font-size="11" font-style="italic">items</text>
+<text x="251" y="257">q</text>
+</g>
+<g id="VariabilityTest-y" class="node usage">
+<rect x="403" y="178" width="120" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="463" y="198" text-anchor="middle" font-size="11">«part»</text>
+<text x="463" y="214" text-anchor="middle" font-weight="bold">y : P</text>
+</g>
+<g id="VariabilityTest-A" class="node def">
+<rect x="156" y="537" width="137" height="106" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="224.5" y="557" text-anchor="middle" font-size="11">«variation» «action def»</text>
+<text x="224.5" y="573" text-anchor="middle" font-weight="bold">A</text>
+<line x1="156" y1="584" x2="293" y2="584" stroke="#000000" stroke-width="1"/>
+<text x="224.5" y="600" text-anchor="middle" font-size="11" font-style="italic">actions</text>
+<text x="164" y="616">a1</text>
+<text x="164" y="632">a2</text>
+</g>
+<g id="VariabilityTest-uc1" class="node usage">
+<rect x="317" y="537" width="134" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="384" y="557" text-anchor="middle" font-size="11">«variation» «use case»</text>
+<text x="384" y="573" text-anchor="middle" font-weight="bold">uc1</text>
+</g>
+<g id="VariabilityTest-a1" class="node usage">
+<rect x="12" y="667" width="156" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="90" y="687" text-anchor="middle" font-size="11">«variation» «analysis case»</text>
+<text x="90" y="703" text-anchor="middle" font-weight="bold">a1</text>
+</g>
+<g id="VariabilityTest-v1" class="node usage">
+<rect x="192" y="667" width="168" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="276" y="687" text-anchor="middle" font-size="11">«variation» «verification case»</text>
+<text x="276" y="703" text-anchor="middle" font-weight="bold">v1</text>
+</g>
+<g id="VariabilityTest-r" class="node usage">
+<rect x="384" y="667" width="148" height="90" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="458" y="687" text-anchor="middle" font-size="11">«variation» «requirement»</text>
+<text x="458" y="703" text-anchor="middle" font-weight="bold">r</text>
+<line x1="384" y1="714" x2="532" y2="714" stroke="#000000" stroke-width="1"/>
+<text x="458" y="730" text-anchor="middle" font-size="11" font-style="italic">requirements</text>
+<text x="392" y="746">r1</text>
+</g>
+<g id="specialization-VariabilityTest-Q-VariabilityTest-P" class="edge specialization">
+<polyline points="55,347 55,132 119,132 119,102" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="119,102 125,114 113,114" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+<g id="specialization-VariabilityTest-V-VariabilityTest-P" class="edge specialization">
+<polyline points="140,199.5 140,102" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="140,102 146,114 134,114" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+<g id="composition-VariabilityTest-V-VariabilityTest-Q-x" class="edge composition">
+<polyline points="114.5,246.5 114.5,347" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="114.5,246.5 119.5,252.5 114.5,258.5 109.5,252.5" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="123.5" y="338" text-anchor="middle" font-size="11">x</text>
+</g>
+<g id="typing-VariabilityTest-q-VariabilityTest-Q" class="edge typing">
+<polyline points="72,454 72,394" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="6,4"/>
+<polygon points="72,394 78,406 66,406" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+<g id="typing-VariabilityTest-v-VariabilityTest-P" class="edge typing">
+<polyline points="303,178 303,148 160,148 160,102" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="6,4"/>
+<polygon points="160,102 166,114 154,114" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+<g id="typing-VariabilityTest-y-VariabilityTest-P" class="edge typing">
+<polyline points="463,178 463,132 181,132 181,102" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="6,4"/>
+<polygon points="181,102 187,114 175,114" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+</g></svg>

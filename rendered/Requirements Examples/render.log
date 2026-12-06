@@ -1,0 +1,15 @@
+$ sysml-render <all 96 example files> --gv "HSUVRequirements" --gv "RequirementDerivationExample" --gv "VehicleRequirementDerivation" --iv "RequirementDerivationExample::satisfactionContext" --out "rendered/Requirements Examples" --format drawio,svg,png --check --quiet
+
+gv_HSUVRequirements: 5 top-level nodes, 0 edges, layout ok, repeatable → gv_HSUVRequirements.svg, gv_HSUVRequirements.png, gv_HSUVRequirements.drawio
+gv_RequirementDerivationExample: 9 top-level nodes, 3 edges, layout ok, repeatable → gv_RequirementDerivationExample.svg, gv_RequirementDerivationExample.png, gv_RequirementDerivationExample.drawio
+gv_VehicleRequirementDerivation: 5 top-level nodes, 3 edges, layout ok, repeatable → gv_VehicleRequirementDerivation.svg, gv_VehicleRequirementDerivation.png, gv_VehicleRequirementDerivation.drawio
+iv_RequirementDerivationExample_satisfactionContext: 1 top-level nodes, 0 edges, layout ok, repeatable → iv_RequirementDerivationExample_satisfactionContext.svg, iv_RequirementDerivationExample_satisfactionContext.png, iv_RequirementDerivationExample_satisfactionContext.drawio
+note: --check covers layout geometry and repeatability only; it does not confirm that every model element or relationship is drawn. Compare the diagrams with the model.
+
+--- stderr ---
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Requirements Examples/HSUVRequirements.sysml:4: cannot resolve type 'FunctionalRequirementCheck' of requirement 'Load'
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Requirements Examples/HSUVRequirements.sysml:11: cannot resolve type 'PerformanceRequirementCheck' of requirement 'EcoFriendliness'
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Requirements Examples/HSUVRequirements.sysml:17: cannot resolve type 'PerformanceRequirementCheck' of requirement 'Performance'
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Requirements Examples/RequirementDerivationExample.sysml:31: connector '<anon>' has fewer than two ends; skipped
+
+exit 0

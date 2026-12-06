@@ -1,0 +1,7 @@
+$ sysml-render <all 96 example files> --gv "Vehicle Decomposition - Updated" --gv "Vehicle Decomposition" --out "rendered/v1 Spec Examples/8.4.5 Constraining Decomposition" --format drawio,svg,png --check --quiet
+
+gv_Vehicle_Decomposition_-_Updated: 12 top-level nodes, 7 edges, layout ok, repeatable → gv_Vehicle_Decomposition_-_Updated.svg, gv_Vehicle_Decomposition_-_Updated.png, gv_Vehicle_Decomposition_-_Updated.drawio
+gv_Vehicle_Decomposition: 11 top-level nodes, 10 edges, layout ok, repeatable → gv_Vehicle_Decomposition.svg, gv_Vehicle_Decomposition.png, gv_Vehicle_Decomposition.drawio
+note: --check covers layout geometry and repeatability only; it does not confirm that every model element or relationship is drawn. Compare the diagrams with the model.
+
+exit 0

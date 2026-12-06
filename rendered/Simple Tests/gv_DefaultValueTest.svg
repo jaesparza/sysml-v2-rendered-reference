@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="355" height="340" viewBox="0 0 355 340" font-family="Helvetica, Arial, sans-serif" font-size="12">
+<rect x="0" y="0" width="355" height="340" fill="#ffffff"/>
+<g id="frame" class="frame"><rect x="1" y="1" width="353" height="338" fill="none" stroke="#000000" stroke-width="1"/>
+<path d="M1 27 H189 L199 17 V1" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="9" y="19" font-weight="bold" font-size="12">gv [package] DefaultValueTest</text></g>
+<g id="content" class="content" transform="translate(17,43)">
+<g id="DefaultValueTest-V" class="node def">
+<rect x="29" y="12" width="120" height="106" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="89" y="32" text-anchor="middle" font-size="11">«part def»</text>
+<text x="89" y="48" text-anchor="middle" font-weight="bold">V</text>
+<line x1="29" y1="59" x2="149" y2="59" stroke="#000000" stroke-width="1"/>
+<text x="89" y="75" text-anchor="middle" font-size="11" font-style="italic">attributes</text>
+<text x="37" y="91">m = 10</text>
+<text x="37" y="107">n = 20</text>
+</g>
+<g id="DefaultValueTest-v1" class="node usage">
+<rect x="12" y="178" width="120" height="90" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="72" y="198" text-anchor="middle" font-size="11">«part»</text>
+<text x="72" y="214" text-anchor="middle" font-weight="bold">v1 : V</text>
+<line x1="12" y1="225" x2="132" y2="225" stroke="#000000" stroke-width="1"/>
+<text x="72" y="241" text-anchor="middle" font-size="11" font-style="italic">attributes</text>
+<text x="20" y="257">:&gt;&gt; m = 20</text>
+</g>
+<g id="DefaultValueTest-W" class="node def">
+<rect x="172" y="178" width="120" height="90" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="232" y="198" text-anchor="middle" font-size="11">«part def»</text>
+<text x="232" y="214" text-anchor="middle" font-weight="bold">W</text>
+<line x1="172" y1="225" x2="292" y2="225" stroke="#000000" stroke-width="1"/>
+<text x="232" y="241" text-anchor="middle" font-size="11" font-style="italic">attributes</text>
+<text x="180" y="257">:&gt;&gt; m = n</text>
+</g>
+<g id="DefaultValueTest-v2" class="node usage">
+<rect x="189" y="41.5" width="120" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="249" y="61.5" text-anchor="middle" font-size="11">«part»</text>
+<text x="249" y="77.5" text-anchor="middle" font-weight="bold">v2</text>
+</g>
+<g id="typing-DefaultValueTest-v1-DefaultValueTest-V" class="edge typing">
+<polyline points="72,178 72,118" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="6,4"/>
+<polygon points="72,118 78,130 66,130" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+<g id="specialization-DefaultValueTest-W-DefaultValueTest-V" class="edge specialization">
+<polyline points="232,178 232,148 106,148 106,118" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="106,118 112,130 100,130" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+</g></svg>

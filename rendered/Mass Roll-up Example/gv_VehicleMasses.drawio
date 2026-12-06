@@ -1,0 +1,64 @@
+<mxfile host="sysml-v2-render" agent="sysml-v2-render" version="24.7.17" compressed="false">
+  <diagram id="VehicleMasses" name="VehicleMasses">
+    <mxGraphModel dx="0" dy="0" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="360" pageHeight="590" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="frame" value="&lt;b&gt;gv [package] VehicleMasses&lt;/b&gt;" style="shape=umlFrame;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=4;width=186;height=26;fillColor=none;strokeColor=#000000;fontSize=12;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="0" y="0" width="337" height="566" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleMasses-CarPart" value="«part def»&lt;br&gt;&lt;b&gt;CarPart&lt;/b&gt;" style="rounded=0;arcSize=22;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="282" width="133" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleMasses-CarPart--attributes-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="VehicleMasses-CarPart" connectable="0">
+          <mxGeometry x="0" y="47" width="133" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleMasses-CarPart--attributes" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;attributes&lt;/div&gt;&lt;div&gt;serialNumber : String&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="VehicleMasses-CarPart" connectable="0">
+          <mxGeometry x="0" y="49" width="133" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleMasses-car" value="«part»&lt;br&gt;&lt;b&gt;car : CarPart&lt;/b&gt;" style="rounded=1;arcSize=13;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="54" width="221" height="149" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleMasses-car--parts-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="VehicleMasses-car" connectable="0">
+          <mxGeometry x="0" y="47" width="221" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleMasses-car--parts" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;parts&lt;/div&gt;&lt;div&gt;engine :&amp;gt; simpleThing, carParts&lt;/div&gt;&lt;div&gt;transmission :&amp;gt; simpleThing, carParts&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="VehicleMasses-car" connectable="0">
+          <mxGeometry x="0" y="49" width="221" height="57" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleMasses-car--attributes-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="VehicleMasses-car" connectable="0">
+          <mxGeometry x="0" y="106" width="221" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleMasses-car--attributes" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;attributes&lt;/div&gt;&lt;div&gt;:&amp;gt;&amp;gt; vin&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="VehicleMasses-car" connectable="0">
+          <mxGeometry x="0" y="108" width="221" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleMasses-c" value="«part»&lt;br&gt;&lt;b&gt;c&lt;/b&gt;" style="rounded=1;arcSize=19;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="189" y="432" width="120" height="106" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleMasses-c--parts-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="VehicleMasses-c" connectable="0">
+          <mxGeometry x="0" y="47" width="120" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleMasses-c--parts" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;parts&lt;/div&gt;&lt;div&gt;:&amp;gt;&amp;gt; engine&lt;/div&gt;&lt;div&gt;:&amp;gt;&amp;gt; transmission&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="VehicleMasses-c" connectable="0">
+          <mxGeometry x="0" y="49" width="120" height="57" as="geometry"/>
+        </mxCell>
+        <mxCell id="typing-VehicleMasses-car-VehicleMasses-CarPart" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;dashed=1;exitX=0.267;exitY=1;exitDx=0;exitDy=0;entryX=0.3534;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="VehicleMasses-car" target="VehicleMasses-CarPart">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-VehicleMasses-car-VehicleMasses-CarPart-____carParts____" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;exitX=0.4729;exitY=1;exitDx=0;exitDy=0;entryX=0.6955;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="VehicleMasses-car" target="VehicleMasses-CarPart">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-VehicleMasses-car-VehicleMasses-CarPart-____carParts____-endlabel" value=":&amp;gt;&amp;gt; carParts [*]" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="composition-VehicleMasses-car-VehicleMasses-CarPart-____carParts____">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="43" y="-13.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="subsetting-VehicleMasses-c-VehicleMasses-car" value="{subsets}" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;exitX=0.2542;exitY=0;exitDx=0;exitDy=0;entryX=0.8665;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="VehicleMasses-c" target="VehicleMasses-car">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="29" y="0" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

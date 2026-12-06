@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="382" height="662" viewBox="0 0 382 662" font-family="Helvetica, Arial, sans-serif" font-size="12">
+<rect x="0" y="0" width="382" height="662" fill="#ffffff"/>
+<g id="frame" class="frame"><rect x="1" y="1" width="380" height="660" fill="none" stroke="#000000" stroke-width="1"/>
+<path d="M1 27 H152 L162 17 V1" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="9" y="19" font-weight="bold" font-size="12">gv [package] ImportTest</text></g>
+<g id="content" class="content" transform="translate(17,43)">
+<g id="ImportTest-Pkg1" class="node package">
+<rect x="12" y="427" width="40" height="10" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<rect x="12" y="437" width="304" height="118" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<text x="164" y="457" text-anchor="middle" font-size="11">«package»</text>
+<text x="164" y="473" text-anchor="middle" font-weight="bold">Pkg1</text>
+</g>
+<g id="ImportTest-Pkg1-p11" class="node usage">
+<rect x="28" y="492" width="132" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="94" y="512" text-anchor="middle" font-size="11">«part»</text>
+<text x="94" y="528" text-anchor="middle" font-weight="bold">p11 : Pkg211::P211</text>
+</g>
+<g id="ImportTest-Pkg1-P12" class="node def">
+<rect x="180" y="492" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="240" y="512" text-anchor="middle" font-size="11">«part def»</text>
+<text x="240" y="528" text-anchor="middle" font-weight="bold">P12</text>
+</g>
+<g id="ImportTest-Pkg2" class="node package">
+<rect x="100" y="47" width="40" height="10" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<rect x="100" y="57" width="216" height="300" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<text x="208" y="77" text-anchor="middle" font-size="11">«package»</text>
+<text x="208" y="93" text-anchor="middle" font-weight="bold">Pkg2</text>
+</g>
+<g id="ImportTest-Pkg2-Pkg21" class="node package">
+<rect x="116" y="117" width="40" height="10" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<rect x="116" y="127" width="184" height="209" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<text x="208" y="147" text-anchor="middle" font-size="11">«package»</text>
+<text x="208" y="163" text-anchor="middle" font-weight="bold">Pkg21</text>
+</g>
+<g id="ImportTest-Pkg2-Pkg21-Pkg211" class="node package">
+<rect x="132" y="187" width="40" height="10" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<rect x="132" y="197" width="152" height="118" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<text x="208" y="217" text-anchor="middle" font-size="11">«package»</text>
+<text x="208" y="233" text-anchor="middle" font-weight="bold">Pkg211</text>
+</g>
+<g id="ImportTest-Pkg2-Pkg21-Pkg211-P211" class="node def">
+<rect x="148" y="252" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="208" y="272" text-anchor="middle" font-size="11">«part def»</text>
+<text x="208" y="288" text-anchor="middle" font-weight="bold">P211</text>
+</g>
+<g id="typing-ImportTest-Pkg1-p11-ImportTest-Pkg2-Pkg21-Pkg211-P211" class="edge typing">
+<polyline points="94,492 94,392 208,392 208,299" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="6,4"/>
+<polygon points="208,299 214,311 202,311" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+<g id="specialization-ImportTest-Pkg2-Pkg21-Pkg211-P211-ImportTest-Pkg1-P12" class="edge specialization">
+<polyline points="208,252 208,12 336,12 336,590 240,590 240,539" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="240,539 246,551 234,551" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+</g></svg>

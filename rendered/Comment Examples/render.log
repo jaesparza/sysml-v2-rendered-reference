@@ -1,0 +1,6 @@
+$ sysml-render <all 96 example files> --gv "Comments" --out "rendered/Comment Examples" --format drawio,svg,png --check --quiet
+
+gv_Comments: 1 top-level nodes, 0 edges, layout ok, repeatable → gv_Comments.svg, gv_Comments.png, gv_Comments.drawio
+note: --check covers layout geometry and repeatability only; it does not confirm that every model element or relationship is drawn. Compare the diagrams with the model.
+
+exit 0

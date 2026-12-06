@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1620" height="816" viewBox="0 0 1620 816" font-family="Helvetica, Arial, sans-serif" font-size="12">
+<rect x="0" y="0" width="1620" height="816" fill="#ffffff"/>
+<g id="frame" class="frame"><rect x="1" y="1" width="1618" height="814" fill="none" stroke="#000000" stroke-width="1"/>
+<path d="M1 27 H242 L252 17 V1" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="9" y="19" font-weight="bold" font-size="12">gv [package] AnalysisIndividualExample</text></g>
+<g id="content" class="content" transform="translate(17,43)">
+<g id="AnalysisIndividualExample-VehicleQuantities" class="node package">
+<rect x="12" y="91.5" width="40" height="10" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<rect x="12" y="101.5" width="728" height="260" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<text x="376" y="121.5" text-anchor="middle" font-size="11">«package»</text>
+<text x="376" y="137.5" text-anchor="middle" font-weight="bold">VehicleQuantities</text>
+</g>
+<g id="AnalysisIndividualExample-VehicleQuantities-DistancePerVolumeUnit" class="node def">
+<rect x="504" y="156.5" width="220" height="122" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="614" y="176.5" text-anchor="middle" font-size="11">«attribute def»</text>
+<text x="614" y="192.5" text-anchor="middle" font-weight="bold">DistancePerVolumeUnit</text>
+<line x1="504" y1="203.5" x2="724" y2="203.5" stroke="#000000" stroke-width="1"/>
+<text x="614" y="219.5" text-anchor="middle" font-size="11" font-style="italic">attributes</text>
+<text x="512" y="235.5">distancePF : QuantityPowerFactor [1]</text>
+<text x="512" y="251.5">volumePF : QuantityPowerFactor [1]</text>
+<text x="512" y="267.5">:&gt;&gt; quantityDimension</text>
+</g>
+<g id="AnalysisIndividualExample-VehicleQuantities-DistancePerVolumeValue" class="node def">
+<rect x="179" y="194" width="165" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="261.5" y="214" text-anchor="middle" font-size="11">«attribute def»</text>
+<text x="261.5" y="230" text-anchor="middle" font-weight="bold">DistancePerVolumeValue</text>
+</g>
+<g id="AnalysisIndividualExample-VehicleQuantities-gallon" class="node usage">
+<rect x="28" y="194" width="131" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="93.5" y="214" text-anchor="middle" font-size="11">«attribute»</text>
+<text x="93.5" y="230" text-anchor="middle" font-weight="bold">gallon : VolumeUnit</text>
+</g>
+<g id="AnalysisIndividualExample-VehicleQuantities-mpg" class="node usage">
+<rect x="518.5" y="298.5" width="191" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="614" y="318.5" text-anchor="middle" font-size="11">«attribute»</text>
+<text x="614" y="334.5" text-anchor="middle" font-weight="bold">mpg : DistancePerVolumeUnit</text>
+</g>
+<g id="AnalysisIndividualExample-VehicleQuantities-hp" class="node usage">
+<rect x="364" y="194" width="120" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="424" y="214" text-anchor="middle" font-size="11">«attribute»</text>
+<text x="424" y="230" text-anchor="middle" font-weight="bold">hp : PowerUnit</text>
+</g>
+<g id="AnalysisIndividualExample-VehicleModel" class="node package">
+<rect x="780" y="12" width="40" height="10" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<rect x="780" y="22" width="230" height="414" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<text x="895" y="42" text-anchor="middle" font-size="11">«package»</text>
+<text x="895" y="58" text-anchor="middle" font-weight="bold">VehicleModel</text>
+</g>
+<g id="AnalysisIndividualExample-VehicleModel-Vehicle" class="node def">
+<rect x="813.83" y="77" width="130" height="90" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="878.83" y="97" text-anchor="middle" font-size="11">«part def»</text>
+<text x="878.83" y="113" text-anchor="middle" font-weight="bold">Vehicle</text>
+<line x1="813.83" y1="124" x2="943.83" y2="124" stroke="#000000" stroke-width="1"/>
+<text x="878.83" y="140" text-anchor="middle" font-size="11" font-style="italic">attributes</text>
+<text x="821.83" y="156">power :&gt; ISQ::power</text>
+</g>
+<g id="AnalysisIndividualExample-VehicleModel-Engine" class="node def">
+<rect x="821.5" y="314" width="158" height="106" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="900.5" y="334" text-anchor="middle" font-size="11">«part def»</text>
+<text x="900.5" y="350" text-anchor="middle" font-weight="bold">Engine</text>
+<line x1="821.5" y1="361" x2="979.5" y2="361" stroke="#000000" stroke-width="1"/>
+<text x="900.5" y="377" text-anchor="middle" font-size="11" font-style="italic">attributes</text>
+<text x="829.5" y="393">peakPower :&gt; ISQ::power</text>
+<text x="829.5" y="409">fuelEfficiency : Real</text>
+</g>
+<g id="AnalysisIndividualExample-VehicleModel-vehicle_c1" class="node usage">
+<rect x="807" y="187" width="187" height="90" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="900.5" y="207" text-anchor="middle" font-size="11">«part»</text>
+<text x="900.5" y="223" text-anchor="middle" font-weight="bold">vehicle_c1 : Vehicle</text>
+<line x1="807" y1="234" x2="994" y2="234" stroke="#000000" stroke-width="1"/>
+<text x="900.5" y="250" text-anchor="middle" font-size="11" font-style="italic">attributes</text>
+<text x="815" y="266">:&gt;&gt; power = engine.peakPower</text>
+</g>
+<g id="AnalysisIndividualExample-FuelEconomyAnalysisModel" class="node package">
+<rect x="1050" y="249" width="40" height="10" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<rect x="1050" y="259" width="524" height="177" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<text x="1312" y="279" text-anchor="middle" font-size="11">«package»</text>
+<text x="1312" y="295" text-anchor="middle" font-weight="bold">FuelEconomyAnalysisModel</text>
+</g>
+<g id="AnalysisIndividualExample-FuelEconomyAnalysisModel-FuelConsumption" class="node def">
+<rect x="1066" y="314" width="257" height="106" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="1194.5" y="334" text-anchor="middle" font-size="11">«action def»</text>
+<text x="1194.5" y="350" text-anchor="middle" font-weight="bold">FuelConsumption</text>
+<line x1="1066" y1="361" x2="1323" y2="361" stroke="#000000" stroke-width="1"/>
+<text x="1194.5" y="377" text-anchor="middle" font-size="11" font-style="italic">items</text>
+<text x="1074" y="393">in power : PowerValue [*]</text>
+<text x="1074" y="409">out fuelEconomy : DistancePerVolumeValue</text>
+</g>
+<g id="AnalysisIndividualExample-FuelEconomyAnalysisModel-FuelEconomyAnalysis" class="node def">
+<rect x="1343" y="330" width="215" height="90" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="1450.5" y="350" text-anchor="middle" font-size="11">«analysis case def»</text>
+<text x="1450.5" y="366" text-anchor="middle" font-weight="bold">FuelEconomyAnalysis</text>
+<line x1="1343" y1="377" x2="1558" y2="377" stroke="#000000" stroke-width="1"/>
+<text x="1450.5" y="393" text-anchor="middle" font-size="11" font-style="italic">actions</text>
+<text x="1351" y="409">fuelConsumption : FuelConsumption</text>
+</g>
+<g id="AnalysisIndividualExample-IndividualAnalysisModel" class="node package">
+<rect x="720" y="506" width="40" height="10" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<rect x="720" y="516" width="698.5" height="228" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<text x="1069.25" y="536" text-anchor="middle" font-size="11">«package»</text>
+<text x="1069.25" y="552" text-anchor="middle" font-weight="bold">IndividualAnalysisModel</text>
+</g>
+<g id="AnalysisIndividualExample-IndividualAnalysisModel-Vehicle_1" class="node def">
+<rect x="736" y="571" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="796" y="591" text-anchor="middle" font-size="11">«part def»</text>
+<text x="796" y="607" text-anchor="middle" font-weight="bold">Vehicle_1</text>
+</g>
+<g id="AnalysisIndividualExample-IndividualAnalysisModel-Engine_1" class="node def">
+<rect x="876" y="571" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="936" y="591" text-anchor="middle" font-size="11">«part def»</text>
+<text x="936" y="607" text-anchor="middle" font-weight="bold">Engine_1</text>
+</g>
+<g id="AnalysisIndividualExample-IndividualAnalysisModel-FuelEconomyAnalysis_1" class="node def">
+<rect x="1170" y="571" width="160" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="1250" y="591" text-anchor="middle" font-size="11">«analysis case def»</text>
+<text x="1250" y="607" text-anchor="middle" font-weight="bold">FuelEconomyAnalysis_1</text>
+</g>
+<g id="AnalysisIndividualExample-IndividualAnalysisModel-FuelConsumption_1" class="node def">
+<rect x="1016" y="571" width="134" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="1083" y="591" text-anchor="middle" font-size="11">«action def»</text>
+<text x="1083" y="607" text-anchor="middle" font-weight="bold">FuelConsumption_1</text>
+</g>
+<g id="AnalysisIndividualExample-IndividualAnalysisModel-fuelEconomyAnalysis_1" class="node usage">
+<rect x="1097.5" y="638" width="305" height="90" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="1250" y="658" text-anchor="middle" font-size="11">«analysis case»</text>
+<text x="1250" y="674" text-anchor="middle" font-weight="bold">fuelEconomyAnalysis_1 : FuelEconomyAnalysis_1</text>
+<line x1="1097.5" y1="685" x2="1402.5" y2="685" stroke="#000000" stroke-width="1"/>
+<text x="1250" y="701" text-anchor="middle" font-size="11" font-style="italic">actions</text>
+<text x="1105.5" y="717">:&gt;&gt; fuelConsumption : FuelConsumption_1</text>
+</g>
+<g id="typing-AnalysisIndividualExample-VehicleQuantities-mpg-AnalysisIndividualExample-VehicleQuantities-DistancePerVolumeUnit" class="edge typing">
+<polyline points="614,298.5 614,278.5" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="6,4"/>
+<polygon points="614,278.5 620,290.5 608,290.5" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+<g id="typing-AnalysisIndividualExample-VehicleModel-vehicle_c1-AnalysisIndividualExample-VehicleModel-Vehicle" class="edge typing">
+<polyline points="900.5,187 900.5,167" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="6,4"/>
+<polygon points="900.5,167 906.5,179 894.5,179" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+<g id="composition-AnalysisIndividualExample-VehicleModel-vehicle_c1-AnalysisIndividualExample-VehicleModel-Engine-engine__1_" class="edge composition">
+<polyline points="900.5,277 900.5,314" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="900.5,277 905.5,283 900.5,289 895.5,283" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="931" y="305" text-anchor="middle" font-size="11">engine [1]</text>
+</g>
+<g id="specialization-AnalysisIndividualExample-IndividualAnalysisModel-Vehicle_1-AnalysisIndividualExample-VehicleModel-Vehicle" class="edge specialization">
+<polyline points="796,571 796,177 857.17,177 857.17,167" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="857.17,167 863.17,179 851.17,179" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+<g id="specialization-AnalysisIndividualExample-IndividualAnalysisModel-Engine_1-AnalysisIndividualExample-VehicleModel-Engine" class="edge specialization">
+<polyline points="936,571 936,471 901,471 901,441 900.5,420" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="900.5,420 906.78,431.85 894.79,432.14" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+<g id="specialization-AnalysisIndividualExample-IndividualAnalysisModel-FuelEconomyAnalysis_1-AnalysisIndividualExample-FuelEconomyAnalysisModel-FuelEconomyAnalysis" class="edge specialization">
+<polyline points="1250,571 1250,471 1451,471 1451,441 1450.5,420" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="1450.5,420 1456.78,431.85 1444.79,432.14" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+<g id="specialization-AnalysisIndividualExample-IndividualAnalysisModel-FuelConsumption_1-AnalysisIndividualExample-FuelEconomyAnalysisModel-FuelConsumption" class="edge specialization">
+<polyline points="1083,571 1083,471 1195,471 1195,441 1194.5,420" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="1194.5,420 1200.78,431.85 1188.79,432.14" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+<g id="typing-AnalysisIndividualExample-IndividualAnalysisModel-fuelEconomyAnalysis_1-AnalysisIndividualExample-IndividualAnalysisModel-FuelEconomyAnalysis_1" class="edge typing">
+<polyline points="1250,638 1250,618" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="6,4"/>
+<polygon points="1250,618 1256,630 1244,630" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+</g></svg>

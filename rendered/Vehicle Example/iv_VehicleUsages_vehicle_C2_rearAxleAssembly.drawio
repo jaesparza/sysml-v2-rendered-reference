@@ -1,0 +1,98 @@
+<mxfile host="sysml-v2-render" agent="sysml-v2-render" version="24.7.17" compressed="false">
+  <diagram id="VehicleUsages::vehicle_C2::rearAxleAssembly" name="VehicleUsages::vehicle_C2::rearAxleAssembly">
+    <mxGraphModel dx="0" dy="0" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="420" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="frame" value="&lt;b&gt;iv [part] VehicleUsages::vehicle_C2::rearAxleAssembly&lt;/b&gt;" style="shape=umlFrame;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=4;width=334;height=26;fillColor=none;strokeColor=#000000;fontSize=12;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="0" y="0" width="830" height="395" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_C2-rearAxleAssembly" value="«part»&lt;br&gt;&lt;b&gt;rearAxleAssembly&lt;/b&gt;" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#fafafa;strokeColor=#000000;fontSize=12;container=1;collapsible=0;recursiveResize=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="54" width="774" height="313" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_C2-rearAxleAssembly-leftRearWheel" value="«part»&lt;br&gt;&lt;b&gt;leftRearWheel&lt;/b&gt;" style="rounded=1;arcSize=22;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="vehicle_C2-rearAxleAssembly">
+          <mxGeometry x="638" y="55" width="120" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_C2-rearAxleAssembly-leftRearWheel--parts-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="vehicle_C2-rearAxleAssembly-leftRearWheel" connectable="0">
+          <mxGeometry x="0" y="47" width="120" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_C2-rearAxleAssembly-leftRearWheel--parts" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;parts&lt;/div&gt;&lt;div&gt;^lugbolt [6]&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="vehicle_C2-rearAxleAssembly-leftRearWheel" connectable="0">
+          <mxGeometry x="0" y="49" width="120" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_C2-rearAxleAssembly-leftRearWheel-hub" value="→" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=10;spacing=0;spacingTop=-2;" vertex="1" parent="vehicle_C2-rearAxleAssembly-leftRearWheel">
+          <mxGeometry x="0" y="0.5" width="12" height="12" relative="1" as="geometry">
+            <mxPoint x="-6" y="-6" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vehicle_C2-rearAxleAssembly-leftRearWheel-hub-label" value="hub : WheelHubIF" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontSize=11;spacing=0;whiteSpace=nowrap;" vertex="1" parent="vehicle_C2-rearAxleAssembly-leftRearWheel-hub" connectable="0">
+          <mxGeometry x="-92" y="13" width="91" height="15" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_C2-rearAxleAssembly-rightRearWheel" value="«part»&lt;br&gt;&lt;b&gt;rightRearWheel&lt;/b&gt;" style="rounded=1;arcSize=22;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="vehicle_C2-rearAxleAssembly">
+          <mxGeometry x="638" y="165" width="120" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_C2-rearAxleAssembly-rightRearWheel--parts-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="vehicle_C2-rearAxleAssembly-rightRearWheel" connectable="0">
+          <mxGeometry x="0" y="47" width="120" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_C2-rearAxleAssembly-rightRearWheel--parts" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;parts&lt;/div&gt;&lt;div&gt;^lugbolt [6]&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="vehicle_C2-rearAxleAssembly-rightRearWheel" connectable="0">
+          <mxGeometry x="0" y="49" width="120" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_C2-rearAxleAssembly-rightRearWheel-hub" value="→" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=10;spacing=0;spacingTop=-2;" vertex="1" parent="vehicle_C2-rearAxleAssembly-rightRearWheel">
+          <mxGeometry x="0" y="0.5" width="12" height="12" relative="1" as="geometry">
+            <mxPoint x="-6" y="-6" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vehicle_C2-rearAxleAssembly-rightRearWheel-hub-label" value="hub : WheelHubIF" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontSize=11;spacing=0;whiteSpace=nowrap;" vertex="1" parent="vehicle_C2-rearAxleAssembly-rightRearWheel-hub" connectable="0">
+          <mxGeometry x="-92" y="13" width="91" height="15" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_C2-rearAxleAssembly-rearWheel" value="«part»&lt;br&gt;&lt;b&gt;rearWheel [2]&lt;/b&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="vehicle_C2-rearAxleAssembly">
+          <mxGeometry x="100.5" y="164" width="123" height="133" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_C2-rearAxleAssembly-rearWheel--parts-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="vehicle_C2-rearAxleAssembly-rearWheel" connectable="0">
+          <mxGeometry x="0" y="47" width="123" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_C2-rearAxleAssembly-rearWheel--parts" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;parts&lt;/div&gt;&lt;div&gt;:&amp;gt;&amp;gt; lugbolt [6]&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="vehicle_C2-rearAxleAssembly-rearWheel" connectable="0">
+          <mxGeometry x="0" y="49" width="123" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_C2-rearAxleAssembly-rearWheel--ports-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="vehicle_C2-rearAxleAssembly-rearWheel" connectable="0">
+          <mxGeometry x="0" y="90" width="123" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_C2-rearAxleAssembly-rearWheel--ports" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;ports&lt;/div&gt;&lt;div&gt;^hub : WheelHubIF&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="vehicle_C2-rearAxleAssembly-rearWheel" connectable="0">
+          <mxGeometry x="0" y="92" width="123" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_C2-rearAxleAssembly-rearAxle" value="«part»&lt;br&gt;&lt;b&gt;rearAxle : Axle&lt;/b&gt;" style="rounded=1;arcSize=37;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="vehicle_C2-rearAxleAssembly">
+          <mxGeometry x="16" y="84" width="120" height="54" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_C2-rearAxleAssembly-rearAxle-leftMountingPoint" value="→" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=10;spacing=0;spacingTop=-2;" vertex="1" parent="vehicle_C2-rearAxleAssembly-rearAxle">
+          <mxGeometry x="1" y="0.2963" width="12" height="12" relative="1" as="geometry">
+            <mxPoint x="-6" y="-6" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vehicle_C2-rearAxleAssembly-rearAxle-leftMountingPoint-label" value="leftMountingPoint : AxleMountIF" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=11;spacing=0;whiteSpace=nowrap;" vertex="1" parent="vehicle_C2-rearAxleAssembly-rearAxle-leftMountingPoint" connectable="0">
+          <mxGeometry x="13" y="-16" width="158" height="15" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_C2-rearAxleAssembly-rearAxle-rightMountingPoint" value="→" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=10;spacing=0;spacingTop=-2;" vertex="1" parent="vehicle_C2-rearAxleAssembly-rearAxle">
+          <mxGeometry x="1" y="0.7037" width="12" height="12" relative="1" as="geometry">
+            <mxPoint x="-6" y="-6" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vehicle_C2-rearAxleAssembly-rearAxle-rightMountingPoint-label" value="rightMountingPoint : AxleMountIF" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=11;spacing=0;whiteSpace=nowrap;" vertex="1" parent="vehicle_C2-rearAxleAssembly-rearAxle-rightMountingPoint" connectable="0">
+          <mxGeometry x="13" y="13" width="165" height="15" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_C2-rearAxleAssembly-leftRearMount" value="«interface» leftRearMount : Mounting" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="vehicle_C2-rearAxleAssembly-rearAxle-leftMountingPoint" target="vehicle_C2-rearAxleAssembly-leftRearWheel-hub">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="37" y="-10.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vehicle_C2-rearAxleAssembly-rightRearMount" value="«interface» rightRearMount : Mounting" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="vehicle_C2-rearAxleAssembly-rearAxle-rightMountingPoint" target="vehicle_C2-rearAxleAssembly-rightRearWheel-hub">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="81" y="10.5" as="offset"/>
+            <Array as="points">
+              <mxPoint x="346" y="176"/>
+              <mxPoint x="346" y="264"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

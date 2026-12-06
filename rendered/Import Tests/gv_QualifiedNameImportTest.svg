@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="350" height="420" viewBox="0 0 350 420" font-family="Helvetica, Arial, sans-serif" font-size="12">
+<rect x="0" y="0" width="350" height="420" fill="#ffffff"/>
+<g id="frame" class="frame"><rect x="1" y="1" width="348" height="418" fill="none" stroke="#000000" stroke-width="1"/>
+<path d="M1 27 H236 L246 17 V1" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="9" y="19" font-weight="bold" font-size="12">gv [package] QualifiedNameImportTest</text></g>
+<g id="content" class="content" transform="translate(17,43)">
+<g id="QualifiedNameImportTest-P1" class="node package">
+<rect x="152" y="12" width="40" height="10" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<rect x="152" y="22" width="152" height="118" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<text x="228" y="42" text-anchor="middle" font-size="11">«package»</text>
+<text x="228" y="58" text-anchor="middle" font-weight="bold">P1</text>
+</g>
+<g id="QualifiedNameImportTest-P1-A" class="node def">
+<rect x="168" y="77" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="228" y="97" text-anchor="middle" font-size="11">«part def»</text>
+<text x="228" y="113" text-anchor="middle" font-weight="bold">A</text>
+</g>
+<g id="QualifiedNameImportTest-P2" class="node package">
+<rect x="12" y="210" width="40" height="10" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<rect x="12" y="220" width="292" height="128" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<text x="158" y="240" text-anchor="middle" font-size="11">«package»</text>
+<text x="158" y="256" text-anchor="middle" font-weight="bold">P2</text>
+</g>
+<g id="QualifiedNameImportTest-P2-P2a" class="node package">
+<rect x="28" y="275" width="40" height="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="28" y="285" width="120" height="47" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="88" y="305" text-anchor="middle" font-size="11">«package»</text>
+<text x="88" y="321" text-anchor="middle" font-weight="bold">P2a</text>
+</g>
+<g id="QualifiedNameImportTest-P2-x" class="node usage">
+<rect x="168" y="275" width="120" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="228" y="295" text-anchor="middle" font-size="11">«part»</text>
+<text x="228" y="311" text-anchor="middle" font-weight="bold">x : P2a::A</text>
+</g>
+<g id="typing-QualifiedNameImportTest-P2-x-QualifiedNameImportTest-P1-A" class="edge typing">
+<polyline points="228,275 228,124" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="6,4"/>
+<polygon points="228,124 234,136 222,136" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+</g></svg>

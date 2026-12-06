@@ -1,0 +1,64 @@
+<mxfile host="sysml-v2-render" agent="sysml-v2-render" version="24.7.17" compressed="false">
+  <diagram id="ServerSequenceModel" name="ServerSequenceModel">
+    <mxGraphModel dx="0" dy="0" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="680" pageHeight="320" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="frame" value="&lt;b&gt;gv [package] ServerSequenceModel&lt;/b&gt;" style="shape=umlFrame;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=4;width=230;height=26;fillColor=none;strokeColor=#000000;fontSize=12;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="0" y="0" width="659" height="296" as="geometry"/>
+        </mxCell>
+        <mxCell id="ServerSequenceModel-SignalDefinitions" value="«package»&lt;br&gt;&lt;b&gt;SignalDefinitions&lt;/b&gt;" style="shape=folder;tabWidth=40;tabHeight=10;tabPosition=left;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=14;fillColor=#fafafa;strokeColor=#000000;fontSize=12;container=1;collapsible=0;recursiveResize=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="54" width="440" height="214" as="geometry"/>
+        </mxCell>
+        <mxCell id="ServerSequenceModel-SignalDefinitions-Subscribe" value="«item def»&lt;br&gt;&lt;b&gt;Subscribe&lt;/b&gt;" style="rounded=0;arcSize=17;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="ServerSequenceModel-SignalDefinitions">
+          <mxGeometry x="16" y="65" width="120" height="133" as="geometry"/>
+        </mxCell>
+        <mxCell id="ServerSequenceModel-SignalDefinitions-Subscribe--parts-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="ServerSequenceModel-SignalDefinitions-Subscribe" connectable="0">
+          <mxGeometry x="0" y="47" width="120" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="ServerSequenceModel-SignalDefinitions-Subscribe--parts" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;parts&lt;/div&gt;&lt;div&gt;subscriber&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="ServerSequenceModel-SignalDefinitions-Subscribe" connectable="0">
+          <mxGeometry x="0" y="49" width="120" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="ServerSequenceModel-SignalDefinitions-Subscribe--attributes-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="ServerSequenceModel-SignalDefinitions-Subscribe" connectable="0">
+          <mxGeometry x="0" y="90" width="120" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="ServerSequenceModel-SignalDefinitions-Subscribe--attributes" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;attributes&lt;/div&gt;&lt;div&gt;topic : String&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="ServerSequenceModel-SignalDefinitions-Subscribe" connectable="0">
+          <mxGeometry x="0" y="92" width="120" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="ServerSequenceModel-SignalDefinitions-Publish" value="«item def»&lt;br&gt;&lt;b&gt;Publish&lt;/b&gt;" style="rounded=0;arcSize=17;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="ServerSequenceModel-SignalDefinitions">
+          <mxGeometry x="160" y="65" width="120" height="133" as="geometry"/>
+        </mxCell>
+        <mxCell id="ServerSequenceModel-SignalDefinitions-Publish--parts-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="ServerSequenceModel-SignalDefinitions-Publish" connectable="0">
+          <mxGeometry x="0" y="47" width="120" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="ServerSequenceModel-SignalDefinitions-Publish--parts" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;parts&lt;/div&gt;&lt;div&gt;publication&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="ServerSequenceModel-SignalDefinitions-Publish" connectable="0">
+          <mxGeometry x="0" y="49" width="120" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="ServerSequenceModel-SignalDefinitions-Publish--attributes-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="ServerSequenceModel-SignalDefinitions-Publish" connectable="0">
+          <mxGeometry x="0" y="90" width="120" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="ServerSequenceModel-SignalDefinitions-Publish--attributes" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;attributes&lt;/div&gt;&lt;div&gt;topic : String&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="ServerSequenceModel-SignalDefinitions-Publish" connectable="0">
+          <mxGeometry x="0" y="92" width="120" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="ServerSequenceModel-SignalDefinitions-Deliver" value="«item def»&lt;br&gt;&lt;b&gt;Deliver&lt;/b&gt;" style="rounded=0;arcSize=22;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="ServerSequenceModel-SignalDefinitions">
+          <mxGeometry x="304" y="65" width="120" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="ServerSequenceModel-SignalDefinitions-Deliver--parts-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="ServerSequenceModel-SignalDefinitions-Deliver" connectable="0">
+          <mxGeometry x="0" y="47" width="120" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="ServerSequenceModel-SignalDefinitions-Deliver--parts" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;parts&lt;/div&gt;&lt;div&gt;publication&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="ServerSequenceModel-SignalDefinitions-Deliver" connectable="0">
+          <mxGeometry x="0" y="49" width="120" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="ServerSequenceModel-PubSubSequence" value="«part def»&lt;br&gt;&lt;b&gt;PubSubSequence&lt;/b&gt;" style="rounded=0;arcSize=16;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="508" y="100" width="123" height="122" as="geometry"/>
+        </mxCell>
+        <mxCell id="ServerSequenceModel-PubSubSequence--parts-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="ServerSequenceModel-PubSubSequence" connectable="0">
+          <mxGeometry x="0" y="47" width="123" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="ServerSequenceModel-PubSubSequence--parts" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;parts&lt;/div&gt;&lt;div&gt;producer [1]&lt;/div&gt;&lt;div&gt;server [1]&lt;/div&gt;&lt;div&gt;consumer&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="ServerSequenceModel-PubSubSequence" connectable="0">
+          <mxGeometry x="0" y="49" width="123" height="73" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

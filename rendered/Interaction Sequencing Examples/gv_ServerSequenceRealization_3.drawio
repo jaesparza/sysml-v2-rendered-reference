@@ -1,0 +1,106 @@
+<mxfile host="sysml-v2-render" agent="sysml-v2-render" version="24.7.17" compressed="false">
+  <diagram id="ServerSequenceRealization_3" name="ServerSequenceRealization_3">
+    <mxGraphModel dx="0" dy="0" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1020" pageHeight="490" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="frame" value="&lt;b&gt;gv [package] ServerSequenceRealization_3&lt;/b&gt;" style="shape=umlFrame;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=4;width=272;height=26;fillColor=none;strokeColor=#000000;fontSize=12;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="0" y="0" width="997" height="469" as="geometry"/>
+        </mxCell>
+        <mxCell id="ServerSequenceRealization_3-Configuration" value="«package»&lt;br&gt;&lt;b&gt;Configuration&lt;/b&gt;" style="shape=folder;tabWidth=40;tabHeight=10;tabPosition=left;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=14;fillColor=#fafafa;strokeColor=#000000;fontSize=12;container=1;collapsible=0;recursiveResize=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="54" width="695" height="387" as="geometry"/>
+        </mxCell>
+        <mxCell id="ServerSequenceRealization_3-Configuration-PublicationPort" value="«port def»&lt;br&gt;&lt;b&gt;PublicationPort&lt;/b&gt;" style="rounded=0;arcSize=22;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="ServerSequenceRealization_3-Configuration">
+          <mxGeometry x="16" y="65" width="121" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="ServerSequenceRealization_3-Configuration-PublicationPort--parts-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="ServerSequenceRealization_3-Configuration-PublicationPort" connectable="0">
+          <mxGeometry x="0" y="47" width="121" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="ServerSequenceRealization_3-Configuration-PublicationPort--parts" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;parts&lt;/div&gt;&lt;div&gt;in publish : Publish&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="ServerSequenceRealization_3-Configuration-PublicationPort" connectable="0">
+          <mxGeometry x="0" y="49" width="121" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="ServerSequenceRealization_3-Configuration-SubscriptionPort" value="«port def»&lt;br&gt;&lt;b&gt;SubscriptionPort&lt;/b&gt;" style="rounded=0;arcSize=19;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="ServerSequenceRealization_3-Configuration">
+          <mxGeometry x="161" y="65" width="148" height="106" as="geometry"/>
+        </mxCell>
+        <mxCell id="ServerSequenceRealization_3-Configuration-SubscriptionPort--parts-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="ServerSequenceRealization_3-Configuration-SubscriptionPort" connectable="0">
+          <mxGeometry x="0" y="47" width="148" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="ServerSequenceRealization_3-Configuration-SubscriptionPort--parts" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;parts&lt;/div&gt;&lt;div&gt;in subscribe : Subscribe&lt;/div&gt;&lt;div&gt;out deliver : Deliver&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="ServerSequenceRealization_3-Configuration-SubscriptionPort" connectable="0">
+          <mxGeometry x="0" y="49" width="148" height="57" as="geometry"/>
+        </mxCell>
+        <mxCell id="ServerSequenceRealization_3-Configuration-PublicationInterface" value="«interface def»&lt;br&gt;&lt;b&gt;PublicationInterface&lt;/b&gt;" style="rounded=0;arcSize=19;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="ServerSequenceRealization_3-Configuration">
+          <mxGeometry x="333" y="65" width="154" height="106" as="geometry"/>
+        </mxCell>
+        <mxCell id="ServerSequenceRealization_3-Configuration-PublicationInterface--ends-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="ServerSequenceRealization_3-Configuration-PublicationInterface" connectable="0">
+          <mxGeometry x="0" y="47" width="154" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="ServerSequenceRealization_3-Configuration-PublicationInterface--ends" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;ends&lt;/div&gt;&lt;div&gt;source : ~PublicationPort&lt;/div&gt;&lt;div&gt;target : PublicationPort&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="ServerSequenceRealization_3-Configuration-PublicationInterface" connectable="0">
+          <mxGeometry x="0" y="49" width="154" height="57" as="geometry"/>
+        </mxCell>
+        <mxCell id="ServerSequenceRealization_3-Configuration-SubscriptionInterface" value="«interface def»&lt;br&gt;&lt;b&gt;SubscriptionInterface&lt;/b&gt;" style="rounded=0;arcSize=19;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="ServerSequenceRealization_3-Configuration">
+          <mxGeometry x="511" y="65" width="162" height="106" as="geometry"/>
+        </mxCell>
+        <mxCell id="ServerSequenceRealization_3-Configuration-SubscriptionInterface--ends-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="ServerSequenceRealization_3-Configuration-SubscriptionInterface" connectable="0">
+          <mxGeometry x="0" y="47" width="162" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="ServerSequenceRealization_3-Configuration-SubscriptionInterface--ends" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;ends&lt;/div&gt;&lt;div&gt;source : ~SubscriptionPort&lt;/div&gt;&lt;div&gt;target : SubscriptionPort&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="ServerSequenceRealization_3-Configuration-SubscriptionInterface" connectable="0">
+          <mxGeometry x="0" y="49" width="162" height="57" as="geometry"/>
+        </mxCell>
+        <mxCell id="ServerSequenceRealization_3-Configuration-producer_3" value="«part»&lt;br&gt;&lt;b&gt;producer_3 [1]&lt;/b&gt;" style="rounded=1;arcSize=11;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="ServerSequenceRealization_3-Configuration">
+          <mxGeometry x="16" y="195" width="198" height="176" as="geometry"/>
+        </mxCell>
+        <mxCell id="ServerSequenceRealization_3-Configuration-producer_3--items-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="ServerSequenceRealization_3-Configuration-producer_3" connectable="0">
+          <mxGeometry x="0" y="47" width="198" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="ServerSequenceRealization_3-Configuration-producer_3--items" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;items&lt;/div&gt;&lt;div&gt;somePublication&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="ServerSequenceRealization_3-Configuration-producer_3" connectable="0">
+          <mxGeometry x="0" y="49" width="198" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="ServerSequenceRealization_3-Configuration-producer_3--ports-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="ServerSequenceRealization_3-Configuration-producer_3" connectable="0">
+          <mxGeometry x="0" y="90" width="198" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="ServerSequenceRealization_3-Configuration-producer_3--ports" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;ports&lt;/div&gt;&lt;div&gt;publicationPort : ~PublicationPort&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="ServerSequenceRealization_3-Configuration-producer_3" connectable="0">
+          <mxGeometry x="0" y="92" width="198" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="ServerSequenceRealization_3-Configuration-producer_3--attributes-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="ServerSequenceRealization_3-Configuration-producer_3" connectable="0">
+          <mxGeometry x="0" y="133" width="198" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="ServerSequenceRealization_3-Configuration-producer_3--attributes" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;attributes&lt;/div&gt;&lt;div&gt;someTopic : String&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="ServerSequenceRealization_3-Configuration-producer_3" connectable="0">
+          <mxGeometry x="0" y="135" width="198" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="ServerSequenceRealization_3-Configuration-server_3" value="«part»&lt;br&gt;&lt;b&gt;server_3 [1]&lt;/b&gt;" style="rounded=1;arcSize=19;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="ServerSequenceRealization_3-Configuration">
+          <mxGeometry x="238" y="195" width="205" height="106" as="geometry"/>
+        </mxCell>
+        <mxCell id="ServerSequenceRealization_3-Configuration-server_3--ports-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="ServerSequenceRealization_3-Configuration-server_3" connectable="0">
+          <mxGeometry x="0" y="47" width="205" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="ServerSequenceRealization_3-Configuration-server_3--ports" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;ports&lt;/div&gt;&lt;div&gt;publicationPort : PublicationPort&lt;/div&gt;&lt;div&gt;subscriptionPort : SubscriptionPort&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="ServerSequenceRealization_3-Configuration-server_3" connectable="0">
+          <mxGeometry x="0" y="49" width="205" height="57" as="geometry"/>
+        </mxCell>
+        <mxCell id="ServerSequenceRealization_3-Configuration-consumer_3" value="«part»&lt;br&gt;&lt;b&gt;consumer_3 [1]&lt;/b&gt;" style="rounded=1;arcSize=15;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="ServerSequenceRealization_3-Configuration">
+          <mxGeometry x="467" y="195" width="212" height="133" as="geometry"/>
+        </mxCell>
+        <mxCell id="ServerSequenceRealization_3-Configuration-consumer_3--ports-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="ServerSequenceRealization_3-Configuration-consumer_3" connectable="0">
+          <mxGeometry x="0" y="47" width="212" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="ServerSequenceRealization_3-Configuration-consumer_3--ports" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;ports&lt;/div&gt;&lt;div&gt;subscriptionPort : ~SubscriptionPort&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="ServerSequenceRealization_3-Configuration-consumer_3" connectable="0">
+          <mxGeometry x="0" y="49" width="212" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="ServerSequenceRealization_3-Configuration-consumer_3--attributes-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="ServerSequenceRealization_3-Configuration-consumer_3" connectable="0">
+          <mxGeometry x="0" y="90" width="212" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="ServerSequenceRealization_3-Configuration-consumer_3--attributes" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;attributes&lt;/div&gt;&lt;div&gt;myTopic : String&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="ServerSequenceRealization_3-Configuration-consumer_3" connectable="0">
+          <mxGeometry x="0" y="92" width="212" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="ServerSequenceRealization_3-realization_2" value="«part»&lt;br&gt;&lt;b&gt;realization_2 : PubSubSequence&lt;/b&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="763" y="186.5" width="206" height="122" as="geometry"/>
+        </mxCell>
+        <mxCell id="ServerSequenceRealization_3-realization_2--parts-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="ServerSequenceRealization_3-realization_2" connectable="0">
+          <mxGeometry x="0" y="47" width="206" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="ServerSequenceRealization_3-realization_2--parts" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;parts&lt;/div&gt;&lt;div&gt;:&amp;gt;&amp;gt; producer :&amp;gt; producer_3&lt;/div&gt;&lt;div&gt;:&amp;gt;&amp;gt; server :&amp;gt; server_3&lt;/div&gt;&lt;div&gt;:&amp;gt;&amp;gt; consumer :&amp;gt; consumer_3&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="ServerSequenceRealization_3-realization_2" connectable="0">
+          <mxGeometry x="0" y="49" width="206" height="73" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

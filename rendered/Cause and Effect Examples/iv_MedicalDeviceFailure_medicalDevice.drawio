@@ -1,0 +1,22 @@
+<mxfile host="sysml-v2-render" agent="sysml-v2-render" version="24.7.17" compressed="false">
+  <diagram id="MedicalDeviceFailure::medicalDevice" name="MedicalDeviceFailure::medicalDevice">
+    <mxGraphModel dx="0" dy="0" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="380" pageHeight="220" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="frame" value="&lt;b&gt;iv [part] MedicalDeviceFailure::medicalDevice&lt;/b&gt;" style="shape=umlFrame;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=4;width=281;height=26;fillColor=none;strokeColor=#000000;fontSize=12;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="0" y="0" width="353" height="200" as="geometry"/>
+        </mxCell>
+        <mxCell id="medicalDevice" value="«part»&lt;br&gt;&lt;b&gt;medicalDevice&lt;/b&gt;" style="rounded=1;arcSize=17;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#fafafa;strokeColor=#000000;fontSize=12;container=1;collapsible=0;recursiveResize=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="54" width="296" height="118" as="geometry"/>
+        </mxCell>
+        <mxCell id="medicalDevice-battery" value="«part»&lt;br&gt;&lt;b&gt;battery&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="medicalDevice">
+          <mxGeometry x="16" y="55" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="medicalDevice-patient" value="«part»&lt;br&gt;&lt;b&gt;patient&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="medicalDevice">
+          <mxGeometry x="160" y="55" width="120" height="47" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

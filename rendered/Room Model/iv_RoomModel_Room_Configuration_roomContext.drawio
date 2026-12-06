@@ -1,0 +1,177 @@
+<mxfile host="sysml-v2-render" agent="sysml-v2-render" version="24.7.17" compressed="false">
+  <diagram id="RoomModel::Room_Configuration::roomContext" name="RoomModel::Room_Configuration::roomContext">
+    <mxGraphModel dx="0" dy="0" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1300" pageHeight="440" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="frame" value="&lt;b&gt;iv [part] RoomModel::Room_Configuration::roomContext&lt;/b&gt;" style="shape=umlFrame;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=4;width=342;height=26;fillColor=none;strokeColor=#000000;fontSize=12;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="0" y="0" width="1276" height="415" as="geometry"/>
+        </mxCell>
+        <mxCell id="roomContext" value="«part»&lt;br&gt;&lt;b&gt;roomContext&lt;/b&gt;" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#fafafa;strokeColor=#000000;fontSize=12;container=1;collapsible=0;recursiveResize=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="54" width="1220" height="333" as="geometry"/>
+        </mxCell>
+        <mxCell id="roomContext-c" value="«part»&lt;br&gt;&lt;b&gt;c : Classroom&lt;/b&gt;" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="roomContext">
+          <mxGeometry x="955" y="55" width="224" height="146" as="geometry"/>
+        </mxCell>
+        <mxCell id="roomContext-c--ports-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="roomContext-c" connectable="0">
+          <mxGeometry x="0" y="47" width="224" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="roomContext-c--ports" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;ports&lt;/div&gt;&lt;div&gt;^classEntry : EntryWay_to_Classroom&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="roomContext-c" connectable="0">
+          <mxGeometry x="0" y="49" width="224" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="roomContext-c-classEntry.air" value="→" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=10;spacing=0;spacingTop=-2;" vertex="1" parent="roomContext-c">
+          <mxGeometry x="0" y="0.3699" width="12" height="12" relative="1" as="geometry">
+            <mxPoint x="-6" y="-6" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="roomContext-c-classEntry.air-label" value="classEntry.air : Air" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontSize=11;spacing=0;whiteSpace=nowrap;" vertex="1" parent="roomContext-c-classEntry.air" connectable="0">
+          <mxGeometry x="-92" y="13" width="91" height="15" as="geometry"/>
+        </mxCell>
+        <mxCell id="roomContext-c-classEntry.furniture" value="→" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=10;spacing=0;spacingTop=-2;" vertex="1" parent="roomContext-c">
+          <mxGeometry x="0" y="0.6301" width="12" height="12" relative="1" as="geometry">
+            <mxPoint x="-6" y="-6" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="roomContext-c-classEntry.furniture-label" value="classEntry.furniture : Furniture" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontSize=11;spacing=0;whiteSpace=nowrap;" vertex="1" parent="roomContext-c-classEntry.furniture" connectable="0">
+          <mxGeometry x="-151" y="13" width="150" height="15" as="geometry"/>
+        </mxCell>
+        <mxCell id="roomContext-c-classEntry.student" value="→" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=10;spacing=0;spacingTop=-2;" vertex="1" parent="roomContext-c">
+          <mxGeometry x="0" y="0.8904" width="12" height="12" relative="1" as="geometry">
+            <mxPoint x="-6" y="-6" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="roomContext-c-classEntry.student-label" value="classEntry.student : Student" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontSize=11;spacing=0;whiteSpace=nowrap;" vertex="1" parent="roomContext-c-classEntry.student" connectable="0">
+          <mxGeometry x="-140" y="13" width="139" height="15" as="geometry"/>
+        </mxCell>
+        <mxCell id="roomContext-c-classEntry.teacher" value="→" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=10;spacing=0;spacingTop=-2;" vertex="1" parent="roomContext-c">
+          <mxGeometry x="0" y="0.1096" width="12" height="12" relative="1" as="geometry">
+            <mxPoint x="-6" y="-6" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="roomContext-c-classEntry.teacher-label" value="classEntry.teacher : Teacher" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontSize=11;spacing=0;whiteSpace=nowrap;" vertex="1" parent="roomContext-c-classEntry.teacher" connectable="0">
+          <mxGeometry x="-143" y="13" width="142" height="15" as="geometry"/>
+        </mxCell>
+        <mxCell id="roomContext-s" value="«part»&lt;br&gt;&lt;b&gt;s : Storageroom&lt;/b&gt;" style="rounded=1;arcSize=22;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="roomContext">
+          <mxGeometry x="955" y="227" width="249" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="roomContext-s--ports-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="roomContext-s" connectable="0">
+          <mxGeometry x="0" y="47" width="249" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="roomContext-s--ports" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;ports&lt;/div&gt;&lt;div&gt;^storageEntry : EntryWay_to_Storageroom&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="roomContext-s" connectable="0">
+          <mxGeometry x="0" y="49" width="249" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="roomContext-s-storageEntry.air" value="→" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=10;spacing=0;spacingTop=-2;" vertex="1" parent="roomContext-s">
+          <mxGeometry x="0" y="0.6889" width="12" height="12" relative="1" as="geometry">
+            <mxPoint x="-6" y="-6" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="roomContext-s-storageEntry.air-label" value="storageEntry.air : Air" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontSize=11;spacing=0;whiteSpace=nowrap;" vertex="1" parent="roomContext-s-storageEntry.air" connectable="0">
+          <mxGeometry x="-104" y="13" width="103" height="15" as="geometry"/>
+        </mxCell>
+        <mxCell id="roomContext-s-storageEntry.furniture" value="→" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=10;spacing=0;spacingTop=-2;" vertex="1" parent="roomContext-s">
+          <mxGeometry x="0" y="0.3111" width="12" height="12" relative="1" as="geometry">
+            <mxPoint x="-6" y="-6" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="roomContext-s-storageEntry.furniture-label" value="storageEntry.furniture : Furniture" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontSize=11;spacing=0;whiteSpace=nowrap;" vertex="1" parent="roomContext-s-storageEntry.furniture" connectable="0">
+          <mxGeometry x="-162" y="-16" width="161" height="15" as="geometry"/>
+        </mxCell>
+        <mxCell id="roomContext-h" value="«part»&lt;br&gt;&lt;b&gt;h : Hallway&lt;/b&gt;" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="roomContext">
+          <mxGeometry x="16" y="55" width="319" height="222" as="geometry"/>
+        </mxCell>
+        <mxCell id="roomContext-h--ports-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="roomContext-h" connectable="0">
+          <mxGeometry x="0" y="47" width="319" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="roomContext-h--ports" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;ports&lt;/div&gt;&lt;div&gt;^hallExit_to_Classroom : ~EntryWay_to_Classroom&lt;/div&gt;&lt;div&gt;^hallExit_to_Storageroom : ~EntryWay_to_Storageroom&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="roomContext-h" connectable="0">
+          <mxGeometry x="0" y="49" width="319" height="57" as="geometry"/>
+        </mxCell>
+        <mxCell id="roomContext-h-hallExit_to_Classroom.air" value="←" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=10;spacing=0;spacingTop=-2;" vertex="1" parent="roomContext-h">
+          <mxGeometry x="1" y="0.2432" width="12" height="12" relative="1" as="geometry">
+            <mxPoint x="-6" y="-6" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="roomContext-h-hallExit_to_Classroom.air-label" value="hallExit_to_Classroom.air : Air" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=11;spacing=0;whiteSpace=nowrap;" vertex="1" parent="roomContext-h-hallExit_to_Classroom.air" connectable="0">
+          <mxGeometry x="13" y="13" width="150" height="15" as="geometry"/>
+        </mxCell>
+        <mxCell id="roomContext-h-hallExit_to_Classroom.furniture" value="←" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=10;spacing=0;spacingTop=-2;" vertex="1" parent="roomContext-h">
+          <mxGeometry x="1" y="0.4144" width="12" height="12" relative="1" as="geometry">
+            <mxPoint x="-6" y="-6" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="roomContext-h-hallExit_to_Classroom.furniture-label" value="hallExit_to_Classroom.furniture : Furniture" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=11;spacing=0;whiteSpace=nowrap;" vertex="1" parent="roomContext-h-hallExit_to_Classroom.furniture" connectable="0">
+          <mxGeometry x="13" y="13" width="209" height="15" as="geometry"/>
+        </mxCell>
+        <mxCell id="roomContext-h-hallExit_to_Classroom.student" value="←" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=10;spacing=0;spacingTop=-2;" vertex="1" parent="roomContext-h">
+          <mxGeometry x="1" y="0.5856" width="12" height="12" relative="1" as="geometry">
+            <mxPoint x="-6" y="-6" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="roomContext-h-hallExit_to_Classroom.student-label" value="hallExit_to_Classroom.student : Student" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=11;spacing=0;whiteSpace=nowrap;" vertex="1" parent="roomContext-h-hallExit_to_Classroom.student" connectable="0">
+          <mxGeometry x="13" y="13" width="198" height="15" as="geometry"/>
+        </mxCell>
+        <mxCell id="roomContext-h-hallExit_to_Classroom.teacher" value="←" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=10;spacing=0;spacingTop=-2;" vertex="1" parent="roomContext-h">
+          <mxGeometry x="1" y="0.0721" width="12" height="12" relative="1" as="geometry">
+            <mxPoint x="-6" y="-6" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="roomContext-h-hallExit_to_Classroom.teacher-label" value="hallExit_to_Classroom.teacher : Teacher" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=11;spacing=0;whiteSpace=nowrap;" vertex="1" parent="roomContext-h-hallExit_to_Classroom.teacher" connectable="0">
+          <mxGeometry x="13" y="13" width="201" height="15" as="geometry"/>
+        </mxCell>
+        <mxCell id="roomContext-h-hallExit_to_Storageroom.air" value="←" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=10;spacing=0;spacingTop=-2;" vertex="1" parent="roomContext-h">
+          <mxGeometry x="1" y="0.9279" width="12" height="12" relative="1" as="geometry">
+            <mxPoint x="-6" y="-6" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="roomContext-h-hallExit_to_Storageroom.air-label" value="hallExit_to_Storageroom.air : Air" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=11;spacing=0;whiteSpace=nowrap;" vertex="1" parent="roomContext-h-hallExit_to_Storageroom.air" connectable="0">
+          <mxGeometry x="13" y="13" width="161" height="15" as="geometry"/>
+        </mxCell>
+        <mxCell id="roomContext-h-hallExit_to_Storageroom.furniture" value="←" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=10;spacing=0;spacingTop=-2;" vertex="1" parent="roomContext-h">
+          <mxGeometry x="1" y="0.7568" width="12" height="12" relative="1" as="geometry">
+            <mxPoint x="-6" y="-6" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="roomContext-h-hallExit_to_Storageroom.furniture-label" value="hallExit_to_Storageroom.furniture : Furniture" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=11;spacing=0;whiteSpace=nowrap;" vertex="1" parent="roomContext-h-hallExit_to_Storageroom.furniture" connectable="0">
+          <mxGeometry x="13" y="13" width="220" height="15" as="geometry"/>
+        </mxCell>
+        <mxCell id="roomContext-HallToClassroom_Air" value="«flow» HallToClassroom_Air" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=blockThin;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="roomContext-h-hallExit_to_Classroom.air" target="roomContext-c-classEntry.air">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="29.5" y="10.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="roomContext-HallToClassroom_Furniture" value="«flow» HallToClassroom_Furniture" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=blockThin;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="roomContext-h-hallExit_to_Classroom.furniture" target="roomContext-c-classEntry.furniture">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="29.5" y="10.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="roomContext-HallToClassroom_Student" value="«flow» HallToClassroom_Student" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=blockThin;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="roomContext-h-hallExit_to_Classroom.student" target="roomContext-c-classEntry.student">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="29.5" y="10.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="roomContext-HallToClassroom_Teacher" value="«flow» HallToClassroom_Teacher" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=blockThin;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="roomContext-h-hallExit_to_Classroom.teacher" target="roomContext-c-classEntry.teacher">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="29.5" y="10.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="roomContext-HallToStorageroom_Air" value="«flow» HallToStorageroom_Air" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=blockThin;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="roomContext-h-hallExit_to_Storageroom.air" target="roomContext-s-storageEntry.air">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-151.2" y="11.5" as="offset"/>
+            <Array as="points">
+              <mxPoint x="702.5" y="315"/>
+              <mxPoint x="702.5" y="343"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="roomContext-HallToStorageroom_Furniture" value="«flow» HallToStorageroom_Furniture" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=blockThin;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="roomContext-h-hallExit_to_Storageroom.furniture" target="roomContext-s-storageEntry.furniture">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="45.5" y="-10.5" as="offset"/>
+            <Array as="points">
+              <mxPoint x="600" y="277"/>
+              <mxPoint x="600" y="309"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

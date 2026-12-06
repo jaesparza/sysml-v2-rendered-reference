@@ -1,0 +1,77 @@
+<mxfile host="sysml-v2-render" agent="sysml-v2-render" version="24.7.17" compressed="false">
+  <diagram id="OccurrenceTest" name="OccurrenceTest">
+    <mxGraphModel dx="0" dy="0" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="360" pageHeight="560" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="frame" value="&lt;b&gt;gv [package] OccurrenceTest&lt;/b&gt;" style="shape=umlFrame;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=4;width=191;height=26;fillColor=none;strokeColor=#000000;fontSize=12;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="0" y="0" width="336" height="534" as="geometry"/>
+        </mxCell>
+        <mxCell id="OccurrenceTest-Occ" value="«occurrence def»&lt;br&gt;&lt;b&gt;Occ&lt;/b&gt;" style="rounded=0;arcSize=17;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="223" width="120" height="176" as="geometry"/>
+        </mxCell>
+        <mxCell id="OccurrenceTest-Occ--parts-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="OccurrenceTest-Occ" connectable="0">
+          <mxGeometry x="0" y="47" width="120" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="OccurrenceTest-Occ--parts" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;parts&lt;/div&gt;&lt;div&gt;y&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="OccurrenceTest-Occ" connectable="0">
+          <mxGeometry x="0" y="49" width="120" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="OccurrenceTest-Occ--items-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="OccurrenceTest-Occ" connectable="0">
+          <mxGeometry x="0" y="90" width="120" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="OccurrenceTest-Occ--items" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;items&lt;/div&gt;&lt;div&gt;x&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="OccurrenceTest-Occ" connectable="0">
+          <mxGeometry x="0" y="92" width="120" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="OccurrenceTest-Occ--attributes-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="OccurrenceTest-Occ" connectable="0">
+          <mxGeometry x="0" y="133" width="120" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="OccurrenceTest-Occ--attributes" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;attributes&lt;/div&gt;&lt;div&gt;a&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="OccurrenceTest-Occ" connectable="0">
+          <mxGeometry x="0" y="135" width="120" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="OccurrenceTest-occ" value="«occurrence»&lt;br&gt;&lt;b&gt;occ : Occ&lt;/b&gt;" style="rounded=1;arcSize=22;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="54" width="120" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="OccurrenceTest-occ--items-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="OccurrenceTest-occ" connectable="0">
+          <mxGeometry x="0" y="47" width="120" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="OccurrenceTest-occ--items" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;items&lt;/div&gt;&lt;div&gt;z&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="OccurrenceTest-occ" connectable="0">
+          <mxGeometry x="0" y="49" width="120" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="OccurrenceTest-Ind" value="«occurrence def»&lt;br&gt;&lt;b&gt;Ind&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="188" y="352" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="OccurrenceTest-ind" value="«occurrence»&lt;br&gt;&lt;b&gt;ind : Ind, Occ&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="45" y="459" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="OccurrenceTest-o1" value="«occurrence»&lt;br&gt;&lt;b&gt;o1&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="188" y="75.5" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="typing-OccurrenceTest-occ-OccurrenceTest-Occ" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;dashed=1;exitX=0.3583;exitY=1;exitDx=0;exitDy=0;entryX=0.3583;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="OccurrenceTest-occ" target="OccurrenceTest-Occ">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="reference-OccurrenceTest-occ-OccurrenceTest-Occ-o2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=diamondThin;startFill=0;startSize=14;endArrow=none;exitX=0.6417;exitY=1;exitDx=0;exitDy=0;entryX=0.6417;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="OccurrenceTest-occ" target="OccurrenceTest-Occ">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="reference-OccurrenceTest-occ-OccurrenceTest-Occ-o2-endlabel" value="o2" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="reference-OccurrenceTest-occ-OccurrenceTest-Occ-o2">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="12.5" y="-13.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="typing-OccurrenceTest-ind-OccurrenceTest-Ind" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;dashed=1;exitX=0.6417;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="OccurrenceTest-ind" target="OccurrenceTest-Ind">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="122" y="429"/>
+              <mxPoint x="248" y="429"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="typing-OccurrenceTest-ind-OccurrenceTest-Occ" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;dashed=1;exitX=0.3583;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="OccurrenceTest-ind" target="OccurrenceTest-Occ">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

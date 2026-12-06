@@ -1,0 +1,222 @@
+<mxfile host="sysml-v2-render" agent="sysml-v2-render" version="24.7.17" compressed="false">
+  <diagram id="MassConstraintExample" name="MassConstraintExample">
+    <mxGraphModel dx="0" dy="0" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1080" pageHeight="650" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="frame" value="&lt;b&gt;gv [package] MassConstraintExample&lt;/b&gt;" style="shape=umlFrame;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=4;width=238;height=26;fillColor=none;strokeColor=#000000;fontSize=12;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="0" y="0" width="1051" height="621" as="geometry"/>
+        </mxCell>
+        <mxCell id="MassConstraintExample-Engine" value="«part def»&lt;br&gt;&lt;b&gt;Engine&lt;/b&gt;" style="rounded=0;arcSize=22;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="522" y="318" width="120" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="MassConstraintExample-Engine--attributes-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="MassConstraintExample-Engine" connectable="0">
+          <mxGeometry x="0" y="47" width="120" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="MassConstraintExample-Engine--attributes" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;attributes&lt;/div&gt;&lt;div&gt;m :&amp;gt; mass&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="MassConstraintExample-Engine" connectable="0">
+          <mxGeometry x="0" y="49" width="120" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="MassConstraintExample-Transmission" value="«part def»&lt;br&gt;&lt;b&gt;Transmission&lt;/b&gt;" style="rounded=0;arcSize=22;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="682" y="318" width="127" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="MassConstraintExample-Transmission--attributes-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="MassConstraintExample-Transmission" connectable="0">
+          <mxGeometry x="0" y="47" width="127" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="MassConstraintExample-Transmission--attributes" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;attributes&lt;/div&gt;&lt;div&gt;m :&amp;gt; mass&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="MassConstraintExample-Transmission" connectable="0">
+          <mxGeometry x="0" y="49" width="127" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="MassConstraintExample-Vehicle1" value="«part def»&lt;br&gt;&lt;b&gt;Vehicle1&lt;/b&gt;" style="rounded=0;arcSize=22;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="502" y="70" width="201" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="MassConstraintExample-Vehicle1--attributes-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="MassConstraintExample-Vehicle1" connectable="0">
+          <mxGeometry x="0" y="47" width="201" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="MassConstraintExample-Vehicle1--attributes" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;attributes&lt;/div&gt;&lt;div&gt;m : MassValue = eng.m + trans.m&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="MassConstraintExample-Vehicle1" connectable="0">
+          <mxGeometry x="0" y="49" width="201" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="MassConstraintExample-Vehicle2" value="«part def»&lt;br&gt;&lt;b&gt;Vehicle2&lt;/b&gt;" style="rounded=0;arcSize=22;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="903" y="70" width="120" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="MassConstraintExample-Vehicle2--attributes-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="MassConstraintExample-Vehicle2" connectable="0">
+          <mxGeometry x="0" y="47" width="120" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="MassConstraintExample-Vehicle2--attributes" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;attributes&lt;/div&gt;&lt;div&gt;m : MassValue&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="MassConstraintExample-Vehicle2" connectable="0">
+          <mxGeometry x="0" y="49" width="120" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="MassConstraintExample-MassConstraint3" value="«constraint def»&lt;br&gt;&lt;b&gt;MassConstraint3&lt;/b&gt;" style="rounded=0;arcSize=19;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="444" width="193" height="106" as="geometry"/>
+        </mxCell>
+        <mxCell id="MassConstraintExample-MassConstraint3--items-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="MassConstraintExample-MassConstraint3" connectable="0">
+          <mxGeometry x="0" y="47" width="193" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="MassConstraintExample-MassConstraint3--items" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;items&lt;/div&gt;&lt;div&gt;in totalMass : MassValue&lt;/div&gt;&lt;div&gt;in partMasses : MassValue [0..*]&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="MassConstraintExample-MassConstraint3" connectable="0">
+          <mxGeometry x="0" y="49" width="193" height="57" as="geometry"/>
+        </mxCell>
+        <mxCell id="MassConstraintExample-Vehicle3" value="«part def»&lt;br&gt;&lt;b&gt;Vehicle3&lt;/b&gt;" style="rounded=0;arcSize=17;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="245" y="444" width="120" height="149" as="geometry"/>
+        </mxCell>
+        <mxCell id="MassConstraintExample-Vehicle3--parts-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="MassConstraintExample-Vehicle3" connectable="0">
+          <mxGeometry x="0" y="47" width="120" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="MassConstraintExample-Vehicle3--parts" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;parts&lt;/div&gt;&lt;div&gt;eng&lt;/div&gt;&lt;div&gt;trans&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="MassConstraintExample-Vehicle3" connectable="0">
+          <mxGeometry x="0" y="49" width="120" height="57" as="geometry"/>
+        </mxCell>
+        <mxCell id="MassConstraintExample-Vehicle3--attributes-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="MassConstraintExample-Vehicle3" connectable="0">
+          <mxGeometry x="0" y="106" width="120" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="MassConstraintExample-Vehicle3--attributes" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;attributes&lt;/div&gt;&lt;div&gt;m : MassValue&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="MassConstraintExample-Vehicle3" connectable="0">
+          <mxGeometry x="0" y="108" width="120" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="MassConstraintExample-MassConstraint4" value="«constraint def»&lt;br&gt;&lt;b&gt;MassConstraint4&lt;/b&gt;" style="rounded=0;arcSize=19;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="54" width="193" height="106" as="geometry"/>
+        </mxCell>
+        <mxCell id="MassConstraintExample-MassConstraint4--items-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="MassConstraintExample-MassConstraint4" connectable="0">
+          <mxGeometry x="0" y="47" width="193" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="MassConstraintExample-MassConstraint4--items" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;items&lt;/div&gt;&lt;div&gt;in totalMass : MassValue&lt;/div&gt;&lt;div&gt;in partMasses : MassValue [0..*]&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="MassConstraintExample-MassConstraint4" connectable="0">
+          <mxGeometry x="0" y="49" width="193" height="57" as="geometry"/>
+        </mxCell>
+        <mxCell id="MassConstraintExample-mc" value="«constraint»&lt;br&gt;&lt;b&gt;mc : MassConstraint4&lt;/b&gt;" style="rounded=1;arcSize=19;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="302" width="193" height="106" as="geometry"/>
+        </mxCell>
+        <mxCell id="MassConstraintExample-mc--items-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="MassConstraintExample-mc" connectable="0">
+          <mxGeometry x="0" y="47" width="193" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="MassConstraintExample-mc--items" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;items&lt;/div&gt;&lt;div&gt;in totalMass : MassValue&lt;/div&gt;&lt;div&gt;in partMasses : MassValue [0..*]&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="MassConstraintExample-mc" connectable="0">
+          <mxGeometry x="0" y="49" width="193" height="57" as="geometry"/>
+        </mxCell>
+        <mxCell id="MassConstraintExample-Vehicle4" value="«part def»&lt;br&gt;&lt;b&gt;Vehicle4&lt;/b&gt;" style="rounded=0;arcSize=22;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="743" y="70" width="120" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="MassConstraintExample-Vehicle4--attributes-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="MassConstraintExample-Vehicle4" connectable="0">
+          <mxGeometry x="0" y="47" width="120" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="MassConstraintExample-Vehicle4--attributes" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;attributes&lt;/div&gt;&lt;div&gt;m : MassValue&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="MassConstraintExample-Vehicle4" connectable="0">
+          <mxGeometry x="0" y="49" width="120" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="MassConstraintExample-MassLimit" value="«constraint def»&lt;br&gt;&lt;b&gt;MassLimit&lt;/b&gt;" style="rounded=0;arcSize=19;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="389" y="444" width="154" height="106" as="geometry"/>
+        </mxCell>
+        <mxCell id="MassConstraintExample-MassLimit--items-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="MassConstraintExample-MassLimit" connectable="0">
+          <mxGeometry x="0" y="47" width="154" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="MassConstraintExample-MassLimit--items" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;items&lt;/div&gt;&lt;div&gt;in mass : MassValue&lt;/div&gt;&lt;div&gt;in maxMass : MassValue&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="MassConstraintExample-MassLimit" connectable="0">
+          <mxGeometry x="0" y="49" width="154" height="57" as="geometry"/>
+        </mxCell>
+        <mxCell id="MassConstraintExample-Vehicle5" value="«part def»&lt;br&gt;&lt;b&gt;Vehicle5&lt;/b&gt;" style="rounded=0;arcSize=22;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="261" y="70" width="201" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="MassConstraintExample-Vehicle5--attributes-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="MassConstraintExample-Vehicle5" connectable="0">
+          <mxGeometry x="0" y="47" width="201" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="MassConstraintExample-Vehicle5--attributes" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;attributes&lt;/div&gt;&lt;div&gt;m : MassValue = eng.m + trans.m&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="MassConstraintExample-Vehicle5" connectable="0">
+          <mxGeometry x="0" y="49" width="201" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="composition-MassConstraintExample-Vehicle1-MassConstraintExample-Engine-eng" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;exitX=0.3483;exitY=1;exitDx=0;exitDy=0;entryX=0.4167;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="MassConstraintExample-Vehicle1" target="MassConstraintExample-Engine">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-MassConstraintExample-Vehicle1-MassConstraintExample-Engine-eng-endlabel" value="eng" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="composition-MassConstraintExample-Vehicle1-MassConstraintExample-Engine-eng">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="15.5" y="-13.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-MassConstraintExample-Vehicle1-MassConstraintExample-Transmission-trans" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;exitX=0.6517;exitY=1;exitDx=0;exitDy=0;entryX=0.3228;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="MassConstraintExample-Vehicle1" target="MassConstraintExample-Transmission">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="633" y="190"/>
+              <mxPoint x="723" y="190"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-MassConstraintExample-Vehicle1-MassConstraintExample-Transmission-trans-endlabel" value="trans" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="composition-MassConstraintExample-Vehicle1-MassConstraintExample-Transmission-trans">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="18.5" y="-13.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-MassConstraintExample-Vehicle2-MassConstraintExample-Engine-eng" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;exitX=0.3583;exitY=1;exitDx=0;exitDy=0;entryX=0.9167;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="MassConstraintExample-Vehicle2" target="MassConstraintExample-Engine">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="946" y="222"/>
+              <mxPoint x="632" y="222"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-MassConstraintExample-Vehicle2-MassConstraintExample-Engine-eng-endlabel" value="eng" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="composition-MassConstraintExample-Vehicle2-MassConstraintExample-Engine-eng">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="15.5" y="-13.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-MassConstraintExample-Vehicle2-MassConstraintExample-Transmission-trans" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;exitX=0.6417;exitY=1;exitDx=0;exitDy=0;entryX=0.9213;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="MassConstraintExample-Vehicle2" target="MassConstraintExample-Transmission">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="980" y="254"/>
+              <mxPoint x="799" y="254"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-MassConstraintExample-Vehicle2-MassConstraintExample-Transmission-trans-endlabel" value="trans" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="composition-MassConstraintExample-Vehicle2-MassConstraintExample-Transmission-trans">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="18.5" y="-13.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="typing-MassConstraintExample-mc-MassConstraintExample-MassConstraint4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;dashed=1;exitX=0.5026;exitY=0;exitDx=0;exitDy=0;entryX=0.5026;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="MassConstraintExample-mc" target="MassConstraintExample-MassConstraint4">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-MassConstraintExample-Vehicle4-MassConstraintExample-Engine-eng" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;exitX=0.3583;exitY=1;exitDx=0;exitDy=0;entryX=0.6667;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="MassConstraintExample-Vehicle4" target="MassConstraintExample-Engine">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="786" y="206"/>
+              <mxPoint x="602" y="206"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-MassConstraintExample-Vehicle4-MassConstraintExample-Engine-eng-endlabel" value="eng" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="composition-MassConstraintExample-Vehicle4-MassConstraintExample-Engine-eng">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="15.5" y="-13.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-MassConstraintExample-Vehicle4-MassConstraintExample-Transmission-trans" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;exitX=0.6417;exitY=1;exitDx=0;exitDy=0;entryX=0.622;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="MassConstraintExample-Vehicle4" target="MassConstraintExample-Transmission">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="820" y="238"/>
+              <mxPoint x="761" y="238"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-MassConstraintExample-Vehicle4-MassConstraintExample-Transmission-trans-endlabel" value="trans" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="composition-MassConstraintExample-Vehicle4-MassConstraintExample-Transmission-trans">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="18.5" y="-13.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-MassConstraintExample-Vehicle5-MassConstraintExample-Engine-eng" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;exitX=0.3483;exitY=1;exitDx=0;exitDy=0;entryX=0.0917;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="MassConstraintExample-Vehicle5" target="MassConstraintExample-Engine">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="331" y="254"/>
+              <mxPoint x="533" y="254"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-MassConstraintExample-Vehicle5-MassConstraintExample-Engine-eng-endlabel" value="eng" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="composition-MassConstraintExample-Vehicle5-MassConstraintExample-Engine-eng">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="15.5" y="-13.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-MassConstraintExample-Vehicle5-MassConstraintExample-Transmission-trans" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;exitX=0.6517;exitY=1;exitDx=0;exitDy=0;entryX=0.0787;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="MassConstraintExample-Vehicle5" target="MassConstraintExample-Transmission">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="392" y="238"/>
+              <mxPoint x="692" y="238"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-MassConstraintExample-Vehicle5-MassConstraintExample-Transmission-trans-endlabel" value="trans" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="composition-MassConstraintExample-Vehicle5-MassConstraintExample-Transmission-trans">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="-18.5" y="-30.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

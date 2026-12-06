@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="919" height="541" viewBox="0 0 919 541" font-family="Helvetica, Arial, sans-serif" font-size="12">
+<rect x="0" y="0" width="919" height="541" fill="#ffffff"/>
+<g id="frame" class="frame"><rect x="1" y="1" width="917" height="539" fill="none" stroke="#000000" stroke-width="1"/>
+<path d="M1 27 H196 L206 17 V1" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="9" y="19" font-weight="bold" font-size="12">gv [package] SimpleQuadcopter</text></g>
+<g id="content" class="content" transform="translate(17,43)">
+<g id="SimpleQuadcopter-motorShape" class="node usage">
+<rect x="12" y="65.5" width="164" height="90" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="94" y="85.5" text-anchor="middle" font-size="11">«part»</text>
+<text x="94" y="101.5" text-anchor="middle" font-weight="bold">motorShape : SpatialItem</text>
+<line x1="12" y1="112.5" x2="176" y2="112.5" stroke="#000000" stroke-width="1"/>
+<text x="94" y="128.5" text-anchor="middle" font-size="11" font-style="italic">items</text>
+<text x="20" y="144.5">:&gt;&gt; shape : Cylinder</text>
+</g>
+<g id="SimpleQuadcopter-Strut" class="node def">
+<rect x="17" y="351" width="188" height="106" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="111" y="371" text-anchor="middle" font-size="11">«part def»</text>
+<text x="111" y="387" text-anchor="middle" font-weight="bold">Strut</text>
+<line x1="17" y1="398" x2="205" y2="398" stroke="#000000" stroke-width="1"/>
+<text x="111" y="414" text-anchor="middle" font-size="11" font-style="italic">parts</text>
+<text x="25" y="430">rawStrut :&gt; subSpatialParts</text>
+<text x="25" y="446">motorCutout :&gt; subSpatialParts</text>
+</g>
+<g id="SimpleQuadcopter-PropellerMotorAssy" class="node def">
+<rect x="245" y="351" width="346" height="106" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="418" y="371" text-anchor="middle" font-size="11">«part def»</text>
+<text x="418" y="387" text-anchor="middle" font-weight="bold">PropellerMotorAssy</text>
+<line x1="245" y1="398" x2="591" y2="398" stroke="#000000" stroke-width="1"/>
+<text x="418" y="414" text-anchor="middle" font-size="11" font-style="italic">parts</text>
+<text x="253" y="430">propeller :&gt; subSpatialParts</text>
+<text x="253" y="446">motor :&gt; subSpatialParts</text>
+</g>
+<g id="SimpleQuadcopter-Camera" class="node def">
+<rect x="667" y="336" width="206" height="133" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="770" y="356" text-anchor="middle" font-size="11">«part def»</text>
+<text x="770" y="372" text-anchor="middle" font-weight="bold">Camera</text>
+<line x1="667" y1="383" x2="873" y2="383" stroke="#000000" stroke-width="1"/>
+<text x="770" y="399" text-anchor="middle" font-size="11" font-style="italic">parts</text>
+<text x="675" y="415">cameraHousing :&gt; subSpatialParts</text>
+<line x1="667" y1="426" x2="873" y2="426" stroke="#000000" stroke-width="1"/>
+<text x="770" y="442" text-anchor="middle" font-size="11" font-style="italic">items</text>
+<text x="675" y="458">fieldOfView :&gt; subSpatialParts</text>
+</g>
+<g id="SimpleQuadcopter-quadCopter" class="node usage">
+<rect x="216" y="12" width="205" height="197" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="318.5" y="32" text-anchor="middle" font-size="11">«part»</text>
+<text x="318.5" y="48" text-anchor="middle" font-weight="bold">quadCopter : SpatialItem</text>
+<line x1="216" y1="59" x2="421" y2="59" stroke="#000000" stroke-width="1"/>
+<text x="318.5" y="75" text-anchor="middle" font-size="11" font-style="italic">parts</text>
+<text x="224" y="91">mainBody :&gt; subSpatialParts</text>
+<line x1="216" y1="102" x2="421" y2="102" stroke="#000000" stroke-width="1"/>
+<text x="318.5" y="118" text-anchor="middle" font-size="11" font-style="italic">attributes</text>
+<text x="224" y="134">:&gt;&gt; datum</text>
+<text x="224" y="150">xStrut : LengthValue = 49.60 [mm]</text>
+<text x="224" y="166">yStrut : LengthValue = 24.65 [mm]</text>
+<text x="224" y="182">zStrut : LengthValue = 25 [mm]</text>
+<text x="224" y="198">zPMAssy : LengthValue = 12 [mm]</text>
+</g>
+<g id="composition-SimpleQuadcopter-quadCopter-SimpleQuadcopter-Strut-strut1" class="edge composition">
+<polyline points="243,209 243,239 39.26,239 39.26,351" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="243,209 248,215 243,221 238,215" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="59.26" y="342" text-anchor="middle" font-size="11">strut1</text>
+</g>
+<g id="composition-SimpleQuadcopter-quadCopter-SimpleQuadcopter-Strut-strut2" class="edge composition">
+<polyline points="262,209 262,255 87,255 87,351" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="262,209 267,215 262,221 257,215" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="107" y="342" text-anchor="middle" font-size="11">strut2</text>
+</g>
+<g id="composition-SimpleQuadcopter-quadCopter-SimpleQuadcopter-Strut-strut3" class="edge composition">
+<polyline points="281,209 281,271 135,271 135,351" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="281,209 286,215 281,221 276,215" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="155" y="342" text-anchor="middle" font-size="11">strut3</text>
+</g>
+<g id="composition-SimpleQuadcopter-quadCopter-SimpleQuadcopter-Strut-strut4" class="edge composition">
+<polyline points="300,209 300,287 182.74,287 182.74,351" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="300,209 305,215 300,221 295,215" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="202.74" y="342" text-anchor="middle" font-size="11">strut4</text>
+</g>
+<g id="composition-SimpleQuadcopter-quadCopter-SimpleQuadcopter-PropellerMotorAssy-propellerMotorAssy1" class="edge composition">
+<polyline points="319,209 319,351" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="319,209 324,215 319,221 314,215" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="262.5" y="325" text-anchor="middle" font-size="11">propellerMotorAssy1</text>
+</g>
+<g id="composition-SimpleQuadcopter-quadCopter-SimpleQuadcopter-PropellerMotorAssy-propellerMotorAssy2" class="edge composition">
+<polyline points="337,209 337,287 406.33,287 406.33,351" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="337,209 342,215 337,221 332,215" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="462.83" y="342" text-anchor="middle" font-size="11">propellerMotorAssy2</text>
+</g>
+<g id="composition-SimpleQuadcopter-quadCopter-SimpleQuadcopter-PropellerMotorAssy-propellerMotorAssy3" class="edge composition">
+<polyline points="356,209 356,271 493.67,271 493.67,351" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="356,209 361,215 356,221 351,215" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="550.17" y="342" text-anchor="middle" font-size="11">propellerMotorAssy3</text>
+</g>
+<g id="composition-SimpleQuadcopter-quadCopter-SimpleQuadcopter-PropellerMotorAssy-propellerMotorAssy4" class="edge composition">
+<polyline points="375,209 375,255 581,255 581,351" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="375,209 380,215 375,221 370,215" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="637.5" y="325" text-anchor="middle" font-size="11">propellerMotorAssy4</text>
+</g>
+<g id="composition-SimpleQuadcopter-quadCopter-SimpleQuadcopter-Camera-camera" class="edge composition">
+<polyline points="394,209 394,239 770,239 770,336" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="394,209 399,215 394,221 389,215" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="794.5" y="327" text-anchor="middle" font-size="11">camera</text>
+</g>
+</g></svg>

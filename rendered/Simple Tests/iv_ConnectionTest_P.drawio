@@ -1,0 +1,84 @@
+<mxfile host="sysml-v2-render" agent="sysml-v2-render" version="24.7.17" compressed="false">
+  <diagram id="ConnectionTest::P" name="ConnectionTest::P">
+    <mxGraphModel dx="0" dy="0" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="440" pageHeight="310" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="frame" value="&lt;b&gt;iv [part def] ConnectionTest::P&lt;/b&gt;" style="shape=umlFrame;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=4;width=196;height=26;fillColor=none;strokeColor=#000000;fontSize=12;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="0" y="0" width="413" height="287" as="geometry"/>
+        </mxCell>
+        <mxCell id="P" value="«part def»&lt;br&gt;&lt;b&gt;P&lt;/b&gt;" style="rounded=0;arcSize=10;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#fafafa;strokeColor=#000000;fontSize=12;container=1;collapsible=0;recursiveResize=0;" vertex="1" parent="1">
+          <mxGeometry x="47" y="54" width="338" height="205" as="geometry"/>
+        </mxCell>
+        <mxCell id="P-p" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=10;spacing=0;spacingTop=-2;" vertex="1" parent="P">
+          <mxGeometry x="0" y="0.639" width="12" height="12" relative="1" as="geometry">
+            <mxPoint x="-6" y="-6" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="P-p-label" value="p" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontSize=11;spacing=0;whiteSpace=nowrap;" vertex="1" parent="P-p" connectable="0">
+          <mxGeometry x="-13" y="14" width="9" height="15" as="geometry"/>
+        </mxCell>
+        <mxCell id="P-y" value="«part»&lt;br&gt;&lt;b&gt;y&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="P">
+          <mxGeometry x="202" y="65.3" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="P-p1" value="«part»&lt;br&gt;&lt;b&gt;p1&lt;/b&gt;" style="rounded=1;arcSize=37;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="P">
+          <mxGeometry x="22" y="61" width="120" height="54" as="geometry"/>
+        </mxCell>
+        <mxCell id="P-p1-x" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=10;spacing=0;spacingTop=-2;" vertex="1" parent="P-p1">
+          <mxGeometry x="1" y="0.7037" width="12" height="12" relative="1" as="geometry">
+            <mxPoint x="-6" y="-6" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="P-p1-x-label" value="x" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=11;spacing=0;whiteSpace=nowrap;" vertex="1" parent="P-p1-x" connectable="0">
+          <mxGeometry x="13" y="13" width="8" height="15" as="geometry"/>
+        </mxCell>
+        <mxCell id="P-p1-x.x1" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=10;spacing=0;spacingTop=-2;" vertex="1" parent="P-p1">
+          <mxGeometry x="1" y="0.2963" width="12" height="12" relative="1" as="geometry">
+            <mxPoint x="-6" y="-6" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="P-p1-x.x1-label" value="x.x1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=11;spacing=0;whiteSpace=nowrap;" vertex="1" parent="P-p1-x.x1" connectable="0">
+          <mxGeometry x="13" y="-16" width="23" height="15" as="geometry"/>
+        </mxCell>
+        <mxCell id="P-a" value="«part»&lt;br&gt;&lt;b&gt;a&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="P">
+          <mxGeometry x="22" y="142" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="P-b" value="«part»&lt;br&gt;&lt;b&gt;b&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="P">
+          <mxGeometry x="202" y="142" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="P-anon_connection1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=none;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="P-p" target="P-y">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="239" y="185"/>
+              <mxPoint x="239" y="154.5"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="P-anon_connection2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="P-p1-x" target="P-y">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="229" y="153"/>
+              <mxPoint x="229" y="142.8"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="P-anon_connection3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="P-p1-x.x1" target="P-y">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="P-anon_binding1" value="=" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=none;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="P-a" target="P-b">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="P-ab" value="=" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="P-a" target="P-b">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="P-ab1" value="=" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=none;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="P-a" target="P-b">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

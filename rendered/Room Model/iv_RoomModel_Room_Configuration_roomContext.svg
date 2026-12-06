@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1278" height="417" viewBox="0 0 1278 417" font-family="Helvetica, Arial, sans-serif" font-size="12">
+<rect x="0" y="0" width="1278" height="417" fill="#ffffff"/>
+<g id="frame" class="frame"><rect x="1" y="1" width="1276" height="415" fill="none" stroke="#000000" stroke-width="1"/>
+<path d="M1 27 H333 L343 17 V1" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="9" y="19" font-weight="bold" font-size="12">iv [part] RoomModel::Room_Configuration::roomContext</text></g>
+<g id="content" class="content" transform="translate(17,43)">
+<g id="roomContext" class="node usage">
+<rect x="12" y="12" width="1220" height="333" rx="10" ry="10" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<text x="622" y="32" text-anchor="middle" font-size="11">«part»</text>
+<text x="622" y="48" text-anchor="middle" font-weight="bold">roomContext</text>
+</g>
+<g id="roomContext-c" class="node usage">
+<rect x="967" y="67" width="224" height="146" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="1079" y="87" text-anchor="middle" font-size="11">«part»</text>
+<text x="1079" y="103" text-anchor="middle" font-weight="bold">c : Classroom</text>
+<line x1="967" y1="114" x2="1191" y2="114" stroke="#000000" stroke-width="1"/>
+<text x="1079" y="130" text-anchor="middle" font-size="11" font-style="italic">ports</text>
+<text x="975" y="146">^classEntry : EntryWay_to_Classroom</text>
+</g>
+<g id="roomContext-s" class="node usage">
+<rect x="967" y="239" width="249" height="90" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="1091.5" y="259" text-anchor="middle" font-size="11">«part»</text>
+<text x="1091.5" y="275" text-anchor="middle" font-weight="bold">s : Storageroom</text>
+<line x1="967" y1="286" x2="1216" y2="286" stroke="#000000" stroke-width="1"/>
+<text x="1091.5" y="302" text-anchor="middle" font-size="11" font-style="italic">ports</text>
+<text x="975" y="318">^storageEntry : EntryWay_to_Storageroom</text>
+</g>
+<g id="roomContext-h" class="node usage">
+<rect x="28" y="67" width="319" height="222" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="187.5" y="87" text-anchor="middle" font-size="11">«part»</text>
+<text x="187.5" y="103" text-anchor="middle" font-weight="bold">h : Hallway</text>
+<line x1="28" y1="114" x2="347" y2="114" stroke="#000000" stroke-width="1"/>
+<text x="187.5" y="130" text-anchor="middle" font-size="11" font-style="italic">ports</text>
+<text x="36" y="146">^hallExit_to_Classroom : ~EntryWay_to_Classroom</text>
+<text x="36" y="162">^hallExit_to_Storageroom : ~EntryWay_to_Storageroom</text>
+</g>
+<g id="roomContext-HallToClassroom_Air" class="edge flow">
+<polyline points="353,121 961,121" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="961,121 949,127 949,115" fill="#000000" stroke="#000000" stroke-width="1"/>
+<rect x="615" y="124" width="143" height="15" fill="#ffffff" stroke="none"/>
+<text x="686.5" y="136" text-anchor="middle" font-size="11">«flow» HallToClassroom_Air</text>
+</g>
+<g id="roomContext-HallToClassroom_Furniture" class="edge flow">
+<polyline points="353,159 961,159" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="961,159 949,165 949,153" fill="#000000" stroke="#000000" stroke-width="1"/>
+<rect x="599.5" y="162" width="174" height="15" fill="#ffffff" stroke="none"/>
+<text x="686.5" y="174" text-anchor="middle" font-size="11">«flow» HallToClassroom_Furniture</text>
+</g>
+<g id="roomContext-HallToClassroom_Student" class="edge flow">
+<polyline points="353,197 961,197" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="961,197 949,203 949,191" fill="#000000" stroke="#000000" stroke-width="1"/>
+<rect x="602.5" y="200" width="168" height="15" fill="#ffffff" stroke="none"/>
+<text x="686.5" y="212" text-anchor="middle" font-size="11">«flow» HallToClassroom_Student</text>
+</g>
+<g id="roomContext-HallToClassroom_Teacher" class="edge flow">
+<polyline points="353,83 961,83" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="961,83 949,89 949,77" fill="#000000" stroke="#000000" stroke-width="1"/>
+<rect x="601.5" y="86" width="170" height="15" fill="#ffffff" stroke="none"/>
+<text x="686.5" y="98" text-anchor="middle" font-size="11">«flow» HallToClassroom_Teacher</text>
+</g>
+<g id="roomContext-HallToStorageroom_Air" class="edge flow">
+<polyline points="353,273 686.5,273 686.5,301 961,301" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="961,301 949,307 949,295" fill="#000000" stroke="#000000" stroke-width="1"/>
+<rect x="442.75" y="277" width="154" height="15" fill="#ffffff" stroke="none"/>
+<text x="519.75" y="289" text-anchor="middle" font-size="11">«flow» HallToStorageroom_Air</text>
+</g>
+<g id="roomContext-HallToStorageroom_Furniture" class="edge flow">
+<polyline points="353,235 584,235 584,267 961,267" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="961,267 949,273 949,261" fill="#000000" stroke="#000000" stroke-width="1"/>
+<rect x="594" y="249" width="185" height="15" fill="#ffffff" stroke="none"/>
+<text x="686.5" y="261" text-anchor="middle" font-size="11">«flow» HallToStorageroom_Furniture</text>
+</g>
+<g id="roomContext-c-classEntry.air" class="port">
+<rect x="961" y="115" width="12" height="12" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="967" y="124.5" text-anchor="middle" font-size="10">→</text>
+<text x="960" y="140" text-anchor="end" font-size="11">classEntry.air : Air</text>
+</g>
+<g id="roomContext-c-classEntry.furniture" class="port">
+<rect x="961" y="153" width="12" height="12" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="967" y="162.5" text-anchor="middle" font-size="10">→</text>
+<text x="960" y="178" text-anchor="end" font-size="11">classEntry.furniture : Furniture</text>
+</g>
+<g id="roomContext-c-classEntry.student" class="port">
+<rect x="961" y="191" width="12" height="12" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="967" y="200.5" text-anchor="middle" font-size="10">→</text>
+<text x="960" y="216" text-anchor="end" font-size="11">classEntry.student : Student</text>
+</g>
+<g id="roomContext-c-classEntry.teacher" class="port">
+<rect x="961" y="77" width="12" height="12" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="967" y="86.5" text-anchor="middle" font-size="10">→</text>
+<text x="960" y="102" text-anchor="end" font-size="11">classEntry.teacher : Teacher</text>
+</g>
+<g id="roomContext-s-storageEntry.air" class="port">
+<rect x="961" y="295" width="12" height="12" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="967" y="304.5" text-anchor="middle" font-size="10">→</text>
+<text x="960" y="320" text-anchor="end" font-size="11">storageEntry.air : Air</text>
+</g>
+<g id="roomContext-s-storageEntry.furniture" class="port">
+<rect x="961" y="261" width="12" height="12" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="967" y="270.5" text-anchor="middle" font-size="10">→</text>
+<text x="960" y="257" text-anchor="end" font-size="11">storageEntry.furniture : Furniture</text>
+</g>
+<g id="roomContext-h-hallExit_to_Classroom.air" class="port">
+<rect x="341" y="115" width="12" height="12" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="347" y="124.5" text-anchor="middle" font-size="10">←</text>
+<text x="354" y="140" text-anchor="start" font-size="11">hallExit_to_Classroom.air : Air</text>
+</g>
+<g id="roomContext-h-hallExit_to_Classroom.furniture" class="port">
+<rect x="341" y="153" width="12" height="12" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="347" y="162.5" text-anchor="middle" font-size="10">←</text>
+<text x="354" y="178" text-anchor="start" font-size="11">hallExit_to_Classroom.furniture : Furniture</text>
+</g>
+<g id="roomContext-h-hallExit_to_Classroom.student" class="port">
+<rect x="341" y="191" width="12" height="12" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="347" y="200.5" text-anchor="middle" font-size="10">←</text>
+<text x="354" y="216" text-anchor="start" font-size="11">hallExit_to_Classroom.student : Student</text>
+</g>
+<g id="roomContext-h-hallExit_to_Classroom.teacher" class="port">
+<rect x="341" y="77" width="12" height="12" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="347" y="86.5" text-anchor="middle" font-size="10">←</text>
+<text x="354" y="102" text-anchor="start" font-size="11">hallExit_to_Classroom.teacher : Teacher</text>
+</g>
+<g id="roomContext-h-hallExit_to_Storageroom.air" class="port">
+<rect x="341" y="267" width="12" height="12" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="347" y="276.5" text-anchor="middle" font-size="10">←</text>
+<text x="354" y="292" text-anchor="start" font-size="11">hallExit_to_Storageroom.air : Air</text>
+</g>
+<g id="roomContext-h-hallExit_to_Storageroom.furniture" class="port">
+<rect x="341" y="229" width="12" height="12" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="347" y="238.5" text-anchor="middle" font-size="10">←</text>
+<text x="354" y="254" text-anchor="start" font-size="11">hallExit_to_Storageroom.furniture : Furniture</text>
+</g>
+</g></svg>

@@ -1,0 +1,96 @@
+$ sysml-render <all 96 example files> --gv "SimpleVehicleModel" --gv "VehicleDefinitions" --gv "VehicleIndividuals" --gv "VehicleUsages" --iv "SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b" --iv "SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b::rearAxleAssembly" --iv "SimpleVehicleModel::MissionContext::missionContext" --iv "VehicleUsages::vehicle_C2::frontAxleAssembly" --iv "VehicleUsages::vehicle_C2::rearAxleAssembly" --iv "VehicleUsages::vehicle_C3" --out "rendered/Vehicle Example" --format drawio,svg,png --check --quiet
+
+gv_SimpleVehicleModel: 11 top-level nodes, 73 edges, layout 1 error, 60 warnings, repeatable → gv_SimpleVehicleModel.svg, gv_SimpleVehicleModel.png, gv_SimpleVehicleModel.drawio
+gv_VehicleDefinitions: 10 top-level nodes, 0 edges, layout ok, repeatable → gv_VehicleDefinitions.svg, gv_VehicleDefinitions.png, gv_VehicleDefinitions.drawio
+gv_VehicleIndividuals: 3 top-level nodes, 3 edges, layout ok, repeatable → gv_VehicleIndividuals.svg, gv_VehicleIndividuals.png, gv_VehicleIndividuals.drawio
+gv_VehicleUsages: 5 top-level nodes, 2 edges, layout ok, repeatable → gv_VehicleUsages.svg, gv_VehicleUsages.png, gv_VehicleUsages.drawio
+iv_SimpleVehicleModel_VehicleConfigurations_VehicleConfiguration_b_PartsTree_vehicle_b: 1 top-level nodes, 10 edges, layout ok, repeatable → iv_SimpleVehicleModel_VehicleConfigurations_VehicleConfiguration_b_PartsTree_vehicle_b.svg, iv_SimpleVehicleModel_VehicleConfigurations_VehicleConfiguration_b_PartsTree_vehicle_b.png, iv_SimpleVehicleModel_VehicleConfigurations_VehicleConfiguration_b_PartsTree_vehicle_b.drawio
+iv_SimpleVehicleModel_VehicleConfigurations_VehicleConfiguration_b_PartsTree_vehicle_b_rearAxleAssembly: 1 top-level nodes, 3 edges, layout ok, repeatable → iv_SimpleVehicleModel_VehicleConfigurations_VehicleConfiguration_b_PartsTree_vehicle_b_rearAxleAssembly.svg, iv_SimpleVehicleModel_VehicleConfigurations_VehicleConfiguration_b_PartsTree_vehicle_b_rearAxleAssembly.png, iv_SimpleVehicleModel_VehicleConfigurations_VehicleConfiguration_b_PartsTree_vehicle_b_rearAxleAssembly.drawio
+iv_SimpleVehicleModel_MissionContext_missionContext: 1 top-level nodes, 2 edges, layout ok, repeatable → iv_SimpleVehicleModel_MissionContext_missionContext.svg, iv_SimpleVehicleModel_MissionContext_missionContext.png, iv_SimpleVehicleModel_MissionContext_missionContext.drawio
+iv_VehicleUsages_vehicle_C2_frontAxleAssembly: 1 top-level nodes, 2 edges, layout ok, repeatable → iv_VehicleUsages_vehicle_C2_frontAxleAssembly.svg, iv_VehicleUsages_vehicle_C2_frontAxleAssembly.png, iv_VehicleUsages_vehicle_C2_frontAxleAssembly.drawio
+iv_VehicleUsages_vehicle_C2_rearAxleAssembly: 1 top-level nodes, 2 edges, layout ok, repeatable → iv_VehicleUsages_vehicle_C2_rearAxleAssembly.svg, iv_VehicleUsages_vehicle_C2_rearAxleAssembly.png, iv_VehicleUsages_vehicle_C2_rearAxleAssembly.drawio
+iv_VehicleUsages_vehicle_C3: 1 top-level nodes, 1 edges, layout ok, repeatable → iv_VehicleUsages_vehicle_C3.svg, iv_VehicleUsages_vehicle_C3.png, iv_VehicleUsages_vehicle_C3.drawio
+note: --check covers layout geometry and repeatability only; it does not confirm that every model element or relationship is drawn. Compare the diagrams with the model.
+
+--- stderr ---
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Vehicle Example/SysML v2 Spec Annex A SimpleVehicleModel.sysml:407: cannot resolve import 'SIPrefixes::kilo'
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Vehicle Example/SysML v2 Spec Annex A SimpleVehicleModel.sysml:446: cannot resolve import 'AnalysisTooling'
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Vehicle Example/SysML v2 Spec Annex A SimpleVehicleModel.sysml:453: cannot resolve import 'Metaobjects::SemanticMetadata'
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Vehicle Example/SysML v2 Spec Annex A SimpleVehicleModel.sysml:459: cannot resolve general type 'SemanticMetadata' of 'failureMode'
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Vehicle Example/SysML v2 Spec Annex A SimpleVehicleModel.sysml:465: cannot resolve general type 'SemanticMetadata' of 'logical'
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Vehicle Example/SysML v2 Spec Annex A SimpleVehicleModel.sysml:471: cannot resolve general type 'SemanticMetadata' of 'physical'
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Vehicle Example/SysML v2 Spec Annex A SimpleVehicleModel.sysml:1022: cannot resolve import 'SampledFunctions::SampledFunction'
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Vehicle Example/SysML v2 Spec Annex A SimpleVehicleModel.sysml:1018: cannot resolve import 'RiskLevelEnum'
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Vehicle Example/SysML v2 Spec Annex A SimpleVehicleModel.sysml:860: cannot resolve import 'RequirementDerivation'
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Vehicle Example/SysML v2 Spec Annex A SimpleVehicleModel.sysml:1048: cannot resolve general type 'SampledFunction' of 'Scenario'
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Vehicle Example/SysML v2 Spec Annex A SimpleVehicleModel.sysml:1165: cannot resolve type 'TradeStudy' of analysis case 'engineTradeOffAnalysis'
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Vehicle Example/SysML v2 Spec Annex A SimpleVehicleModel.sysml:1254: cannot resolve type 'VehicleRoadContext_1' of feature 'a'
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Vehicle Example/SysML v2 Spec Annex A SimpleVehicleModel.sysml:576: cannot resolve type 'Box' of item 'null'
+error: gv_SimpleVehicleModel: labels 'frontAxleAssembly' and 'rearAxleAssembly' overlap
+warning: gv_SimpleVehicleModel: edge 'vehicleLogical : Vehicle→Vehicle' has 5 bends
+warning: gv_SimpleVehicleModel: edge 'vehicle_a : Vehicle→Vehicle' has 5 bends
+warning: gv_SimpleVehicleModel: edge 'frontAxleAssembly' runs over label 'rearAxleAssembly'
+warning: gv_SimpleVehicleModel: edge ':>> fuelCmd' has 6 bends
+warning: gv_SimpleVehicleModel: edge 'performSelfTest : PerformSelfTest→PerformSelfTest' has 6 bends
+warning: gv_SimpleVehicleModel: edge 'vehicle' has 6 bends
+warning: gv_SimpleVehicleModel: edges 'fuel' and 'vehicleLogical : Vehicle→Vehicle' cross
+warning: gv_SimpleVehicleModel: edges 'fuel' and 'vehicle_a : Vehicle→Vehicle' cross
+warning: gv_SimpleVehicleModel: edges 'fuel' and 'vehicleSoftware' cross
+warning: gv_SimpleVehicleModel: edges 'fuel' and ':>> fuelCmd' cross
+warning: gv_SimpleVehicleModel: edges 'fuel' and 'TransmissionChoices→Transmission' cross
+warning: gv_SimpleVehicleModel: edges 'ignitionCmd' and 'pwrCmd' cross
+warning: gv_SimpleVehicleModel: edges 'ignitionCmd' and 'pwrCmd' cross
+warning: gv_SimpleVehicleModel: edges 'ignitionCmd' and 'fuelCmd' cross
+warning: gv_SimpleVehicleModel: edges 'pwrCmd' and 'fuel' cross
+warning: gv_SimpleVehicleModel: edges ':>> fuelCmd' and 'fuel' cross
+warning: gv_SimpleVehicleModel: edges 'driverCmd [*]' and 'pwrCmd' cross
+warning: gv_SimpleVehicleModel: edges 'driverCmd [*]' and 'fuelCmd' cross
+warning: gv_SimpleVehicleModel: edges 'ignitionCmd' and 'pwrCmd' cross
+warning: gv_SimpleVehicleModel: edges 'ignitionCmd' and 'fuelCmd' cross
+warning: gv_SimpleVehicleModel: edges 'fuelCmd' and 'senseTemperature : SenseTemperature→SenseTemperature' cross
+warning: gv_SimpleVehicleModel: edges 'vehicleLogical : Vehicle→Vehicle' and 'vehicle_a : Vehicle→Vehicle' cross
+warning: gv_SimpleVehicleModel: edges 'vehicleLogical : Vehicle→Vehicle' and 'engine : Engine→Engine' cross
+warning: gv_SimpleVehicleModel: edges 'vehicleLogical : Vehicle→Vehicle' and 'TransmissionChoices→Transmission' cross
+warning: gv_SimpleVehicleModel: edges 'vehicle_a : Vehicle→Vehicle' and 'TransmissionChoices→Transmission' cross 2 times
+warning: gv_SimpleVehicleModel: edges 'fuelTank' and 'frontAxleAssembly' cross
+warning: gv_SimpleVehicleModel: edges 'fuelTank' and 'rearAxleAssembly' cross
+warning: gv_SimpleVehicleModel: edges 'fuelTank' and 'engine' cross
+warning: gv_SimpleVehicleModel: edges 'fuelTank' and 'speedSensor' cross
+warning: gv_SimpleVehicleModel: edges 'frontAxleAssembly' and 'engine' cross
+warning: gv_SimpleVehicleModel: edges 'rearAxleAssembly' and 'engine' cross
+warning: gv_SimpleVehicleModel: edges 'vehicle_b : Vehicle→Vehicle' and 'fuelTank' cross
+warning: gv_SimpleVehicleModel: edges 'vehicle_b : Vehicle→Vehicle' and 'transmission' cross
+warning: gv_SimpleVehicleModel: edges 'vehicle_b : Vehicle→Vehicle' and 'driveshaft' cross
+warning: gv_SimpleVehicleModel: edges 'vehicle_b : Vehicle→Vehicle' and 'vehicleSoftware' cross
+warning: gv_SimpleVehicleModel: edges 'vehicle_b : Vehicle→Vehicle' and 'bodyAssy' cross
+warning: gv_SimpleVehicleModel: edges 'vehicle_b : Vehicle→Vehicle' and 'vehicle' cross
+warning: gv_SimpleVehicleModel: edges 'fuelTank' and 'starterMotor' cross
+warning: gv_SimpleVehicleModel: edges 'frontAxleAssembly' and 'starterMotor' cross
+warning: gv_SimpleVehicleModel: edges 'frontAxleAssembly' and 'speedSensor' cross
+warning: gv_SimpleVehicleModel: edges 'rearAxleAssembly' and 'starterMotor' cross
+warning: gv_SimpleVehicleModel: edges 'rearAxleAssembly' and 'speedSensor' cross
+warning: gv_SimpleVehicleModel: edges 'engine' and 'cylinders [4..8]' cross
+warning: gv_SimpleVehicleModel: edges 'vehicleSoftware' and 'TransmissionChoices→Transmission' cross
+warning: gv_SimpleVehicleModel: edges 'providePower : ProvidePower→ProvidePower' and ':>> fuelCmd' cross 2 times
+warning: gv_SimpleVehicleModel: edges 'performSelfTest : PerformSelfTest→PerformSelfTest' and 'senseTemperature : SenseTemperature→SenseTemperature' cross
+warning: gv_SimpleVehicleModel: edges 'performSelfTest : PerformSelfTest→PerformSelfTest' and 'TransmissionChoices→Transmission' cross 2 times
+warning: gv_SimpleVehicleModel: edges 'engine : Engine→Engine' and 'TransmissionChoices→Transmission' cross
+warning: gv_SimpleVehicleModel: edges 'wheel1' and 'engine' cross
+warning: gv_SimpleVehicleModel: edges 'hub1' and 'wheel1' cross
+warning: gv_SimpleVehicleModel: edges 'hub1' and 'wheel1' cross
+warning: gv_SimpleVehicleModel: edges 'hub1' and 'engine' cross
+warning: gv_SimpleVehicleModel: edges 'wheel1' and 'engine' cross
+warning: gv_SimpleVehicleModel: edges 'hub1' and 'wheel1' cross
+warning: gv_SimpleVehicleModel: edges 'hub1' and 'engine' cross
+warning: gv_SimpleVehicleModel: edges 'wheel1' and 'engine' cross
+warning: gv_SimpleVehicleModel: edges 'hub1' and 'engine' cross
+warning: gv_SimpleVehicleModel: edges 'MissionContext→Context' and 'TransmissionChoices→Transmission' cross
+warning: gv_SimpleVehicleModel: edges 'engine' and 'transmissionChoices' cross
+warning: gv_SimpleVehicleModel: edges 'engine' and 'sunroof [0..1]' cross
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Vehicle Example/VehicleIndividuals.sysml:36: cannot resolve type 'DateTime' of attribute 't0'
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Vehicle Example/VehicleIndividuals.sysml:37: cannot resolve type 'DateTime' of attribute 't1'
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Vehicle Example/SysML v2 Spec Annex A SimpleVehicleModel.sysml:709: cannot place end 'vehicle_b.setSpeedPort' of connector '<anon>' (its part is not in the view)
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Vehicle Example/SysML v2 Spec Annex A SimpleVehicleModel.sysml:714: cannot place end 'vehicleToRoadPort.wheelToRoadPort1' of connector '<anon>' (its part is not in the view)
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Vehicle Example/SysML v2 Spec Annex A SimpleVehicleModel.sysml:715: cannot place end 'vehicleToRoadPort.wheelToRoadPort2' of connector '<anon>' (its part is not in the view)
+
+exit 2

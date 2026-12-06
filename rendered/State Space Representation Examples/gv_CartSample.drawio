@@ -1,0 +1,50 @@
+<mxfile host="sysml-v2-render" agent="sysml-v2-render" version="24.7.17" compressed="false">
+  <diagram id="CartSample" name="CartSample">
+    <mxGraphModel dx="0" dy="0" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="360" pageHeight="320" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="frame" value="&lt;b&gt;gv [package] CartSample&lt;/b&gt;" style="shape=umlFrame;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=4;width=167;height=26;fillColor=none;strokeColor=#000000;fontSize=12;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="0" y="0" width="338" height="298" as="geometry"/>
+        </mxCell>
+        <mxCell id="CartSample-Cart" value="«part def»&lt;br&gt;&lt;b&gt;Cart&lt;/b&gt;" style="rounded=0;arcSize=22;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="180" width="122" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="CartSample-Cart--attributes-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="CartSample-Cart" connectable="0">
+          <mxGeometry x="0" y="47" width="122" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="CartSample-Cart--attributes" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;attributes&lt;/div&gt;&lt;div&gt;mass :&amp;gt; ISQ::mass&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="CartSample-Cart" connectable="0">
+          <mxGeometry x="0" y="49" width="122" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="CartSample-Pusher" value="«part def»&lt;br&gt;&lt;b&gt;Pusher&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="190" y="180" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="CartSample-context" value="«part»&lt;br&gt;&lt;b&gt;context&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="46" y="54" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="composition-CartSample-context-CartSample-Cart-cart" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;exitX=0.3583;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="CartSample-context" target="CartSample-Cart">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-CartSample-context-CartSample-Cart-cart-endlabel" value="cart" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="composition-CartSample-context-CartSample-Cart-cart">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="15.5" y="-13.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-CartSample-context-CartSample-Pusher-pusher" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;exitX=0.6417;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="CartSample-context" target="CartSample-Pusher">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="123" y="131"/>
+              <mxPoint x="250" y="131"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-CartSample-context-CartSample-Pusher-pusher-endlabel" value="pusher" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="composition-CartSample-context-CartSample-Pusher-pusher">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="23" y="-13.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

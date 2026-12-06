@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="481" height="324" viewBox="0 0 481 324" font-family="Helvetica, Arial, sans-serif" font-size="12">
+<rect x="0" y="0" width="481" height="324" fill="#ffffff"/>
+<g id="frame" class="frame"><rect x="1" y="1" width="479" height="322" fill="none" stroke="#000000" stroke-width="1"/>
+<path d="M1 27 H143 L153 17 V1" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="9" y="19" font-weight="bold" font-size="12">gv [package] AliasTest</text></g>
+<g id="content" class="content" transform="translate(17,43)">
+<g id="AliasTest-b" class="node usage">
+<rect x="12" y="33.5" width="120" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="72" y="53.5" text-anchor="middle" font-size="11">«attribute»</text>
+<text x="72" y="69.5" text-anchor="middle" font-weight="bold">b</text>
+</g>
+<g id="AliasTest-P1" class="node def">
+<rect x="172" y="12" width="120" height="90" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="232" y="32" text-anchor="middle" font-size="11">«part def»</text>
+<text x="232" y="48" text-anchor="middle" font-weight="bold">P1</text>
+<line x1="172" y1="59" x2="292" y2="59" stroke="#000000" stroke-width="1"/>
+<text x="232" y="75" text-anchor="middle" font-size="11" font-style="italic">ports</text>
+<text x="180" y="91">porig1</text>
+</g>
+<g id="AliasTest-p1" class="node usage">
+<rect x="155" y="162" width="120" height="90" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="215" y="182" text-anchor="middle" font-size="11">«part»</text>
+<text x="215" y="198" text-anchor="middle" font-weight="bold">p1 : P1</text>
+<line x1="155" y1="209" x2="275" y2="209" stroke="#000000" stroke-width="1"/>
+<text x="215" y="225" text-anchor="middle" font-size="11" font-style="italic">ports</text>
+<text x="163" y="241">:&gt;&gt; po1</text>
+</g>
+<g id="AliasTest-p2" class="node usage">
+<rect x="315" y="162" width="120" height="90" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="375" y="182" text-anchor="middle" font-size="11">«part»</text>
+<text x="375" y="198" text-anchor="middle" font-weight="bold">p2 : P1</text>
+<line x1="315" y1="209" x2="435" y2="209" stroke="#000000" stroke-width="1"/>
+<text x="375" y="225" text-anchor="middle" font-size="11" font-style="italic">ports</text>
+<text x="323" y="241">pdest</text>
+</g>
+<g id="typing-AliasTest-p1-AliasTest-P1" class="edge typing">
+<polyline points="215,162 215,102" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="6,4"/>
+<polygon points="215,102 221,114 209,114" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+<g id="typing-AliasTest-p2-AliasTest-P1" class="edge typing">
+<polyline points="375,162 375,132 249,132 249,102" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="6,4"/>
+<polygon points="249,102 255,114 243,114" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+</g></svg>

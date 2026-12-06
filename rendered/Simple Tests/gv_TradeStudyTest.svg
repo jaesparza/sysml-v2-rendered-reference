@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="436" height="238" viewBox="0 0 436 238" font-family="Helvetica, Arial, sans-serif" font-size="12">
+<rect x="0" y="0" width="436" height="238" fill="#ffffff"/>
+<g id="frame" class="frame"><rect x="1" y="1" width="434" height="236" fill="none" stroke="#000000" stroke-width="1"/>
+<path d="M1 27 H182 L192 17 V1" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="9" y="19" font-weight="bold" font-size="12">gv [package] TradeStudyTest</text></g>
+<g id="content" class="content" transform="translate(17,43)">
+<g id="TradeStudyTest-Engine" class="node def">
+<rect x="29" y="12" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="89" y="32" text-anchor="middle" font-size="11">«part def»</text>
+<text x="89" y="48" text-anchor="middle" font-weight="bold">Engine</text>
+</g>
+<g id="TradeStudyTest-engine1" class="node usage">
+<rect x="12" y="119" width="120" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="72" y="139" text-anchor="middle" font-size="11">«part»</text>
+<text x="72" y="155" text-anchor="middle" font-weight="bold">engine1 : Engine</text>
+</g>
+<g id="TradeStudyTest-engine2" class="node usage">
+<rect x="172" y="119" width="120" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="232" y="139" text-anchor="middle" font-size="11">«part»</text>
+<text x="232" y="155" text-anchor="middle" font-weight="bold">engine2 : Engine</text>
+</g>
+<g id="TradeStudyTest-engineTradeStudy" class="node usage">
+<rect x="189" y="12" width="201" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="289.5" y="32" text-anchor="middle" font-size="11">«analysis case»</text>
+<text x="289.5" y="48" text-anchor="middle" font-weight="bold">engineTradeStudy : TradeStudy</text>
+</g>
+<g id="typing-TradeStudyTest-engine1-TradeStudyTest-Engine" class="edge typing">
+<polyline points="72,119 72,59" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="6,4"/>
+<polygon points="72,59 78,71 66,71" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+<g id="typing-TradeStudyTest-engine2-TradeStudyTest-Engine" class="edge typing">
+<polyline points="232,119 232,89 106,89 106,59" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="6,4"/>
+<polygon points="106,59 112,71 100,71" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+</g></svg>

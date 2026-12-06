@@ -1,0 +1,68 @@
+<mxfile host="sysml-v2-render" agent="sysml-v2-render" version="24.7.17" compressed="false">
+  <diagram id="VehicleUsages" name="VehicleUsages">
+    <mxGraphModel dx="0" dy="0" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="420" pageHeight="820" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="frame" value="&lt;b&gt;gv [package] VehicleUsages&lt;/b&gt;" style="shape=umlFrame;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=4;width=185;height=26;fillColor=none;strokeColor=#000000;fontSize=12;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="0" y="0" width="397" height="796" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleUsages-narrowRimWheel" value="«part»&lt;br&gt;&lt;b&gt;narrowRimWheel : Wheel&lt;/b&gt;" style="rounded=1;arcSize=22;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="678" width="165" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleUsages-narrowRimWheel--parts-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="VehicleUsages-narrowRimWheel" connectable="0">
+          <mxGeometry x="0" y="47" width="165" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleUsages-narrowRimWheel--parts" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;parts&lt;/div&gt;&lt;div&gt;lugbolt : Lugbolt [4..5]&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="VehicleUsages-narrowRimWheel" connectable="0">
+          <mxGeometry x="0" y="49" width="165" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleUsages-wideRimWheel" value="«part»&lt;br&gt;&lt;b&gt;wideRimWheel : Wheel&lt;/b&gt;" style="rounded=1;arcSize=22;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="217" y="678" width="152" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleUsages-wideRimWheel--parts-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="VehicleUsages-wideRimWheel" connectable="0">
+          <mxGeometry x="0" y="47" width="152" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleUsages-wideRimWheel--parts" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;parts&lt;/div&gt;&lt;div&gt;lugbolt : Lugbolt [4..6]&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="VehicleUsages-wideRimWheel" connectable="0">
+          <mxGeometry x="0" y="49" width="152" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleUsages-vehicle_C1" value="«part»&lt;br&gt;&lt;b&gt;vehicle_C1 : Vehicle&lt;/b&gt;" style="rounded=1;arcSize=19;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="54" width="205" height="106" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleUsages-vehicle_C1--parts-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="VehicleUsages-vehicle_C1" connectable="0">
+          <mxGeometry x="0" y="47" width="205" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleUsages-vehicle_C1--parts" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;parts&lt;/div&gt;&lt;div&gt;frontAxleAssembly : AxleAssembly&lt;/div&gt;&lt;div&gt;rearAxleAssembly : AxleAssembly&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="VehicleUsages-vehicle_C1" connectable="0">
+          <mxGeometry x="0" y="49" width="205" height="57" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleUsages-vehicle_C2" value="«part»&lt;br&gt;&lt;b&gt;vehicle_C2&lt;/b&gt;" style="rounded=1;arcSize=19;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="60" y="295" width="141" height="106" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleUsages-vehicle_C2--parts-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="VehicleUsages-vehicle_C2" connectable="0">
+          <mxGeometry x="0" y="47" width="141" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleUsages-vehicle_C2--parts" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;parts&lt;/div&gt;&lt;div&gt;:&amp;gt;&amp;gt; frontAxleAssembly&lt;/div&gt;&lt;div&gt;:&amp;gt;&amp;gt; rearAxleAssembly&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="VehicleUsages-vehicle_C2" connectable="0">
+          <mxGeometry x="0" y="49" width="141" height="57" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleUsages-vehicle_C3" value="«part»&lt;br&gt;&lt;b&gt;vehicle_C3&lt;/b&gt;" style="rounded=1;arcSize=19;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="46" y="536" width="169" height="106" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleUsages-vehicle_C3--parts-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="VehicleUsages-vehicle_C3" connectable="0">
+          <mxGeometry x="0" y="47" width="169" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleUsages-vehicle_C3--parts" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;parts&lt;/div&gt;&lt;div&gt;transmission : Transmission&lt;/div&gt;&lt;div&gt;:&amp;gt;&amp;gt; rearAxleAssembly&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="VehicleUsages-vehicle_C3" connectable="0">
+          <mxGeometry x="0" y="49" width="169" height="57" as="geometry"/>
+        </mxCell>
+        <mxCell id="subsetting-VehicleUsages-vehicle_C2-VehicleUsages-vehicle_C1" value="{subsets}" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;exitX=0.5035;exitY=0;exitDx=0;exitDy=0;entryX=0.5024;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="VehicleUsages-vehicle_C2" target="VehicleUsages-vehicle_C1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="30" y="0" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="subsetting-VehicleUsages-vehicle_C3-VehicleUsages-vehicle_C2" value="{subsets}" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;exitX=0.503;exitY=0;exitDx=0;exitDy=0;entryX=0.5035;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="VehicleUsages-vehicle_C3" target="VehicleUsages-vehicle_C2">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="30" y="0" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

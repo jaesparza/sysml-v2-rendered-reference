@@ -1,0 +1,12 @@
+$ sysml-render <all 96 example files> --gv "ProductSelection_N_ary_SysML" --gv "ProductSelection_OwnedEnds_SysML" --gv "ProductSelection_UnownedEnds_SysML" --out "rendered/Association Examples" --format drawio,svg,png --check --quiet
+
+gv_ProductSelection_N_ary_SysML: 5 top-level nodes, 0 edges, layout ok, repeatable → gv_ProductSelection_N_ary_SysML.svg, gv_ProductSelection_N_ary_SysML.png, gv_ProductSelection_N_ary_SysML.drawio
+gv_ProductSelection_OwnedEnds_SysML: 8 top-level nodes, 7 edges, layout 1 warning, repeatable → gv_ProductSelection_OwnedEnds_SysML.svg, gv_ProductSelection_OwnedEnds_SysML.png, gv_ProductSelection_OwnedEnds_SysML.drawio
+gv_ProductSelection_UnownedEnds_SysML: 6 top-level nodes, 7 edges, layout 1 warning, repeatable → gv_ProductSelection_UnownedEnds_SysML.svg, gv_ProductSelection_UnownedEnds_SysML.png, gv_ProductSelection_UnownedEnds_SysML.drawio
+note: --check covers layout geometry and repeatability only; it does not confirm that every model element or relationship is drawn. Compare the diagrams with the model.
+
+--- stderr ---
+warning: gv_ProductSelection_OwnedEnds_SysML: edges 'SingleProductSelection1→ProductSelection1' and 'info1' cross
+warning: gv_ProductSelection_UnownedEnds_SysML: edge 'inCart [0..1]' runs over label 'selectedProducts [0..*]'
+
+exit 0

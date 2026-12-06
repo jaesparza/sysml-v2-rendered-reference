@@ -1,0 +1,363 @@
+<mxfile host="sysml-v2-render" agent="sysml-v2-render" version="24.7.17" compressed="false">
+  <diagram id="VehicleVariabilityModel" name="VehicleVariabilityModel">
+    <mxGraphModel dx="0" dy="0" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2420" pageHeight="1790" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="frame" value="&lt;b&gt;gv [package] VehicleVariabilityModel&lt;/b&gt;" style="shape=umlFrame;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=4;width=232;height=26;fillColor=none;strokeColor=#000000;fontSize=12;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="0" y="0" width="2391.7" height="1766" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleVariabilityModel-DesignModel" value="«package»&lt;br&gt;&lt;b&gt;DesignModel&lt;/b&gt;" style="shape=folder;tabWidth=40;tabHeight=10;tabPosition=left;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=14;fillColor=#fafafa;strokeColor=#000000;fontSize=12;container=1;collapsible=0;recursiveResize=0;" vertex="1" parent="1">
+          <mxGeometry x="48" y="89" width="2315.7" height="735" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleVariabilityModel-DesignModel-PartDefinitions" value="«package»&lt;br&gt;&lt;b&gt;PartDefinitions&lt;/b&gt;" style="shape=folder;tabWidth=40;tabHeight=10;tabPosition=left;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=14;fillColor=#fafafa;strokeColor=#000000;fontSize=12;container=1;collapsible=0;recursiveResize=0;" vertex="1" parent="VehicleVariabilityModel-DesignModel">
+          <mxGeometry x="1104" y="476" width="1164.7" height="208" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleVariabilityModel-DesignModel-PartDefinitions-Vehicle" value="«part def»&lt;br&gt;&lt;b&gt;Vehicle&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="VehicleVariabilityModel-DesignModel-PartDefinitions">
+          <mxGeometry x="1028.7" y="145" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleVariabilityModel-DesignModel-PartDefinitions-Diameter" value="«attribute def»&lt;br&gt;&lt;b&gt;Diameter&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="VehicleVariabilityModel-DesignModel-PartDefinitions">
+          <mxGeometry x="578.7" y="145" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleVariabilityModel-DesignModel-PartDefinitions-Cylinder" value="«part def»&lt;br&gt;&lt;b&gt;Cylinder&lt;/b&gt;" style="rounded=0;arcSize=22;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="VehicleVariabilityModel-DesignModel-PartDefinitions">
+          <mxGeometry x="275.7" y="102" width="143" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleVariabilityModel-DesignModel-PartDefinitions-Cylinder--attributes-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="VehicleVariabilityModel-DesignModel-PartDefinitions-Cylinder" connectable="0">
+          <mxGeometry x="0" y="47" width="143" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleVariabilityModel-DesignModel-PartDefinitions-Cylinder--attributes" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;attributes&lt;/div&gt;&lt;div&gt;diameter : Diameter [1]&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="VehicleVariabilityModel-DesignModel-PartDefinitions-Cylinder" connectable="0">
+          <mxGeometry x="0" y="49" width="143" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleVariabilityModel-DesignModel-PartDefinitions-Engine" value="«part def»&lt;br&gt;&lt;b&gt;Engine&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="VehicleVariabilityModel-DesignModel-PartDefinitions">
+          <mxGeometry x="718.7" y="125" width="138" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleVariabilityModel-DesignModel-PartDefinitions-Transmission" value="«part def»&lt;br&gt;&lt;b&gt;Transmission&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="VehicleVariabilityModel-DesignModel-PartDefinitions">
+          <mxGeometry x="16" y="117" width="232" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleVariabilityModel-DesignModel-PartDefinitions-Sunroof" value="«part def»&lt;br&gt;&lt;b&gt;Sunroof&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="VehicleVariabilityModel-DesignModel-PartDefinitions">
+          <mxGeometry x="876.7" y="117" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleVariabilityModel-DesignModel-PartDefinitions-AutoPort" value="«port def»&lt;br&gt;&lt;b&gt;AutoPort&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="VehicleVariabilityModel-DesignModel-PartDefinitions">
+          <mxGeometry x="438.7" y="115" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleVariabilityModel-DesignModel-PartsTree" value="«package»&lt;br&gt;&lt;b&gt;PartsTree&lt;/b&gt;" style="shape=folder;tabWidth=40;tabHeight=10;tabPosition=left;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=14;fillColor=#fafafa;strokeColor=#000000;fontSize=12;container=1;collapsible=0;recursiveResize=0;" vertex="1" parent="VehicleVariabilityModel-DesignModel">
+          <mxGeometry x="1208.3" y="100" width="715" height="316" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleVariabilityModel-DesignModel-PartsTree-vehicle" value="«part»&lt;br&gt;&lt;b&gt;vehicle : Vehicle&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="VehicleVariabilityModel-DesignModel-PartsTree">
+          <mxGeometry x="579" y="99.4" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleVariabilityModel-DesignModel-PartsTree-engine" value="«part»&lt;br&gt;&lt;b&gt;engine : Engine&lt;/b&gt;" style="rounded=1;arcSize=22;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="VehicleVariabilityModel-DesignModel-PartsTree">
+          <mxGeometry x="413.5" y="65" width="123" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleVariabilityModel-DesignModel-PartsTree-engine--ports-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="VehicleVariabilityModel-DesignModel-PartsTree-engine" connectable="0">
+          <mxGeometry x="0" y="47" width="123" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleVariabilityModel-DesignModel-PartsTree-engine--ports" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;ports&lt;/div&gt;&lt;div&gt;autoPort : AutoPort&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="VehicleVariabilityModel-DesignModel-PartsTree-engine" connectable="0">
+          <mxGeometry x="0" y="49" width="123" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleVariabilityModel-DesignModel-PartsTree-4cylEngine" value="«part»&lt;br&gt;&lt;b&gt;4cylEngine&lt;/b&gt;" style="rounded=1;arcSize=22;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="VehicleVariabilityModel-DesignModel-PartsTree">
+          <mxGeometry x="345" y="210" width="120" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleVariabilityModel-DesignModel-PartsTree-4cylEngine--parts-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="VehicleVariabilityModel-DesignModel-PartsTree-4cylEngine" connectable="0">
+          <mxGeometry x="0" y="47" width="120" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleVariabilityModel-DesignModel-PartsTree-4cylEngine--parts" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;parts&lt;/div&gt;&lt;div&gt;:&amp;gt;&amp;gt; cylinder [4]&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="VehicleVariabilityModel-DesignModel-PartsTree-4cylEngine" connectable="0">
+          <mxGeometry x="0" y="49" width="120" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleVariabilityModel-DesignModel-PartsTree-6cylEngine" value="«part»&lt;br&gt;&lt;b&gt;6cylEngine&lt;/b&gt;" style="rounded=1;arcSize=22;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="VehicleVariabilityModel-DesignModel-PartsTree">
+          <mxGeometry x="486" y="210" width="120" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleVariabilityModel-DesignModel-PartsTree-6cylEngine--parts-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="VehicleVariabilityModel-DesignModel-PartsTree-6cylEngine" connectable="0">
+          <mxGeometry x="0" y="47" width="120" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleVariabilityModel-DesignModel-PartsTree-6cylEngine--parts" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;parts&lt;/div&gt;&lt;div&gt;:&amp;gt;&amp;gt; cylinder [6]&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="VehicleVariabilityModel-DesignModel-PartsTree-6cylEngine" connectable="0">
+          <mxGeometry x="0" y="49" width="120" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleVariabilityModel-DesignModel-PartsTree-transmission" value="«part»&lt;br&gt;&lt;b&gt;transmission : Transmission&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="VehicleVariabilityModel-DesignModel-PartsTree">
+          <mxGeometry x="32.2" y="93.7" width="178" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleVariabilityModel-DesignModel-PartsTree-manualTransmission" value="«part»&lt;br&gt;&lt;b&gt;manualTransmission&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="VehicleVariabilityModel-DesignModel-PartsTree">
+          <mxGeometry x="187" y="210" width="138" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleVariabilityModel-DesignModel-PartsTree-automaticTransmission" value="«part»&lt;br&gt;&lt;b&gt;automaticTransmission&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="VehicleVariabilityModel-DesignModel-PartsTree">
+          <mxGeometry x="16" y="210" width="151" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleVariabilityModel-DesignModel-ActionDefinitions" value="«package»&lt;br&gt;&lt;b&gt;ActionDefinitions&lt;/b&gt;" style="shape=folder;tabWidth=40;tabHeight=10;tabPosition=left;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=14;fillColor=#fafafa;strokeColor=#000000;fontSize=12;container=1;collapsible=0;recursiveResize=0;" vertex="1" parent="VehicleVariabilityModel-DesignModel">
+          <mxGeometry x="572" y="288" width="432" height="128" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleVariabilityModel-DesignModel-ActionDefinitions-GenerateTorque" value="«action def»&lt;br&gt;&lt;b&gt;GenerateTorque&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="VehicleVariabilityModel-DesignModel-ActionDefinitions">
+          <mxGeometry x="296" y="65" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleVariabilityModel-DesignModel-ActionDefinitions-AmplifyTorque" value="«action def»&lt;br&gt;&lt;b&gt;AmplifyTorque&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="VehicleVariabilityModel-DesignModel-ActionDefinitions">
+          <mxGeometry x="156" y="65" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleVariabilityModel-DesignModel-ActionDefinitions-ProvidePower" value="«action def»&lt;br&gt;&lt;b&gt;ProvidePower&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="VehicleVariabilityModel-DesignModel-ActionDefinitions">
+          <mxGeometry x="16" y="65" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleVariabilityModel-DesignModel-ActionTree" value="«package»&lt;br&gt;&lt;b&gt;ActionTree&lt;/b&gt;" style="shape=folder;tabWidth=40;tabHeight=10;tabPosition=left;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=14;fillColor=#fafafa;strokeColor=#000000;fontSize=12;container=1;collapsible=0;recursiveResize=0;" vertex="1" parent="VehicleVariabilityModel-DesignModel">
+          <mxGeometry x="27" y="476" width="1057" height="128" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleVariabilityModel-DesignModel-ActionTree-generateTorque4Cyl" value="«action»&lt;br&gt;&lt;b&gt;generateTorque4Cyl : GenerateTorque&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="VehicleVariabilityModel-DesignModel-ActionTree">
+          <mxGeometry x="801" y="65" width="240" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleVariabilityModel-DesignModel-ActionTree-generateTorque6Cyl" value="«action»&lt;br&gt;&lt;b&gt;generateTorque6Cyl : GenerateTorque&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="VehicleVariabilityModel-DesignModel-ActionTree">
+          <mxGeometry x="541" y="65" width="240" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleVariabilityModel-DesignModel-ActionTree-amplifyTorqueManual" value="«action»&lt;br&gt;&lt;b&gt;amplifyTorqueManual : AmplifyTorque&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="VehicleVariabilityModel-DesignModel-ActionTree">
+          <mxGeometry x="286" y="65" width="235" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleVariabilityModel-DesignModel-ActionTree-amplifyTorqueAutomatic" value="«action»&lt;br&gt;&lt;b&gt;amplifyTorqueAutomatic : AmplifyTorque&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="VehicleVariabilityModel-DesignModel-ActionTree">
+          <mxGeometry x="16" y="65" width="250" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleVariabilityModel-150__Model" value="«package»&lt;br&gt;&lt;b&gt;150% Model&lt;/b&gt;" style="shape=folder;tabWidth=40;tabHeight=10;tabPosition=left;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=14;fillColor=#fafafa;strokeColor=#000000;fontSize=12;container=1;collapsible=0;recursiveResize=0;" vertex="1" parent="1">
+          <mxGeometry x="1408" y="969" width="686.3" height="421" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleVariabilityModel-150__Model-PartsTree" value="«package»&lt;br&gt;&lt;b&gt;PartsTree&lt;/b&gt;" style="shape=folder;tabWidth=40;tabHeight=10;tabPosition=left;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=14;fillColor=#fafafa;strokeColor=#000000;fontSize=12;container=1;collapsible=0;recursiveResize=0;" vertex="1" parent="VehicleVariabilityModel-150__Model">
+          <mxGeometry x="293" y="70" width="377.3" height="330" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleVariabilityModel-150__Model-PartsTree-DiameterChoices" value="«variation» «attribute def»&lt;br&gt;&lt;b&gt;DiameterChoices&lt;/b&gt;" style="rounded=0;arcSize=19;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="VehicleVariabilityModel-150__Model-PartsTree">
+          <mxGeometry x="16" y="65" width="148" height="106" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleVariabilityModel-150__Model-PartsTree-DiameterChoices--attributes-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="VehicleVariabilityModel-150__Model-PartsTree-DiameterChoices" connectable="0">
+          <mxGeometry x="0" y="47" width="148" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleVariabilityModel-150__Model-PartsTree-DiameterChoices--attributes" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;attributes&lt;/div&gt;&lt;div&gt;diameterSmall&lt;/div&gt;&lt;div&gt;diameterLarge&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="VehicleVariabilityModel-150__Model-PartsTree-DiameterChoices" connectable="0">
+          <mxGeometry x="0" y="49" width="148" height="57" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleVariabilityModel-150__Model-PartsTree-EngineChoices" value="«variation» «part def»&lt;br&gt;&lt;b&gt;EngineChoices&lt;/b&gt;" style="rounded=0;arcSize=19;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="VehicleVariabilityModel-150__Model-PartsTree">
+          <mxGeometry x="131.7" y="208" width="127" height="106" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleVariabilityModel-150__Model-PartsTree-EngineChoices--items-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="VehicleVariabilityModel-150__Model-PartsTree-EngineChoices" connectable="0">
+          <mxGeometry x="0" y="47" width="127" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleVariabilityModel-150__Model-PartsTree-EngineChoices--items" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;items&lt;/div&gt;&lt;div&gt;4cylEngine&lt;/div&gt;&lt;div&gt;6cylEngine&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="VehicleVariabilityModel-150__Model-PartsTree-EngineChoices" connectable="0">
+          <mxGeometry x="0" y="49" width="127" height="57" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleVariabilityModel-150__Model-PartsTree-vehicleFamily" value="«part»&lt;br&gt;&lt;b&gt;&lt;i&gt;vehicleFamily&lt;/i&gt;&lt;/b&gt;" style="rounded=1;arcSize=22;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="VehicleVariabilityModel-150__Model-PartsTree">
+          <mxGeometry x="241.3" y="77" width="120" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleVariabilityModel-150__Model-PartsTree-vehicleFamily--parts-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="VehicleVariabilityModel-150__Model-PartsTree-vehicleFamily" connectable="0">
+          <mxGeometry x="0" y="47" width="120" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleVariabilityModel-150__Model-PartsTree-vehicleFamily--parts" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;parts&lt;/div&gt;&lt;div&gt;:&amp;gt;&amp;gt; sunroof&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="VehicleVariabilityModel-150__Model-PartsTree-vehicleFamily" connectable="0">
+          <mxGeometry x="0" y="49" width="120" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleVariabilityModel-150__Model-ActionTree" value="«package»&lt;br&gt;&lt;b&gt;ActionTree&lt;/b&gt;" style="shape=folder;tabWidth=40;tabHeight=10;tabPosition=left;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=14;fillColor=#fafafa;strokeColor=#000000;fontSize=12;container=1;collapsible=0;recursiveResize=0;" vertex="1" parent="VehicleVariabilityModel-150__Model">
+          <mxGeometry x="16" y="70" width="257" height="187" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleVariabilityModel-150__Model-ActionTree-providePowerFamily" value="«action»&lt;br&gt;&lt;b&gt;providePowerFamily : ProvidePower&lt;/b&gt;" style="rounded=1;arcSize=19;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="VehicleVariabilityModel-150__Model-ActionTree">
+          <mxGeometry x="16" y="65" width="225" height="106" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleVariabilityModel-150__Model-ActionTree-providePowerFamily--actions-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="VehicleVariabilityModel-150__Model-ActionTree-providePowerFamily" connectable="0">
+          <mxGeometry x="0" y="47" width="225" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleVariabilityModel-150__Model-ActionTree-providePowerFamily--actions" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;actions&lt;/div&gt;&lt;div&gt;generateTorque : GenerateTorque&lt;/div&gt;&lt;div&gt;amplifyTorque : AmplifyTorque&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="VehicleVariabilityModel-150__Model-ActionTree-providePowerFamily" connectable="0">
+          <mxGeometry x="0" y="49" width="225" height="57" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleVariabilityModel-100__Model" value="«package»&lt;br&gt;&lt;b&gt;100% Model&lt;/b&gt;" style="shape=folder;tabWidth=40;tabHeight=10;tabPosition=left;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=14;fillColor=#fafafa;strokeColor=#000000;fontSize=12;container=1;collapsible=0;recursiveResize=0;" vertex="1" parent="1">
+          <mxGeometry x="1859" y="1535" width="346" height="203" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleVariabilityModel-100__Model-vehicle4Cyl" value="«part»&lt;br&gt;&lt;b&gt;vehicle4Cyl&lt;/b&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="VehicleVariabilityModel-100__Model">
+          <mxGeometry x="16" y="65" width="314" height="122" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleVariabilityModel-100__Model-vehicle4Cyl--parts-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="VehicleVariabilityModel-100__Model-vehicle4Cyl" connectable="0">
+          <mxGeometry x="0" y="47" width="314" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleVariabilityModel-100__Model-vehicle4Cyl--parts" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;parts&lt;/div&gt;&lt;div&gt;:&amp;gt;&amp;gt; engine = engine :: '4cylEngine'&lt;/div&gt;&lt;div&gt;:&amp;gt;&amp;gt; transmission = transmission :: manualTransmission&lt;/div&gt;&lt;div&gt;:&amp;gt;&amp;gt; sunroof = sunroof :: withoutSunroof&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="VehicleVariabilityModel-100__Model-vehicle4Cyl" connectable="0">
+          <mxGeometry x="0" y="49" width="314" height="73" as="geometry"/>
+        </mxCell>
+        <mxCell id="typing-VehicleVariabilityModel-DesignModel-PartsTree-vehicle-VehicleVariabilityModel-DesignModel-PartDefinitions-Vehicle" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;dashed=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="VehicleVariabilityModel-DesignModel-PartsTree-vehicle" target="VehicleVariabilityModel-DesignModel-PartDefinitions-Vehicle">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1895.3" y="174"/>
+              <mxPoint x="2337.7" y="174"/>
+              <mxPoint x="2337.7" y="788"/>
+              <mxPoint x="2240.7" y="788"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-VehicleVariabilityModel-DesignModel-PartsTree-vehicle-VehicleVariabilityModel-DesignModel-PartDefinitions-Engine-engine__1_" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;exitX=0.4333;exitY=1;exitDx=0;exitDy=0;entryX=0.1208;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="VehicleVariabilityModel-DesignModel-PartsTree-vehicle" target="VehicleVariabilityModel-DesignModel-PartDefinitions-Engine">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-VehicleVariabilityModel-DesignModel-PartsTree-vehicle-VehicleVariabilityModel-DesignModel-PartDefinitions-Engine-engine__1_-endlabel" value="engine [1]" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="composition-VehicleVariabilityModel-DesignModel-PartsTree-vehicle-VehicleVariabilityModel-DesignModel-PartDefinitions-Engine-engine__1_">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="30.5" y="-13.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-VehicleVariabilityModel-DesignModel-PartsTree-vehicle-VehicleVariabilityModel-DesignModel-PartDefinitions-Transmission-transmission__1_" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;exitX=0.2;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="VehicleVariabilityModel-DesignModel-PartsTree-vehicle" target="VehicleVariabilityModel-DesignModel-PartDefinitions-Transmission">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1859.3" y="354"/>
+              <mxPoint x="1872.3" y="354"/>
+              <mxPoint x="1872.3" y="585"/>
+              <mxPoint x="1342" y="585"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-VehicleVariabilityModel-DesignModel-PartsTree-vehicle-VehicleVariabilityModel-DesignModel-PartDefinitions-Transmission-transmission__1_-endlabel" value="transmission [1]" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="composition-VehicleVariabilityModel-DesignModel-PartsTree-vehicle-VehicleVariabilityModel-DesignModel-PartDefinitions-Transmission-transmission__1_">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="-45" y="-13.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-VehicleVariabilityModel-DesignModel-PartsTree-vehicle-VehicleVariabilityModel-DesignModel-PartDefinitions-Sunroof-sunroof__0..1_" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;exitX=0.6;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="VehicleVariabilityModel-DesignModel-PartsTree-vehicle" target="VehicleVariabilityModel-DesignModel-PartDefinitions-Sunroof">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1907.3" y="530"/>
+              <mxPoint x="2088.7" y="530"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-VehicleVariabilityModel-DesignModel-PartsTree-vehicle-VehicleVariabilityModel-DesignModel-PartDefinitions-Sunroof-sunroof__0..1_-endlabel" value="sunroof [0..1]" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="composition-VehicleVariabilityModel-DesignModel-PartsTree-vehicle-VehicleVariabilityModel-DesignModel-PartDefinitions-Sunroof-sunroof__0..1_">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="38.5" y="-13.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="typing-VehicleVariabilityModel-DesignModel-PartsTree-engine-VehicleVariabilityModel-DesignModel-PartDefinitions-Engine" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;dashed=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.6667;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="VehicleVariabilityModel-DesignModel-PartsTree-engine" target="VehicleVariabilityModel-DesignModel-PartDefinitions-Engine">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1731.3" y="164"/>
+              <mxPoint x="2347.7" y="164"/>
+              <mxPoint x="2347.7" y="798"/>
+              <mxPoint x="1962.7" y="798"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-VehicleVariabilityModel-DesignModel-PartsTree-engine-VehicleVariabilityModel-DesignModel-PartDefinitions-Cylinder-cylinder__2..__" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="VehicleVariabilityModel-DesignModel-PartsTree-engine" target="VehicleVariabilityModel-DesignModel-PartDefinitions-Cylinder">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1731.3" y="520"/>
+              <mxPoint x="1499.2" y="520"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-VehicleVariabilityModel-DesignModel-PartsTree-engine-VehicleVariabilityModel-DesignModel-PartDefinitions-Cylinder-cylinder__2..__-endlabel" value="cylinder [2..*]" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="composition-VehicleVariabilityModel-DesignModel-PartsTree-engine-VehicleVariabilityModel-DesignModel-PartDefinitions-Cylinder-cylinder__2..__">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="38" y="-13.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="subsetting-VehicleVariabilityModel-DesignModel-PartsTree-4cylEngine-VehicleVariabilityModel-DesignModel-PartsTree-engine" value="{subsets}" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;exitX=0.6635;exitY=0;exitDx=0;exitDy=0;entryX=0.0904;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="VehicleVariabilityModel-DesignModel-PartsTree-4cylEngine" target="VehicleVariabilityModel-DesignModel-PartsTree-engine">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-29" y="0" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="subsetting-VehicleVariabilityModel-DesignModel-PartsTree-6cylEngine-VehicleVariabilityModel-DesignModel-PartsTree-engine" value="{subsets}" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;exitX=0.3323;exitY=0;exitDx=0;exitDy=0;entryX=0.9136;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="VehicleVariabilityModel-DesignModel-PartsTree-6cylEngine" target="VehicleVariabilityModel-DesignModel-PartsTree-engine">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="29" y="0" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="typing-VehicleVariabilityModel-DesignModel-PartsTree-transmission-VehicleVariabilityModel-DesignModel-PartDefinitions-Transmission" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;dashed=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="VehicleVariabilityModel-DesignModel-PartsTree-transmission" target="VehicleVariabilityModel-DesignModel-PartDefinitions-Transmission">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1377.5" y="174"/>
+              <mxPoint x="1142" y="174"/>
+              <mxPoint x="1142" y="788"/>
+              <mxPoint x="1284" y="788"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="subsetting-VehicleVariabilityModel-DesignModel-PartsTree-manualTransmission-VehicleVariabilityModel-DesignModel-PartsTree-transmission" value="{subsets}" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;exitX=0.0954;exitY=0;exitDx=0;exitDy=0;entryX=0.9438;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="VehicleVariabilityModel-DesignModel-PartsTree-manualTransmission" target="VehicleVariabilityModel-DesignModel-PartsTree-transmission">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="29" y="0" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="subsetting-VehicleVariabilityModel-DesignModel-PartsTree-automaticTransmission-VehicleVariabilityModel-DesignModel-PartsTree-transmission" value="{subsets}" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.3333;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="VehicleVariabilityModel-DesignModel-PartsTree-automaticTransmission" target="VehicleVariabilityModel-DesignModel-PartsTree-transmission">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-27" y="7.2" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="typing-VehicleVariabilityModel-DesignModel-ActionTree-generateTorque4Cyl-VehicleVariabilityModel-DesignModel-ActionDefinitions-GenerateTorque" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;dashed=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.6667;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="VehicleVariabilityModel-DesignModel-ActionTree-generateTorque4Cyl" target="VehicleVariabilityModel-DesignModel-ActionDefinitions-GenerateTorque">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="typing-VehicleVariabilityModel-DesignModel-ActionTree-generateTorque6Cyl-VehicleVariabilityModel-DesignModel-ActionDefinitions-GenerateTorque" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;dashed=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.3333;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="VehicleVariabilityModel-DesignModel-ActionTree-generateTorque6Cyl" target="VehicleVariabilityModel-DesignModel-ActionDefinitions-GenerateTorque">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="736" y="550"/>
+              <mxPoint x="956" y="550"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="typing-VehicleVariabilityModel-DesignModel-ActionTree-amplifyTorqueManual-VehicleVariabilityModel-DesignModel-ActionDefinitions-AmplifyTorque" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;dashed=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.6667;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="VehicleVariabilityModel-DesignModel-ActionTree-amplifyTorqueManual" target="VehicleVariabilityModel-DesignModel-ActionDefinitions-AmplifyTorque">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="478.5" y="540"/>
+              <mxPoint x="856" y="540"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="typing-VehicleVariabilityModel-DesignModel-ActionTree-amplifyTorqueAutomatic-VehicleVariabilityModel-DesignModel-ActionDefinitions-AmplifyTorque" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;dashed=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.3333;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="VehicleVariabilityModel-DesignModel-ActionTree-amplifyTorqueAutomatic" target="VehicleVariabilityModel-DesignModel-ActionDefinitions-AmplifyTorque">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="216" y="530"/>
+              <mxPoint x="816" y="530"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="specialization-VehicleVariabilityModel-150__Model-PartsTree-DiameterChoices-VehicleVariabilityModel-DesignModel-PartDefinitions-Diameter" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="VehicleVariabilityModel-150__Model-PartsTree-DiameterChoices" target="VehicleVariabilityModel-DesignModel-PartDefinitions-Diameter">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="specialization-VehicleVariabilityModel-150__Model-PartsTree-EngineChoices-VehicleVariabilityModel-DesignModel-PartDefinitions-Engine" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;exitX=0.4974;exitY=0;exitDx=0;exitDy=0;entryX=0.1824;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="VehicleVariabilityModel-150__Model-PartsTree-EngineChoices" target="VehicleVariabilityModel-DesignModel-PartDefinitions-Engine">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="subsetting-VehicleVariabilityModel-150__Model-PartsTree-vehicleFamily-VehicleVariabilityModel-DesignModel-PartsTree-vehicle" value="{subsets}" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.8;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="VehicleVariabilityModel-150__Model-PartsTree-vehicleFamily" target="VehicleVariabilityModel-DesignModel-PartsTree-vehicle">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-294.8" y="206" as="offset"/>
+            <Array as="points">
+              <mxPoint x="2002" y="859"/>
+              <mxPoint x="2327" y="859"/>
+              <mxPoint x="2326.7" y="520"/>
+              <mxPoint x="1931.3" y="520"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-VehicleVariabilityModel-150__Model-PartsTree-vehicleFamily-VehicleVariabilityModel-150__Model-PartsTree-EngineChoices-____engine__1_" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.9213;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="VehicleVariabilityModel-150__Model-PartsTree-vehicleFamily" target="VehicleVariabilityModel-150__Model-PartsTree-EngineChoices">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1972.3" y="1220"/>
+              <mxPoint x="1949.7" y="1220"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-VehicleVariabilityModel-150__Model-PartsTree-vehicleFamily-VehicleVariabilityModel-150__Model-PartsTree-EngineChoices-____engine__1_-endlabel" value=":&amp;gt;&amp;gt; engine [1]" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="composition-VehicleVariabilityModel-150__Model-PartsTree-vehicleFamily-VehicleVariabilityModel-150__Model-PartsTree-EngineChoices-____engine__1_">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="40" y="-13.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-VehicleVariabilityModel-150__Model-PartsTree-vehicleFamily-VehicleVariabilityModel-DesignModel-PartDefinitions-Transmission-____transmission__1_" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="VehicleVariabilityModel-150__Model-PartsTree-vehicleFamily" target="VehicleVariabilityModel-DesignModel-PartDefinitions-Transmission">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2002" y="1425"/>
+              <mxPoint x="28" y="1425"/>
+              <mxPoint x="28" y="54"/>
+              <mxPoint x="1226" y="54"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-VehicleVariabilityModel-150__Model-PartsTree-vehicleFamily-VehicleVariabilityModel-DesignModel-PartDefinitions-Transmission-____transmission__1_-endlabel" value=":&amp;gt;&amp;gt; transmission [1]" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="composition-VehicleVariabilityModel-150__Model-PartsTree-vehicleFamily-VehicleVariabilityModel-DesignModel-PartDefinitions-Transmission-____transmission__1_">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="54" y="-30.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="typing-VehicleVariabilityModel-150__Model-ActionTree-providePowerFamily-VehicleVariabilityModel-DesignModel-ActionDefinitions-ProvidePower" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;dashed=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="VehicleVariabilityModel-150__Model-ActionTree-providePowerFamily" target="VehicleVariabilityModel-DesignModel-ActionDefinitions-ProvidePower">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1552.5" y="964"/>
+              <mxPoint x="1553" y="934"/>
+              <mxPoint x="64" y="934"/>
+              <mxPoint x="64" y="520"/>
+              <mxPoint x="696" y="520"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="subsetting-VehicleVariabilityModel-100__Model-vehicle4Cyl-VehicleVariabilityModel-150__Model-PartsTree-vehicleFamily" value="{subsets}" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.75;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="VehicleVariabilityModel-100__Model-vehicle4Cyl" target="VehicleVariabilityModel-150__Model-PartsTree-vehicleFamily">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="29.8" y="59.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,278 @@
+<mxfile host="sysml-v2-render" agent="sysml-v2-render" version="24.7.17" compressed="false">
+  <diagram id="EVSample" name="EVSample">
+    <mxGraphModel dx="0" dy="0" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2530" pageHeight="1040" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="frame" value="&lt;b&gt;gv [package] EVSample&lt;/b&gt;" style="shape=umlFrame;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=4;width=160;height=26;fillColor=none;strokeColor=#000000;fontSize=12;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="0" y="0" width="2508" height="1013" as="geometry"/>
+        </mxCell>
+        <mxCell id="EVSample-ampere_hour" value="«attribute»&lt;br&gt;&lt;b&gt;ampere hour : ElectricChargeUnit&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="847" width="209" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="EVSample-Vehicle" value="«part def»&lt;br&gt;&lt;b&gt;Vehicle&lt;/b&gt;" style="rounded=0;arcSize=22;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="662" y="54" width="122" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="EVSample-Vehicle--attributes-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="EVSample-Vehicle" connectable="0">
+          <mxGeometry x="0" y="47" width="122" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="EVSample-Vehicle--attributes" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;attributes&lt;/div&gt;&lt;div&gt;mass :&amp;gt; ISQ::mass&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="EVSample-Vehicle" connectable="0">
+          <mxGeometry x="0" y="49" width="122" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="EVSample-Battery" value="«part def»&lt;br&gt;&lt;b&gt;Battery&lt;/b&gt;" style="rounded=0;arcSize=14;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="480" width="218" height="138" as="geometry"/>
+        </mxCell>
+        <mxCell id="EVSample-Battery--attributes-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="EVSample-Battery" connectable="0">
+          <mxGeometry x="0" y="47" width="218" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="EVSample-Battery--attributes" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;attributes&lt;/div&gt;&lt;div&gt;baseVoltage :&amp;gt; ISQ::electricPotential&lt;/div&gt;&lt;div&gt;socInit : ScalarValues::Real&lt;/div&gt;&lt;div&gt;capacity :&amp;gt; ISQ::electricCharge&lt;/div&gt;&lt;div&gt;internalResistance :&amp;gt; ISQ::resistance&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="EVSample-Battery" connectable="0">
+          <mxGeometry x="0" y="49" width="218" height="89" as="geometry"/>
+        </mxCell>
+        <mxCell id="EVSample-Motor" value="«part def»&lt;br&gt;&lt;b&gt;Motor&lt;/b&gt;" style="rounded=0;arcSize=19;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="286" y="480" width="150" height="106" as="geometry"/>
+        </mxCell>
+        <mxCell id="EVSample-Motor--attributes-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="EVSample-Motor" connectable="0">
+          <mxGeometry x="0" y="47" width="150" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="EVSample-Motor--attributes" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;attributes&lt;/div&gt;&lt;div&gt;motR :&amp;gt; ISQ::resistance&lt;/div&gt;&lt;div&gt;motL :&amp;gt; ISQ::inductance&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="EVSample-Motor" connectable="0">
+          <mxGeometry x="0" y="49" width="150" height="57" as="geometry"/>
+        </mxCell>
+        <mxCell id="EVSample-Tire" value="«part def»&lt;br&gt;&lt;b&gt;Tire&lt;/b&gt;" style="rounded=0;arcSize=19;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="476" y="480" width="198" height="106" as="geometry"/>
+        </mxCell>
+        <mxCell id="EVSample-Tire--attributes-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="EVSample-Tire" connectable="0">
+          <mxGeometry x="0" y="47" width="198" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="EVSample-Tire--attributes" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;attributes&lt;/div&gt;&lt;div&gt;radius :&amp;gt; ISQ::length&lt;/div&gt;&lt;div&gt;moment :&amp;gt; ISQ::momentOfInertia&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="EVSample-Tire" connectable="0">
+          <mxGeometry x="0" y="49" width="198" height="57" as="geometry"/>
+        </mxCell>
+        <mxCell id="EVSample-VehicleRequirement" value="«requirement def»&lt;br&gt;&lt;b&gt;VehicleRequirement&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1131" y="97" width="135" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="EVSample-VehicleAnalysis" value="«analysis case def»&lt;br&gt;&lt;b&gt;VehicleAnalysis&lt;/b&gt;" style="rounded=0;arcSize=22;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1869" y="54" width="245" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="EVSample-VehicleAnalysis--requirements-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="EVSample-VehicleAnalysis" connectable="0">
+          <mxGeometry x="0" y="47" width="245" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="EVSample-VehicleAnalysis--requirements" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;requirements&lt;/div&gt;&lt;div&gt;vehicleRequirement : VehicleRequirement&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="EVSample-VehicleAnalysis" connectable="0">
+          <mxGeometry x="0" y="49" width="245" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="EVSample-RangeRequirement" value="«requirement def»&lt;br&gt;&lt;b&gt;RangeRequirement&lt;/b&gt;" style="rounded=0;arcSize=19;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="908" y="204" width="177" height="106" as="geometry"/>
+        </mxCell>
+        <mxCell id="EVSample-RangeRequirement--attributes-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="EVSample-RangeRequirement" connectable="0">
+          <mxGeometry x="0" y="47" width="177" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="EVSample-RangeRequirement--attributes" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;attributes&lt;/div&gt;&lt;div&gt;actualRange : LengthValue&lt;/div&gt;&lt;div&gt;requiredRange : LengthValue&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="EVSample-RangeRequirement" connectable="0">
+          <mxGeometry x="0" y="49" width="177" height="57" as="geometry"/>
+        </mxCell>
+        <mxCell id="EVSample-RangeAnalysis" value="«analysis case def»&lt;br&gt;&lt;b&gt;RangeAnalysis&lt;/b&gt;" style="rounded=0;arcSize=22;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1552" y="204" width="255" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="EVSample-RangeAnalysis--requirements-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="EVSample-RangeAnalysis" connectable="0">
+          <mxGeometry x="0" y="47" width="255" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="EVSample-RangeAnalysis--requirements" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;requirements&lt;/div&gt;&lt;div&gt;:&amp;gt;&amp;gt; rangeRequirement : RangeRequirement&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="EVSample-RangeAnalysis" connectable="0">
+          <mxGeometry x="0" y="49" width="255" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="EVSample-EfficiencyRequirement" value="«requirement def»&lt;br&gt;&lt;b&gt;EfficiencyRequirement&lt;/b&gt;" style="rounded=0;arcSize=19;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1125" y="204" width="148" height="106" as="geometry"/>
+        </mxCell>
+        <mxCell id="EVSample-EfficiencyRequirement--attributes-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="EVSample-EfficiencyRequirement" connectable="0">
+          <mxGeometry x="0" y="47" width="148" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="EVSample-EfficiencyRequirement--attributes" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;attributes&lt;/div&gt;&lt;div&gt;actualEfficiency&lt;/div&gt;&lt;div&gt;requiredEfficiency&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="EVSample-EfficiencyRequirement" connectable="0">
+          <mxGeometry x="0" y="49" width="148" height="57" as="geometry"/>
+        </mxCell>
+        <mxCell id="EVSample-EfficiencyAnalysis" value="«analysis case def»&lt;br&gt;&lt;b&gt;EfficiencyAnalysis&lt;/b&gt;" style="rounded=0;arcSize=22;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1847" y="204" width="290" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="EVSample-EfficiencyAnalysis--requirements-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="EVSample-EfficiencyAnalysis" connectable="0">
+          <mxGeometry x="0" y="47" width="290" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="EVSample-EfficiencyAnalysis--requirements" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;requirements&lt;/div&gt;&lt;div&gt;:&amp;gt;&amp;gt; efficiencyRequirement : EfficiencyRequirement&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="EVSample-EfficiencyAnalysis" connectable="0">
+          <mxGeometry x="0" y="49" width="290" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="EVSample-MaxSpeedRequirement" value="«requirement def»&lt;br&gt;&lt;b&gt;MaxSpeedRequirement&lt;/b&gt;" style="rounded=0;arcSize=19;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1313" y="204" width="199" height="106" as="geometry"/>
+        </mxCell>
+        <mxCell id="EVSample-MaxSpeedRequirement--attributes-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="EVSample-MaxSpeedRequirement" connectable="0">
+          <mxGeometry x="0" y="47" width="199" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="EVSample-MaxSpeedRequirement--attributes" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;attributes&lt;/div&gt;&lt;div&gt;actualMaxSpeed :&amp;gt; ISQ::speed&lt;/div&gt;&lt;div&gt;requiredMaxSpeed :&amp;gt; ISQ::speed&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="EVSample-MaxSpeedRequirement" connectable="0">
+          <mxGeometry x="0" y="49" width="199" height="57" as="geometry"/>
+        </mxCell>
+        <mxCell id="EVSample-MaxSpeedAnalysis" value="«analysis case def»&lt;br&gt;&lt;b&gt;MaxSpeedAnalysis&lt;/b&gt;" style="rounded=0;arcSize=22;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="2177" y="204" width="303" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="EVSample-MaxSpeedAnalysis--requirements-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="EVSample-MaxSpeedAnalysis" connectable="0">
+          <mxGeometry x="0" y="47" width="303" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="EVSample-MaxSpeedAnalysis--requirements" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;requirements&lt;/div&gt;&lt;div&gt;:&amp;gt;&amp;gt; maxSpeedRequirement : MaxSpeedRequirement&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="EVSample-MaxSpeedAnalysis" connectable="0">
+          <mxGeometry x="0" y="49" width="303" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="EVSample-vehicle" value="«part»&lt;br&gt;&lt;b&gt;vehicle : Vehicle&lt;/b&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="577" y="204" width="291" height="165" as="geometry"/>
+        </mxCell>
+        <mxCell id="EVSample-vehicle--attributes-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="EVSample-vehicle" connectable="0">
+          <mxGeometry x="0" y="47" width="291" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="EVSample-vehicle--attributes" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;attributes&lt;/div&gt;&lt;div&gt;:&amp;gt;&amp;gt; mass = 1000 [kg]&lt;/div&gt;&lt;div&gt;airFrictionCoefficient = 0.2&lt;/div&gt;&lt;div&gt;efficiency&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="EVSample-vehicle" connectable="0">
+          <mxGeometry x="0" y="49" width="291" height="73" as="geometry"/>
+        </mxCell>
+        <mxCell id="EVSample-vehicle--actions-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="EVSample-vehicle" connectable="0">
+          <mxGeometry x="0" y="122" width="291" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="EVSample-vehicle--actions" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;actions&lt;/div&gt;&lt;div&gt;vehicleBehavior : ContinuousStateSpaceDynamics&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="EVSample-vehicle" connectable="0">
+          <mxGeometry x="0" y="124" width="291" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="EVSample-vehicle_compact" value="«part»&lt;br&gt;&lt;b&gt;vehicle_compact&lt;/b&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="705" y="678" width="126" height="133" as="geometry"/>
+        </mxCell>
+        <mxCell id="EVSample-vehicle_compact--parts-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="EVSample-vehicle_compact" connectable="0">
+          <mxGeometry x="0" y="47" width="126" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="EVSample-vehicle_compact--parts" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;parts&lt;/div&gt;&lt;div&gt;:&amp;gt;&amp;gt; tire&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="EVSample-vehicle_compact" connectable="0">
+          <mxGeometry x="0" y="49" width="126" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="EVSample-vehicle_compact--attributes-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="EVSample-vehicle_compact" connectable="0">
+          <mxGeometry x="0" y="90" width="126" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="EVSample-vehicle_compact--attributes" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;attributes&lt;/div&gt;&lt;div&gt;:&amp;gt;&amp;gt; mass = 800 [kg]&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="EVSample-vehicle_compact" connectable="0">
+          <mxGeometry x="0" y="92" width="126" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="EVSample-smallEVRangeContext" value="«part»&lt;br&gt;&lt;b&gt;smallEVRangeContext&lt;/b&gt;" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="261" y="847" width="442" height="138" as="geometry"/>
+        </mxCell>
+        <mxCell id="EVSample-smallEVRangeContext--requirements-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="EVSample-smallEVRangeContext" connectable="0">
+          <mxGeometry x="0" y="47" width="442" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="EVSample-smallEVRangeContext--requirements" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;requirements&lt;/div&gt;&lt;div&gt;smallEVRequirement : VehicleRequirement&lt;/div&gt;&lt;div&gt;rangeRequirementSmall : RangeRequirement :&amp;gt; smallEVRequirement&lt;/div&gt;&lt;div&gt;efficiencyRequirementSmall : EfficiencyRequirement :&amp;gt; smallEVRequirement&lt;/div&gt;&lt;div&gt;maxSpeedRequirementSmall : MaxSpeedRequirement :&amp;gt; smallEVRequirement&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="EVSample-smallEVRangeContext" connectable="0">
+          <mxGeometry x="0" y="49" width="442" height="89" as="geometry"/>
+        </mxCell>
+        <mxCell id="EVSample-vehicle_large" value="«part»&lt;br&gt;&lt;b&gt;vehicle_large&lt;/b&gt;" style="rounded=1;arcSize=15;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="871" y="678" width="133" height="133" as="geometry"/>
+        </mxCell>
+        <mxCell id="EVSample-vehicle_large--parts-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="EVSample-vehicle_large" connectable="0">
+          <mxGeometry x="0" y="47" width="133" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="EVSample-vehicle_large--parts" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;parts&lt;/div&gt;&lt;div&gt;:&amp;gt;&amp;gt; tire&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="EVSample-vehicle_large" connectable="0">
+          <mxGeometry x="0" y="49" width="133" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="EVSample-vehicle_large--attributes-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="EVSample-vehicle_large" connectable="0">
+          <mxGeometry x="0" y="90" width="133" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="EVSample-vehicle_large--attributes" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;attributes&lt;/div&gt;&lt;div&gt;:&amp;gt;&amp;gt; mass = 1100 [kg]&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="EVSample-vehicle_large" connectable="0">
+          <mxGeometry x="0" y="92" width="133" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="EVSample-largeEVRangeContext" value="«part»&lt;br&gt;&lt;b&gt;largeEVRangeContext&lt;/b&gt;" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="727" y="847" width="442" height="138" as="geometry"/>
+        </mxCell>
+        <mxCell id="EVSample-largeEVRangeContext--requirements-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="EVSample-largeEVRangeContext" connectable="0">
+          <mxGeometry x="0" y="47" width="442" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="EVSample-largeEVRangeContext--requirements" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;requirements&lt;/div&gt;&lt;div&gt;largeEVRequirement : VehicleRequirement&lt;/div&gt;&lt;div&gt;rangeRequirementLarge : RangeRequirement :&amp;gt; largeEVRequirement&lt;/div&gt;&lt;div&gt;efficiencyRequirementLarge : EfficiencyRequirement :&amp;gt; largeEVRequirement&lt;/div&gt;&lt;div&gt;maxSpeedRequirementLarge : MaxSpeedRequirement :&amp;gt; largeEVRequirement&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="EVSample-largeEVRangeContext" connectable="0">
+          <mxGeometry x="0" y="49" width="442" height="89" as="geometry"/>
+        </mxCell>
+        <mxCell id="specialization-EVSample-RangeRequirement-EVSample-VehicleRequirement" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;exitX=0.5028;exitY=0;exitDx=0;exitDy=0;entryX=0.2815;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="EVSample-RangeRequirement" target="EVSample-VehicleRequirement">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="997" y="174"/>
+              <mxPoint x="1169" y="174"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="specialization-EVSample-RangeAnalysis-EVSample-VehicleAnalysis" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;exitX=0.502;exitY=0;exitDx=0;exitDy=0;entryX=0.2653;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="EVSample-RangeAnalysis" target="EVSample-VehicleAnalysis">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1680" y="174"/>
+              <mxPoint x="1934" y="174"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="specialization-EVSample-EfficiencyRequirement-EVSample-VehicleRequirement" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5037;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="EVSample-EfficiencyRequirement" target="EVSample-VehicleRequirement">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="specialization-EVSample-EfficiencyAnalysis-EVSample-VehicleAnalysis" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.502;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="EVSample-EfficiencyAnalysis" target="EVSample-VehicleAnalysis">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="specialization-EVSample-MaxSpeedRequirement-EVSample-VehicleRequirement" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;exitX=0.5025;exitY=0;exitDx=0;exitDy=0;entryX=0.7185;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="EVSample-MaxSpeedRequirement" target="EVSample-VehicleRequirement">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1413" y="174"/>
+              <mxPoint x="1228" y="174"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="specialization-EVSample-MaxSpeedAnalysis-EVSample-VehicleAnalysis" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;exitX=0.5017;exitY=0;exitDx=0;exitDy=0;entryX=0.7347;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="EVSample-MaxSpeedAnalysis" target="EVSample-VehicleAnalysis">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2329" y="174"/>
+              <mxPoint x="2049" y="174"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="typing-EVSample-vehicle-EVSample-Vehicle" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;dashed=1;exitX=0.5017;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="EVSample-vehicle" target="EVSample-Vehicle">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-EVSample-vehicle-EVSample-Battery-battery" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;exitX=0.1856;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="EVSample-vehicle" target="EVSample-Battery">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="631" y="399"/>
+              <mxPoint x="137" y="399"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-EVSample-vehicle-EVSample-Battery-battery-endlabel" value="battery" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="composition-EVSample-vehicle-EVSample-Battery-battery">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="23" y="-13.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-EVSample-vehicle-EVSample-Motor-motor" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;exitX=0.3436;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="EVSample-vehicle" target="EVSample-Motor">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="677" y="415"/>
+              <mxPoint x="361" y="415"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-EVSample-vehicle-EVSample-Motor-motor-endlabel" value="motor" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="composition-EVSample-vehicle-EVSample-Motor-motor">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="20.5" y="-13.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-EVSample-vehicle-EVSample-Tire-tire" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;exitX=0.5017;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="EVSample-vehicle" target="EVSample-Tire">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="723" y="431"/>
+              <mxPoint x="575" y="431"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-EVSample-vehicle-EVSample-Tire-tire-endlabel" value="tire" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="composition-EVSample-vehicle-EVSample-Tire-tire">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="14" y="-13.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="subsetting-EVSample-vehicle_compact-EVSample-vehicle" value="{subsets}" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.6564;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="EVSample-vehicle_compact" target="EVSample-vehicle">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-29" y="16" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="subsetting-EVSample-vehicle_large-EVSample-vehicle" value="{subsets}" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;exitX=0.5038;exitY=0;exitDx=0;exitDy=0;entryX=0.8144;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="EVSample-vehicle_large" target="EVSample-vehicle">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="30" y="-46" as="offset"/>
+            <Array as="points">
+              <mxPoint x="938" y="648"/>
+              <mxPoint x="814" y="648"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

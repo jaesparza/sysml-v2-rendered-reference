@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1087" height="709" viewBox="0 0 1087 709" font-family="Helvetica, Arial, sans-serif" font-size="12">
+<rect x="0" y="0" width="1087" height="709" fill="#ffffff"/>
+<g id="frame" class="frame"><rect x="1" y="1" width="1085" height="707" fill="none" stroke="#000000" stroke-width="1"/>
+<path d="M1 27 H180 L190 17 V1" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="9" y="19" font-weight="bold" font-size="12">gv [package] Wheel Package</text></g>
+<g id="content" class="content" transform="translate(17,43)">
+<g id="Wheel_Package-WheelHubAssembly" class="node def">
+<rect x="715" y="12" width="135" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="782.5" y="32" text-anchor="middle" font-size="11">«part def»</text>
+<text x="782.5" y="48" text-anchor="middle" font-weight="bold">WheelHubAssembly</text>
+</g>
+<g id="Wheel_Package-WheelAssembly" class="node def">
+<rect x="322" y="138" width="130" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="387" y="158" text-anchor="middle" font-size="11">«part def»</text>
+<text x="387" y="174" text-anchor="middle" font-weight="bold">WheelAssembly</text>
+</g>
+<g id="Wheel_Package-Tire" class="node def">
+<rect x="12" y="264" width="120" height="90" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="72" y="284" text-anchor="middle" font-size="11">«part def»</text>
+<text x="72" y="300" text-anchor="middle" font-weight="bold">Tire</text>
+<line x1="12" y1="311" x2="132" y2="311" stroke="#000000" stroke-width="1"/>
+<text x="72" y="327" text-anchor="middle" font-size="11" font-style="italic">actions</text>
+<text x="20" y="343">mountTire</text>
+</g>
+<g id="Wheel_Package-TireBead" class="node def">
+<rect x="12" y="464" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="72" y="484" text-anchor="middle" font-size="11">«part def»</text>
+<text x="72" y="500" text-anchor="middle" font-weight="bold">TireBead</text>
+</g>
+<g id="Wheel_Package-PressureSeat" class="node def">
+<rect x="12" y="547" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="72" y="567" text-anchor="middle" font-size="11">«connection def»</text>
+<text x="72" y="583" text-anchor="middle" font-weight="bold">PressureSeat</text>
+</g>
+<g id="Wheel_Package-Wheel" class="node def">
+<rect x="326" y="294.6" width="160" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="406" y="314.6" text-anchor="middle" font-size="11">«part def»</text>
+<text x="406" y="330.6" text-anchor="middle" font-weight="bold">Wheel</text>
+</g>
+<g id="Wheel_Package-BandMount" class="node def">
+<rect x="156" y="547" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="216" y="567" text-anchor="middle" font-size="11">«connection def»</text>
+<text x="216" y="583" text-anchor="middle" font-weight="bold">BandMount</text>
+</g>
+<g id="Wheel_Package-WirelessTirePressureMonitor" class="node def">
+<rect x="300" y="547" width="184" height="90" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="392" y="567" text-anchor="middle" font-size="11">«part def»</text>
+<text x="392" y="583" text-anchor="middle" font-weight="bold">WirelessTirePressureMonitor</text>
+<line x1="300" y1="594" x2="484" y2="594" stroke="#000000" stroke-width="1"/>
+<text x="392" y="610" text-anchor="middle" font-size="11" font-style="italic">actions</text>
+<text x="308" y="626">transmitPressure</text>
+</g>
+<g id="Wheel_Package-TireMountingRim" class="node def">
+<rect x="172" y="464" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="232" y="484" text-anchor="middle" font-size="11">«part def»</text>
+<text x="232" y="500" text-anchor="middle" font-weight="bold">TireMountingRim</text>
+</g>
+<g id="Wheel_Package-InflationValve" class="node def">
+<rect x="332" y="464" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="392" y="484" text-anchor="middle" font-size="11">«part def»</text>
+<text x="392" y="500" text-anchor="middle" font-weight="bold">InflationValve</text>
+</g>
+<g id="Wheel_Package-BalanceWeight" class="node def">
+<rect x="492" y="464" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="552" y="484" text-anchor="middle" font-size="11">«part def»</text>
+<text x="552" y="500" text-anchor="middle" font-weight="bold">BalanceWeight</text>
+</g>
+<g id="Wheel_Package-LugBoltMountingHole" class="node def">
+<rect x="661" y="464" width="142" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="732" y="484" text-anchor="middle" font-size="11">«part def»</text>
+<text x="732" y="500" text-anchor="middle" font-weight="bold">LugBoltMountingHole</text>
+</g>
+<g id="Wheel_Package-LugBoltJoint" class="node def">
+<rect x="685" y="138" width="196" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="783" y="158" text-anchor="middle" font-size="11">«part def»</text>
+<text x="783" y="174" text-anchor="middle" font-weight="bold">LugBoltJoint</text>
+</g>
+<g id="Wheel_Package-Hub" class="node def">
+<rect x="921" y="138" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="981" y="158" text-anchor="middle" font-size="11">«part def»</text>
+<text x="981" y="174" text-anchor="middle" font-weight="bold">Hub</text>
+</g>
+<g id="Wheel_Package-LugBoltThreadableHole" class="node def">
+<rect x="774" y="279" width="154" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="851" y="299" text-anchor="middle" font-size="11">«part def»</text>
+<text x="851" y="315" text-anchor="middle" font-weight="bold">LugBoltThreadableHole</text>
+</g>
+<g id="composition-Wheel_Package-WheelHubAssembly-Wheel_Package-WheelAssembly-wheel__1_" class="edge composition">
+<polyline points="753,59 753,89 387,89 387,138" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="753,59 758,65 753,71 748,65" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="415.5" y="129" text-anchor="middle" font-size="11">wheel [1]</text>
+</g>
+<g id="composition-Wheel_Package-WheelHubAssembly-Wheel_Package-LugBoltJoint-lugBoltJoints__5_" class="edge composition">
+<polyline points="783,59 783,138" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="783,59 788,65 783,71 778,65" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="828" y="129" text-anchor="middle" font-size="11">lugBoltJoints [5]</text>
+</g>
+<g id="composition-Wheel_Package-WheelHubAssembly-Wheel_Package-Hub-hub__1_" class="edge composition">
+<polyline points="812,59 812,89 981,89 981,138" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="812,59 817,65 812,71 807,65" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="1004" y="129" text-anchor="middle" font-size="11">hub [1]</text>
+</g>
+<g id="composition-Wheel_Package-WheelAssembly-Wheel_Package-Tire-t__1_" class="edge composition">
+<polyline points="368,185 368,215 72,215 72,264" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="368,185 373,191 368,197 363,191" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="87.5" y="255" text-anchor="middle" font-size="11">t [1]</text>
+</g>
+<g id="composition-Wheel_Package-WheelAssembly-Wheel_Package-Wheel-w__1_" class="edge composition">
+<polyline points="406,185 406,294.6" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="406,185 411,191 406,197 401,191" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="424" y="285.6" text-anchor="middle" font-size="11">w [1]</text>
+</g>
+<g id="composition-Wheel_Package-Tire-Wheel_Package-TireBead-bead__2_" class="edge composition">
+<polyline points="72,354 72,464" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="72,354 77,360 72,366 67,360" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="98" y="455" text-anchor="middle" font-size="11">bead [2]</text>
+</g>
+<g id="composition-Wheel_Package-Wheel-Wheel_Package-TireMountingRim-rim__2_" class="edge composition">
+<polyline points="363,341.6 363,384 232,384 232,464" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="363,341.6 368,347.6 363,353.6 358,347.6" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="253.5" y="455" text-anchor="middle" font-size="11">rim [2]</text>
+</g>
+<g id="composition-Wheel_Package-Wheel-Wheel_Package-InflationValve-v__1_" class="edge composition">
+<polyline points="392,341.6 392,464" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="392,341.6 397,347.6 392,353.6 387,347.6" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="408.5" y="455" text-anchor="middle" font-size="11">v [1]</text>
+</g>
+<g id="composition-Wheel_Package-Wheel-Wheel_Package-BalanceWeight-weight__0..6_" class="edge composition">
+<polyline points="420,341.6 420,400 552,400 552,464" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="420,341.6 425,347.6 420,353.6 415,347.6" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="588" y="455" text-anchor="middle" font-size="11">weight [0..6]</text>
+</g>
+<g id="composition-Wheel_Package-Wheel-Wheel_Package-LugBoltMountingHole-mountingHoles__5_" class="edge composition">
+<polyline points="449,341.6 449,384 671,384 671,464" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="449,341.6 454,347.6 449,353.6 444,347.6" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="620.5" y="438" text-anchor="middle" font-size="11">mountingHoles [5]</text>
+</g>
+<g id="reference-Wheel_Package-LugBoltJoint-Wheel_Package-LugBoltMountingHole-mountingHole__1_" class="edge reference">
+<polyline points="753,185 753,464" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="753,185 758,191 753,197 748,191" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="801" y="455" text-anchor="middle" font-size="11">mountingHole [1]</text>
+</g>
+<g id="reference-Wheel_Package-LugBoltJoint-Wheel_Package-LugBoltThreadableHole-threadedHole__1_" class="edge reference">
+<polyline points="820.5,185 820.5,279" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="820.5,185 825.5,191 820.5,197 815.5,191" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="867.5" y="270" text-anchor="middle" font-size="11">threadedHole [1]</text>
+</g>
+<g id="composition-Wheel_Package-Hub-Wheel_Package-LugBoltThreadableHole-h__5_" class="edge composition">
+<polyline points="981,185 981,215 918,215 918,279" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="981,185 986,191 981,197 976,191" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="935" y="270" text-anchor="middle" font-size="11">h [5]</text>
+</g>
+</g></svg>

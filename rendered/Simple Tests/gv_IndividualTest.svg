@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="498" height="564" viewBox="0 0 498 564" font-family="Helvetica, Arial, sans-serif" font-size="12">
+<rect x="0" y="0" width="498" height="564" fill="#ffffff"/>
+<g id="frame" class="frame"><rect x="1" y="1" width="496" height="562" fill="none" stroke="#000000" stroke-width="1"/>
+<path d="M1 27 H170 L180 17 V1" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="9" y="19" font-weight="bold" font-size="12">gv [package] IndividualTest</text></g>
+<g id="content" class="content" transform="translate(17,43)">
+<g id="IndividualTest-IO2" class="node def">
+<rect x="12" y="288" width="120" height="90" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="72" y="308" text-anchor="middle" font-size="11">«occurrence def»</text>
+<text x="72" y="324" text-anchor="middle" font-weight="bold">IO2</text>
+<line x1="12" y1="335" x2="132" y2="335" stroke="#000000" stroke-width="1"/>
+<text x="72" y="351" text-anchor="middle" font-size="11" font-style="italic">items</text>
+<text x="20" y="367">io : IO1</text>
+</g>
+<g id="IndividualTest-II1" class="node def">
+<rect x="156" y="288" width="120" height="90" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="216" y="308" text-anchor="middle" font-size="11">«item def»</text>
+<text x="216" y="324" text-anchor="middle" font-weight="bold">II1</text>
+<line x1="156" y1="335" x2="276" y2="335" stroke="#000000" stroke-width="1"/>
+<text x="216" y="351" text-anchor="middle" font-size="11" font-style="italic">items</text>
+<text x="164" y="367">ii : II1</text>
+</g>
+<g id="IndividualTest-I" class="node def">
+<rect x="12" y="12" width="120" height="90" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="72" y="32" text-anchor="middle" font-size="11">«item def»</text>
+<text x="72" y="48" text-anchor="middle" font-weight="bold">I</text>
+<line x1="12" y1="59" x2="132" y2="59" stroke="#000000" stroke-width="1"/>
+<text x="72" y="75" text-anchor="middle" font-size="11" font-style="italic">parts</text>
+<text x="20" y="91">i : I</text>
+</g>
+<g id="IndividualTest-II2" class="node def">
+<rect x="12" y="162" width="120" height="90" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="72" y="182" text-anchor="middle" font-size="11">«item def»</text>
+<text x="72" y="198" text-anchor="middle" font-weight="bold">II2</text>
+<line x1="12" y1="209" x2="132" y2="209" stroke="#000000" stroke-width="1"/>
+<text x="72" y="225" text-anchor="middle" font-size="11" font-style="italic">items</text>
+<text x="20" y="241">:&gt;&gt; i : II2</text>
+</g>
+<g id="IndividualTest-IP1" class="node def">
+<rect x="300" y="288" width="120" height="90" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="360" y="308" text-anchor="middle" font-size="11">«part def»</text>
+<text x="360" y="324" text-anchor="middle" font-weight="bold">IP1</text>
+<line x1="300" y1="335" x2="420" y2="335" stroke="#000000" stroke-width="1"/>
+<text x="360" y="351" text-anchor="middle" font-size="11" font-style="italic">parts</text>
+<text x="308" y="367">p : IP1</text>
+</g>
+<g id="IndividualTest-P" class="node def">
+<rect x="172" y="12" width="120" height="90" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="232" y="32" text-anchor="middle" font-size="11">«part def»</text>
+<text x="232" y="48" text-anchor="middle" font-weight="bold">P</text>
+<line x1="172" y1="59" x2="292" y2="59" stroke="#000000" stroke-width="1"/>
+<text x="232" y="75" text-anchor="middle" font-size="11" font-style="italic">parts</text>
+<text x="180" y="91">p : P</text>
+</g>
+<g id="IndividualTest-IP2" class="node def">
+<rect x="172" y="162" width="120" height="90" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="232" y="182" text-anchor="middle" font-size="11">«part def»</text>
+<text x="232" y="198" text-anchor="middle" font-weight="bold">IP2</text>
+<line x1="172" y1="209" x2="292" y2="209" stroke="#000000" stroke-width="1"/>
+<text x="232" y="225" text-anchor="middle" font-size="11" font-style="italic">parts</text>
+<text x="180" y="241">:&gt;&gt; p : IP2</text>
+</g>
+<g id="IndividualTest-AP1" class="node def">
+<rect x="12" y="402" width="120" height="90" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="72" y="422" text-anchor="middle" font-size="11">«action def»</text>
+<text x="72" y="438" text-anchor="middle" font-weight="bold">AP1</text>
+<line x1="12" y1="449" x2="132" y2="449" stroke="#000000" stroke-width="1"/>
+<text x="72" y="465" text-anchor="middle" font-size="11" font-style="italic">actions</text>
+<text x="20" y="481">a : AP1</text>
+</g>
+<g id="IndividualTest-A" class="node def">
+<rect x="332" y="12" width="120" height="90" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="392" y="32" text-anchor="middle" font-size="11">«action def»</text>
+<text x="392" y="48" text-anchor="middle" font-weight="bold">A</text>
+<line x1="332" y1="59" x2="452" y2="59" stroke="#000000" stroke-width="1"/>
+<text x="392" y="75" text-anchor="middle" font-size="11" font-style="italic">actions</text>
+<text x="340" y="91">a : A</text>
+</g>
+<g id="IndividualTest-IA2" class="node def">
+<rect x="332" y="162" width="120" height="90" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="392" y="182" text-anchor="middle" font-size="11">«action def»</text>
+<text x="392" y="198" text-anchor="middle" font-weight="bold">IA2</text>
+<line x1="332" y1="209" x2="452" y2="209" stroke="#000000" stroke-width="1"/>
+<text x="392" y="225" text-anchor="middle" font-size="11" font-style="italic">actions</text>
+<text x="340" y="241">:&gt;&gt; a : IA2</text>
+</g>
+<g id="specialization-IndividualTest-II2-IndividualTest-I" class="edge specialization">
+<polyline points="72,162 72,102" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="72,102 78,114 66,114" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+<g id="specialization-IndividualTest-IP2-IndividualTest-P" class="edge specialization">
+<polyline points="232,162 232,102" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="232,102 238,114 226,114" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+<g id="specialization-IndividualTest-IA2-IndividualTest-A" class="edge specialization">
+<polyline points="392,162 392,102" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="392,102 398,114 386,114" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+</g></svg>

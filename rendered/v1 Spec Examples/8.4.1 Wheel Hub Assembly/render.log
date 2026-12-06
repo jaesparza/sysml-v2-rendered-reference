@@ -1,0 +1,9 @@
+$ sysml-render <all 96 example files> --gv "Wheel Package - Updated" --gv "Wheel Package" --iv "Wheel Package - Updated::wheelHubAssembly::wheel" --iv "Wheel Package::WheelAssembly" --out "rendered/v1 Spec Examples/8.4.1 Wheel Hub Assembly" --format drawio,svg,png --check --quiet
+
+gv_Wheel_Package_-_Updated: 16 top-level nodes, 4 edges, layout ok, repeatable → gv_Wheel_Package_-_Updated.svg, gv_Wheel_Package_-_Updated.png, gv_Wheel_Package_-_Updated.drawio
+gv_Wheel_Package: 15 top-level nodes, 13 edges, layout ok, repeatable → gv_Wheel_Package.svg, gv_Wheel_Package.png, gv_Wheel_Package.drawio
+iv_Wheel_Package_-_Updated_wheelHubAssembly_wheel: 1 top-level nodes, 1 edges, layout ok, repeatable → iv_Wheel_Package_-_Updated_wheelHubAssembly_wheel.svg, iv_Wheel_Package_-_Updated_wheelHubAssembly_wheel.png, iv_Wheel_Package_-_Updated_wheelHubAssembly_wheel.drawio
+iv_Wheel_Package_WheelAssembly: 1 top-level nodes, 1 edges, layout ok, repeatable → iv_Wheel_Package_WheelAssembly.svg, iv_Wheel_Package_WheelAssembly.png, iv_Wheel_Package_WheelAssembly.drawio
+note: --check covers layout geometry and repeatability only; it does not confirm that every model element or relationship is drawn. Compare the diagrams with the model.
+
+exit 0

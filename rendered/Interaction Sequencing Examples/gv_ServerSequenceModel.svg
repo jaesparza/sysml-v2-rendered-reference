@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="661" height="298" viewBox="0 0 661 298" font-family="Helvetica, Arial, sans-serif" font-size="12">
+<rect x="0" y="0" width="661" height="298" fill="#ffffff"/>
+<g id="frame" class="frame"><rect x="1" y="1" width="659" height="296" fill="none" stroke="#000000" stroke-width="1"/>
+<path d="M1 27 H221 L231 17 V1" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="9" y="19" font-weight="bold" font-size="12">gv [package] ServerSequenceModel</text></g>
+<g id="content" class="content" transform="translate(17,43)">
+<g id="ServerSequenceModel-SignalDefinitions" class="node package">
+<rect x="12" y="12" width="40" height="10" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<rect x="12" y="22" width="440" height="204" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<text x="232" y="42" text-anchor="middle" font-size="11">«package»</text>
+<text x="232" y="58" text-anchor="middle" font-weight="bold">SignalDefinitions</text>
+</g>
+<g id="ServerSequenceModel-SignalDefinitions-Subscribe" class="node def">
+<rect x="28" y="77" width="120" height="133" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="88" y="97" text-anchor="middle" font-size="11">«item def»</text>
+<text x="88" y="113" text-anchor="middle" font-weight="bold">Subscribe</text>
+<line x1="28" y1="124" x2="148" y2="124" stroke="#000000" stroke-width="1"/>
+<text x="88" y="140" text-anchor="middle" font-size="11" font-style="italic">parts</text>
+<text x="36" y="156">subscriber</text>
+<line x1="28" y1="167" x2="148" y2="167" stroke="#000000" stroke-width="1"/>
+<text x="88" y="183" text-anchor="middle" font-size="11" font-style="italic">attributes</text>
+<text x="36" y="199">topic : String</text>
+</g>
+<g id="ServerSequenceModel-SignalDefinitions-Publish" class="node def">
+<rect x="172" y="77" width="120" height="133" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="232" y="97" text-anchor="middle" font-size="11">«item def»</text>
+<text x="232" y="113" text-anchor="middle" font-weight="bold">Publish</text>
+<line x1="172" y1="124" x2="292" y2="124" stroke="#000000" stroke-width="1"/>
+<text x="232" y="140" text-anchor="middle" font-size="11" font-style="italic">parts</text>
+<text x="180" y="156">publication</text>
+<line x1="172" y1="167" x2="292" y2="167" stroke="#000000" stroke-width="1"/>
+<text x="232" y="183" text-anchor="middle" font-size="11" font-style="italic">attributes</text>
+<text x="180" y="199">topic : String</text>
+</g>
+<g id="ServerSequenceModel-SignalDefinitions-Deliver" class="node def">
+<rect x="316" y="77" width="120" height="90" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="376" y="97" text-anchor="middle" font-size="11">«item def»</text>
+<text x="376" y="113" text-anchor="middle" font-weight="bold">Deliver</text>
+<line x1="316" y1="124" x2="436" y2="124" stroke="#000000" stroke-width="1"/>
+<text x="376" y="140" text-anchor="middle" font-size="11" font-style="italic">parts</text>
+<text x="324" y="156">publication</text>
+</g>
+<g id="ServerSequenceModel-PubSubSequence" class="node def">
+<rect x="492" y="58" width="123" height="122" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="553.5" y="78" text-anchor="middle" font-size="11">«part def»</text>
+<text x="553.5" y="94" text-anchor="middle" font-weight="bold">PubSubSequence</text>
+<line x1="492" y1="105" x2="615" y2="105" stroke="#000000" stroke-width="1"/>
+<text x="553.5" y="121" text-anchor="middle" font-size="11" font-style="italic">parts</text>
+<text x="500" y="137">producer [1]</text>
+<text x="500" y="153">server [1]</text>
+<text x="500" y="169">consumer</text>
+</g>
+</g></svg>

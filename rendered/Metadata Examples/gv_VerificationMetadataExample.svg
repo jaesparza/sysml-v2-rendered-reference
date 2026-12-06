@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="281" viewBox="0 0 340 281" font-family="Helvetica, Arial, sans-serif" font-size="12">
+<rect x="0" y="0" width="340" height="281" fill="#ffffff"/>
+<g id="frame" class="frame"><rect x="1" y="1" width="338" height="279" fill="none" stroke="#000000" stroke-width="1"/>
+<path d="M1 27 H257 L267 17 V1" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="9" y="19" font-weight="bold" font-size="12">gv [package] VerificationMetadataExample</text></g>
+<g id="content" class="content" transform="translate(17,43)">
+<g id="VerificationMetadataExample-MassTest" class="node def">
+<rect x="21" y="12" width="130" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="86" y="32" text-anchor="middle" font-size="11">«verification case def»</text>
+<text x="86" y="48" text-anchor="middle" font-weight="bold">MassTest</text>
+</g>
+<g id="VerificationMetadataExample-massTests" class="node usage">
+<rect x="12" y="119" width="148" height="90" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="86" y="139" text-anchor="middle" font-size="11">«verification case»</text>
+<text x="86" y="155" text-anchor="middle" font-weight="bold">massTests : MassTest</text>
+<line x1="12" y1="166" x2="160" y2="166" stroke="#000000" stroke-width="1"/>
+<text x="86" y="182" text-anchor="middle" font-size="11" font-style="italic">actions</text>
+<text x="20" y="198">weighVehicle</text>
+</g>
+<g id="typing-VerificationMetadataExample-massTests-VerificationMetadataExample-MassTest" class="edge typing">
+<polyline points="86,119 86,59" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="6,4"/>
+<polygon points="86,59 92,71 80,71" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+</g></svg>

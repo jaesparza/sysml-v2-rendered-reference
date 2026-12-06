@@ -1,0 +1,11 @@
+$ sysml-render <all 96 example files> --gv "RoomModel" --iv "RoomModel::Room_Configuration::roomContext" --out "rendered/Room Model" --format drawio,svg,png --check --quiet
+
+gv_RoomModel: 2 top-level nodes, 9 edges, layout 1 warning, repeatable → gv_RoomModel.svg, gv_RoomModel.png, gv_RoomModel.drawio
+iv_RoomModel_Room_Configuration_roomContext: 1 top-level nodes, 6 edges, layout 1 error, repeatable → iv_RoomModel_Room_Configuration_roomContext.svg, iv_RoomModel_Room_Configuration_roomContext.png, iv_RoomModel_Room_Configuration_roomContext.drawio
+note: --check covers layout geometry and repeatability only; it does not confirm that every model element or relationship is drawn. Compare the diagrams with the model.
+
+--- stderr ---
+warning: gv_RoomModel: edges 'air' and 'furniture' cross
+error: iv_RoomModel_Room_Configuration_roomContext: labels 'hallExit_to_Storageroom.air : Air' and '«flow» HallToStorageroom_Air' overlap
+
+exit 2

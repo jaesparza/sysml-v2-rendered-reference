@@ -1,0 +1,21 @@
+$ sysml-render <all 96 example files> --gv "AnalysisAnnotation" --gv "Dynamics" --gv "Turbojet Stage Analysis" --gv "Vehicle Analysis Demo" --iv "Turbojet Stage Analysis::Low-Pressure Compressor Analysis::Analysis Context::Inlet Gas" --iv "Vehicle Analysis Demo::VehicleModel::vehicle_c1" --out "rendered/Analysis Examples" --format drawio,svg,png --check --quiet
+
+gv_AnalysisAnnotation: 1 top-level nodes, 0 edges, layout ok, repeatable → gv_AnalysisAnnotation.svg, gv_AnalysisAnnotation.png, gv_AnalysisAnnotation.drawio
+gv_Dynamics: 7 top-level nodes, 2 edges, layout ok, repeatable → gv_Dynamics.svg, gv_Dynamics.png, gv_Dynamics.drawio
+gv_Turbojet_Stage_Analysis: 3 top-level nodes, 4 edges, layout ok, repeatable → gv_Turbojet_Stage_Analysis.svg, gv_Turbojet_Stage_Analysis.png, gv_Turbojet_Stage_Analysis.drawio
+gv_Vehicle_Analysis_Demo: 6 top-level nodes, 7 edges, layout ok, repeatable → gv_Vehicle_Analysis_Demo.svg, gv_Vehicle_Analysis_Demo.png, gv_Vehicle_Analysis_Demo.drawio
+iv_Turbojet_Stage_Analysis_Low-Pressure_Compressor_Analysis_Analysis_Context_Inlet_Gas: 1 top-level nodes, 0 edges, layout ok, repeatable → iv_Turbojet_Stage_Analysis_Low-Pressure_Compressor_Analysis_Analysis_Context_Inlet_Gas.svg, iv_Turbojet_Stage_Analysis_Low-Pressure_Compressor_Analysis_Analysis_Context_Inlet_Gas.png, iv_Turbojet_Stage_Analysis_Low-Pressure_Compressor_Analysis_Analysis_Context_Inlet_Gas.drawio
+iv_Vehicle_Analysis_Demo_VehicleModel_vehicle_c1: 1 top-level nodes, 0 edges, layout ok, repeatable → iv_Vehicle_Analysis_Demo_VehicleModel_vehicle_c1.svg, iv_Vehicle_Analysis_Demo_VehicleModel_vehicle_c1.png, iv_Vehicle_Analysis_Demo_VehicleModel_vehicle_c1.drawio
+note: --check covers layout geometry and repeatability only; it does not confirm that every model element or relationship is drawn. Compare the diagrams with the model.
+
+--- stderr ---
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Analysis Examples/Vehicle Analysis Demo.sysml:155: cannot resolve import 'SampledFunctions::SampledFunction'
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Analysis Examples/Vehicle Analysis Demo.sysml:156: cannot resolve import 'SampledFunctions::SamplePair'
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Analysis Examples/Vehicle Analysis Demo.sysml:164: cannot resolve general type 'SampledFunction' of 'NominalScenario'
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Analysis Examples/Turbojet Stage Analysis.sysml:89: cannot place end 'Solve for Pressure1.rho' of connector '<anon>' (its part is not in the view)
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Analysis Examples/Turbojet Stage Analysis.sysml:90: cannot place end 'Solve for Pressure1.R_bar' of connector '<anon>' (its part is not in the view)
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Analysis Examples/Turbojet Stage Analysis.sysml:91: cannot place end 'Solve for Pressure1.T' of connector '<anon>' (its part is not in the view)
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Analysis Examples/Turbojet Stage Analysis.sysml:92: cannot resolve connector end 'Solve for Pressure1.p' in Turbojet Stage Analysis::Low-Pressure Compressor Analysis::Analysis Context::Inlet Gas
+warning: /Users/ja/repos/sysml-v2-rendered-reference/SysML-v2-Release/sysml/src/examples/Analysis Examples/Vehicle Analysis Demo.sysml:75: cannot place end 'fuelInPort.fuel' of connector '<anon>' (its part is not in the view)
+
+exit 0

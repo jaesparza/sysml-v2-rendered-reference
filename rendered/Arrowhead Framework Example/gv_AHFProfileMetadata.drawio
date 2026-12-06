@@ -1,0 +1,69 @@
+<mxfile host="sysml-v2-render" agent="sysml-v2-render" version="24.7.17" compressed="false">
+  <diagram id="AHFProfileMetadata" name="AHFProfileMetadata">
+    <mxGraphModel dx="0" dy="0" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="720" pageHeight="410" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="frame" value="&lt;b&gt;gv [package] AHFProfileMetadata&lt;/b&gt;" style="shape=umlFrame;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=4;width=215;height=26;fillColor=none;strokeColor=#000000;fontSize=12;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="0" y="0" width="698" height="390" as="geometry"/>
+        </mxCell>
+        <mxCell id="AHFProfileMetadata-global_sd" value="«port»&lt;br&gt;&lt;b&gt;global_sd : SD&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="244" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="AHFProfileMetadata-SDMetadata" value="«metadata def»&lt;br&gt;&lt;b&gt;SDMetadata&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="171" y="54" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="AHFProfileMetadata-SysLocalCloudsMetadata" value="«metadata def»&lt;br&gt;&lt;b&gt;SysLocalCloudsMetadata&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="172" y="244" width="165" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="AHFProfileMetadata-LocalCloudsMetadata" value="«metadata def»&lt;br&gt;&lt;b&gt;LocalCloudsMetadata&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="357" y="54" width="144" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="AHFProfileMetadata-SysDMetadata" value="«metadata def»&lt;br&gt;&lt;b&gt;SysDMetadata&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="550" y="54" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="AHFProfileMetadata-IDDMetadata" value="«metadata def»&lt;br&gt;&lt;b&gt;IDDMetadata&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="161" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="AHFProfileMetadata-global_sddd" value="«port»&lt;br&gt;&lt;b&gt;global_sddd : SDDD&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="361" y="244" width="136" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="AHFProfileMetadata-SDDDMetadata" value="«metadata def»&lt;br&gt;&lt;b&gt;SDDDMetadata&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="188" y="161" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="AHFProfileMetadata-LocalCloudsDDMetadata" value="«metadata def»&lt;br&gt;&lt;b&gt;LocalCloudsDDMetadata&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="348" y="161" width="162" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="AHFProfileMetadata-global_clouddd" value="«part»&lt;br&gt;&lt;b&gt;global_clouddd : LocalCloudDD&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="315" width="199" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="AHFProfileMetadata-global_systemsdd" value="«part»&lt;br&gt;&lt;b&gt;global_systemsdd : SysDD&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="251" y="315" width="172" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="AHFProfileMetadata-SysDDMetadata" value="«metadata def»&lt;br&gt;&lt;b&gt;SysDDMetadata&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="550" y="161" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="specialization-AHFProfileMetadata-IDDMetadata-AHFProfileMetadata-SDMetadata" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.3583;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="AHFProfileMetadata-IDDMetadata" target="AHFProfileMetadata-SDMetadata">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="88" y="131"/>
+              <mxPoint x="214" y="131"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="specialization-AHFProfileMetadata-SDDDMetadata-AHFProfileMetadata-SDMetadata" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.6417;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="AHFProfileMetadata-SDDDMetadata" target="AHFProfileMetadata-SDMetadata">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="specialization-AHFProfileMetadata-LocalCloudsDDMetadata-AHFProfileMetadata-LocalCloudsMetadata" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="AHFProfileMetadata-LocalCloudsDDMetadata" target="AHFProfileMetadata-LocalCloudsMetadata">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="specialization-AHFProfileMetadata-SysDDMetadata-AHFProfileMetadata-SysDMetadata" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="AHFProfileMetadata-SysDDMetadata" target="AHFProfileMetadata-SysDMetadata">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

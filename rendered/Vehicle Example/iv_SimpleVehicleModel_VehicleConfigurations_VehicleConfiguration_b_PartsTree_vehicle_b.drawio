@@ -1,0 +1,369 @@
+<mxfile host="sysml-v2-render" agent="sysml-v2-render" version="24.7.17" compressed="false">
+  <diagram id="SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b" name="SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b">
+    <mxGraphModel dx="0" dy="0" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="3790" pageHeight="1330" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="frame" value="&lt;b&gt;iv [part] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b&lt;/b&gt;" style="shape=umlFrame;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=4;width=578;height=26;fillColor=none;strokeColor=#000000;fontSize=12;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="0" y="0" width="3761.5" height="1301" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_b" value="«part»&lt;br&gt;&lt;b&gt;vehicle_b : Vehicle&lt;/b&gt;" style="rounded=1;arcSize=2;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#fafafa;strokeColor=#000000;fontSize=12;container=1;collapsible=0;recursiveResize=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="54" width="3526.5" height="1219" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_b--ports-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="vehicle_b" connectable="0">
+          <mxGeometry x="0" y="47" width="3526.5" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_b--ports" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;ports&lt;/div&gt;&lt;div&gt;setSpeedPort : ~SetSpeedPort&lt;/div&gt;&lt;div&gt;:&amp;gt;&amp;gt; vehicleToRoadPort&lt;/div&gt;&lt;div&gt;^statusPort : StatusPort&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="vehicle_b" connectable="0">
+          <mxGeometry x="0" y="49" width="3526.5" height="73" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_b--attributes-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="vehicle_b" connectable="0">
+          <mxGeometry x="0" y="122" width="3526.5" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_b--attributes" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;attributes&lt;/div&gt;&lt;div&gt;:&amp;gt;&amp;gt; mass = dryMass + cargoMass + fuelTank.fuel.fuelMass&lt;/div&gt;&lt;div&gt;:&amp;gt;&amp;gt; dryMass = sum (partMasses)&lt;/div&gt;&lt;div&gt;:&amp;gt;&amp;gt; cargoMass = 0 [kg]&lt;/div&gt;&lt;div&gt;partMasses = (fuelTank.mass, frontAxleAssembly.mass, rearAxleAssembly.mass, engine.mass, transmission.mass, driveshaft.mass)&lt;/div&gt;&lt;div&gt;avgFuelEconomy :&amp;gt; distancePerVolume&lt;/div&gt;&lt;div&gt;^position :&amp;gt; ISQ::length&lt;/div&gt;&lt;div&gt;^velocity :&amp;gt; ISQ::speed&lt;/div&gt;&lt;div&gt;^acceleration :&amp;gt; ISQ::acceleration&lt;/div&gt;&lt;div&gt;^electricalPower :&amp;gt; ISQ::power&lt;/div&gt;&lt;div&gt;^Tmax :&amp;gt; ISQ::temperature&lt;/div&gt;&lt;div&gt;^maintenanceTime : Time::DateTime&lt;/div&gt;&lt;div&gt;^brakePedalDepressed : Boolean&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="vehicle_b" connectable="0">
+          <mxGeometry x="0" y="124" width="3526.5" height="217" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_b-fuelCmdPort" value="←" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=10;spacing=0;spacingTop=-2;" vertex="1" parent="vehicle_b">
+          <mxGeometry x="1" y="0.5519" width="12" height="12" relative="1" as="geometry">
+            <mxPoint x="-6" y="-6" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vehicle_b-fuelCmdPort-label" value="fuelCmdPort : FuelCmdPort" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=11;spacing=0;whiteSpace=nowrap;" vertex="1" parent="vehicle_b-fuelCmdPort" connectable="0">
+          <mxGeometry x="16" y="-17" width="138" height="15" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_b-ignitionCmdPort" value="←" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=10;spacing=0;spacingTop=-2;" vertex="1" parent="vehicle_b">
+          <mxGeometry x="1" y="0.7307" width="12" height="12" relative="1" as="geometry">
+            <mxPoint x="-6" y="-6" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vehicle_b-ignitionCmdPort-label" value="ignitionCmdPort : IgnitionCmdPort" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=11;spacing=0;whiteSpace=nowrap;" vertex="1" parent="vehicle_b-ignitionCmdPort" connectable="0">
+          <mxGeometry x="16" y="14" width="169" height="15" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_b-anon_item1" value="«item»&lt;br&gt;&lt;b&gt;: Box [1]&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="vehicle_b">
+          <mxGeometry x="142.5" y="349" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_b-fuelTank" value="«part»&lt;br&gt;&lt;b&gt;fuelTank : FuelTank&lt;/b&gt;" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="vehicle_b">
+          <mxGeometry x="37" y="995" width="162" height="208" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_b-fuelTank--items-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="vehicle_b-fuelTank" connectable="0">
+          <mxGeometry x="0" y="47" width="162" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_b-fuelTank--items" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;items&lt;/div&gt;&lt;div&gt;:&amp;gt;&amp;gt; fuel&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="vehicle_b-fuelTank" connectable="0">
+          <mxGeometry x="0" y="49" width="162" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_b-fuelTank--ports-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="vehicle_b-fuelTank" connectable="0">
+          <mxGeometry x="0" y="90" width="162" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_b-fuelTank--ports" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;ports&lt;/div&gt;&lt;div&gt;^fuelInPort : ~FuelPort&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="vehicle_b-fuelTank" connectable="0">
+          <mxGeometry x="0" y="92" width="162" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_b-fuelTank--attributes-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="vehicle_b-fuelTank" connectable="0">
+          <mxGeometry x="0" y="133" width="162" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_b-fuelTank--attributes" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;attributes&lt;/div&gt;&lt;div&gt;:&amp;gt;&amp;gt; mass = 75 [kg]&lt;/div&gt;&lt;div&gt;:&amp;gt;&amp;gt; fuelMassMax = 60 [kg]&lt;/div&gt;&lt;div&gt;^fuelKind : FuelKind&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="vehicle_b-fuelTank" connectable="0">
+          <mxGeometry x="0" y="135" width="162" height="73" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_b-fuelTank-fuelOutPort" value="→" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=10;spacing=0;spacingTop=-2;" vertex="1" parent="vehicle_b-fuelTank">
+          <mxGeometry x="1" y="0.5" width="12" height="12" relative="1" as="geometry">
+            <mxPoint x="-6" y="-6" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vehicle_b-fuelTank-fuelOutPort-label" value="fuelOutPort : FuelPort" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=11;spacing=0;whiteSpace=nowrap;" vertex="1" parent="vehicle_b-fuelTank-fuelOutPort" connectable="0">
+          <mxGeometry x="13" y="13" width="109" height="15" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_b-frontAxleAssembly" value="«part»&lt;br&gt;&lt;b&gt;frontAxleAssembly : AxleAssembly&lt;/b&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="vehicle_b">
+          <mxGeometry x="94.5" y="416" width="216" height="192" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_b-frontAxleAssembly--parts-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="vehicle_b-frontAxleAssembly" connectable="0">
+          <mxGeometry x="0" y="47" width="216" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_b-frontAxleAssembly--parts" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;parts&lt;/div&gt;&lt;div&gt;frontAxle : FrontAxle&lt;/div&gt;&lt;div&gt;frontWheels : Wheel [2]&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="vehicle_b-frontAxleAssembly" connectable="0">
+          <mxGeometry x="0" y="49" width="216" height="57" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_b-frontAxleAssembly--ports-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="vehicle_b-frontAxleAssembly" connectable="0">
+          <mxGeometry x="0" y="106" width="216" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_b-frontAxleAssembly--ports" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;ports&lt;/div&gt;&lt;div&gt;shaftPort_d : ShaftPort_d&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="vehicle_b-frontAxleAssembly" connectable="0">
+          <mxGeometry x="0" y="108" width="216" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_b-frontAxleAssembly--attributes-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="vehicle_b-frontAxleAssembly" connectable="0">
+          <mxGeometry x="0" y="149" width="216" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_b-frontAxleAssembly--attributes" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;attributes&lt;/div&gt;&lt;div&gt;mass :&amp;gt; ISQ::mass = 800 [kg]&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="vehicle_b-frontAxleAssembly" connectable="0">
+          <mxGeometry x="0" y="151" width="216" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_b-rearAxleAssembly" value="«part»&lt;br&gt;&lt;b&gt;rearAxleAssembly : AxleAssembly&lt;/b&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="vehicle_b">
+          <mxGeometry x="3291.5" y="683.8" width="213" height="197" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_b-rearAxleAssembly--parts-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="vehicle_b-rearAxleAssembly" connectable="0">
+          <mxGeometry x="0" y="47" width="213" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_b-rearAxleAssembly--parts" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;parts&lt;/div&gt;&lt;div&gt;rearWheel1 : Wheel&lt;/div&gt;&lt;div&gt;rearWheel2 : Wheel&lt;/div&gt;&lt;div&gt;differential : Differential&lt;/div&gt;&lt;div&gt;rearAxle&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="vehicle_b-rearAxleAssembly" connectable="0">
+          <mxGeometry x="0" y="49" width="213" height="89" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_b-rearAxleAssembly--attributes-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="vehicle_b-rearAxleAssembly" connectable="0">
+          <mxGeometry x="0" y="138" width="213" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_b-rearAxleAssembly--attributes" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;attributes&lt;/div&gt;&lt;div&gt;mass :&amp;gt; ISQ::mass = 875 [kg]&lt;/div&gt;&lt;div&gt;driveTrainEfficiency : Real = 0.6&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="vehicle_b-rearAxleAssembly" connectable="0">
+          <mxGeometry x="0" y="140" width="213" height="57" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_b-rearAxleAssembly-shaftPort_d" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=10;spacing=0;spacingTop=-2;" vertex="1" parent="vehicle_b-rearAxleAssembly">
+          <mxGeometry x="0" y="0.5" width="12" height="12" relative="1" as="geometry">
+            <mxPoint x="-6" y="-6" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vehicle_b-rearAxleAssembly-shaftPort_d-label" value="shaftPort_d : ShaftPort_d" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontSize=11;spacing=0;whiteSpace=nowrap;" vertex="1" parent="vehicle_b-rearAxleAssembly-shaftPort_d" connectable="0">
+          <mxGeometry x="-127" y="13" width="126" height="15" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_b-starterMotor" value="«part»&lt;br&gt;&lt;b&gt;starterMotor : StarterMotor&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="vehicle_b">
+          <mxGeometry x="814" y="713.5" width="170" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_b-starterMotor-gearPort" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=10;spacing=0;spacingTop=-2;" vertex="1" parent="vehicle_b-starterMotor">
+          <mxGeometry x="1" y="0.5" width="12" height="12" relative="1" as="geometry">
+            <mxPoint x="-6" y="-6" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vehicle_b-starterMotor-gearPort-label" value="gearPort : GearPort" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=11;spacing=0;whiteSpace=nowrap;" vertex="1" parent="vehicle_b-starterMotor-gearPort" connectable="0">
+          <mxGeometry x="13" y="13" width="98" height="15" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_b-engine" value="«part»&lt;br&gt;&lt;b&gt;engine : Engine&lt;/b&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="vehicle_b">
+          <mxGeometry x="1432.5" y="630.5" width="195" height="213" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_b-engine--parts-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="vehicle_b-engine" connectable="0">
+          <mxGeometry x="0" y="47" width="195" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_b-engine--parts" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;parts&lt;/div&gt;&lt;div&gt;cylinders : Cylinder [4..6]&lt;/div&gt;&lt;div&gt;alternator&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="vehicle_b-engine" connectable="0">
+          <mxGeometry x="0" y="49" width="195" height="57" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_b-engine--attributes-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="vehicle_b-engine" connectable="0">
+          <mxGeometry x="0" y="106" width="195" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_b-engine--attributes" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;attributes&lt;/div&gt;&lt;div&gt;^mass :&amp;gt; ISQ::mass&lt;/div&gt;&lt;div&gt;^peakHorsePower :&amp;gt; ISQ::power&lt;/div&gt;&lt;div&gt;^fuelEfficiency : Real&lt;/div&gt;&lt;div&gt;^cost : Real&lt;/div&gt;&lt;div&gt;^displacement :&amp;gt; ISQ::volume&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="vehicle_b-engine" connectable="0">
+          <mxGeometry x="0" y="108" width="195" height="105" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_b-engine-fuelCmdPort" value="←" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=10;spacing=0;spacingTop=-2;" vertex="1" parent="vehicle_b-engine">
+          <mxGeometry x="1" y="0.1984" width="12" height="12" relative="1" as="geometry">
+            <mxPoint x="-6" y="-6" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vehicle_b-engine-fuelCmdPort-label" value="fuelCmdPort : FuelCmdPort" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=11;spacing=0;whiteSpace=nowrap;" vertex="1" parent="vehicle_b-engine-fuelCmdPort" connectable="0">
+          <mxGeometry x="13" y="13" width="138" height="15" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_b-engine-drivePwrPort" value="→" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=10;spacing=0;spacingTop=-2;" vertex="1" parent="vehicle_b-engine">
+          <mxGeometry x="1" y="0.5" width="12" height="12" relative="1" as="geometry">
+            <mxPoint x="-6" y="-6" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vehicle_b-engine-drivePwrPort-label" value="drivePwrPort : DrivePwrPort" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=11;spacing=0;whiteSpace=nowrap;" vertex="1" parent="vehicle_b-engine-drivePwrPort" connectable="0">
+          <mxGeometry x="13" y="13" width="139" height="15" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_b-engine-fuelInPort" value="→" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=10;spacing=0;spacingTop=-2;" vertex="1" parent="vehicle_b-engine">
+          <mxGeometry x="0" y="0.8016" width="12" height="12" relative="1" as="geometry">
+            <mxPoint x="-6" y="-6" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vehicle_b-engine-fuelInPort-label" value="fuelInPort : ~FuelPort" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontSize=11;spacing=0;whiteSpace=nowrap;" vertex="1" parent="vehicle_b-engine-fuelInPort" connectable="0">
+          <mxGeometry x="-108" y="13" width="107" height="15" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_b-engine-ignitionCmdPort" value="←" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=10;spacing=0;spacingTop=-2;" vertex="1" parent="vehicle_b-engine">
+          <mxGeometry x="1" y="0.8016" width="12" height="12" relative="1" as="geometry">
+            <mxPoint x="-6" y="-6" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vehicle_b-engine-ignitionCmdPort-label" value="ignitionCmdPort : IgnitionCmdPort" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=11;spacing=0;whiteSpace=nowrap;" vertex="1" parent="vehicle_b-engine-ignitionCmdPort" connectable="0">
+          <mxGeometry x="13" y="13" width="169" height="15" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_b-engine-flyWheelPort" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=10;spacing=0;spacingTop=-2;" vertex="1" parent="vehicle_b-engine">
+          <mxGeometry x="0" y="0.5" width="12" height="12" relative="1" as="geometry">
+            <mxPoint x="-6" y="-6" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vehicle_b-engine-flyWheelPort-label" value="flyWheelPort" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontSize=11;spacing=0;whiteSpace=nowrap;" vertex="1" parent="vehicle_b-engine-flyWheelPort" connectable="0">
+          <mxGeometry x="-66" y="13" width="65" height="15" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_b-engine-engineControlPort" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=10;spacing=0;spacingTop=-2;" vertex="1" parent="vehicle_b-engine">
+          <mxGeometry x="0" y="0.1984" width="12" height="12" relative="1" as="geometry">
+            <mxPoint x="-6" y="-6" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vehicle_b-engine-engineControlPort-label" value="engineControlPort : ~ControlPort" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontSize=11;spacing=0;whiteSpace=nowrap;" vertex="1" parent="vehicle_b-engine-engineControlPort" connectable="0">
+          <mxGeometry x="-163" y="13" width="162" height="15" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_b-transmission" value="«part»&lt;br&gt;&lt;b&gt;transmission : Transmission&lt;/b&gt;" style="rounded=1;arcSize=19;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="vehicle_b">
+          <mxGeometry x="2362.5" y="729.3" width="179" height="106" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_b-transmission--attributes-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="vehicle_b-transmission" connectable="0">
+          <mxGeometry x="0" y="47" width="179" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_b-transmission--attributes" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;attributes&lt;/div&gt;&lt;div&gt;mass :&amp;gt; ISQ::mass = 100 [kg]&lt;/div&gt;&lt;div&gt;^gearRatio : Real&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="vehicle_b-transmission" connectable="0">
+          <mxGeometry x="0" y="49" width="179" height="57" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_b-transmission-clutchPort" value="→" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=10;spacing=0;spacingTop=-2;" vertex="1" parent="vehicle_b-transmission">
+          <mxGeometry x="0" y="0.5" width="12" height="12" relative="1" as="geometry">
+            <mxPoint x="-6" y="-6" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vehicle_b-transmission-clutchPort-label" value="clutchPort : ~DrivePwrPort" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontSize=11;spacing=0;whiteSpace=nowrap;" vertex="1" parent="vehicle_b-transmission-clutchPort" connectable="0">
+          <mxGeometry x="-133" y="13" width="132" height="15" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_b-transmission-shaftPort_a" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=10;spacing=0;spacingTop=-2;" vertex="1" parent="vehicle_b-transmission">
+          <mxGeometry x="1" y="0.5" width="12" height="12" relative="1" as="geometry">
+            <mxPoint x="-6" y="-6" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vehicle_b-transmission-shaftPort_a-label" value="shaftPort_a : ShaftPort_a" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=11;spacing=0;whiteSpace=nowrap;" vertex="1" parent="vehicle_b-transmission-shaftPort_a" connectable="0">
+          <mxGeometry x="13" y="13" width="126" height="15" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_b-driveshaft" value="«part»&lt;br&gt;&lt;b&gt;driveshaft : Driveshaft&lt;/b&gt;" style="rounded=1;arcSize=22;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="vehicle_b">
+          <mxGeometry x="2827.5" y="737.3" width="179" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_b-driveshaft--attributes-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="vehicle_b-driveshaft" connectable="0">
+          <mxGeometry x="0" y="47" width="179" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_b-driveshaft--attributes" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;attributes&lt;/div&gt;&lt;div&gt;mass :&amp;gt; ISQ::mass = 100 [kg]&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="vehicle_b-driveshaft" connectable="0">
+          <mxGeometry x="0" y="49" width="179" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_b-driveshaft-shaftPort_b" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=10;spacing=0;spacingTop=-2;" vertex="1" parent="vehicle_b-driveshaft">
+          <mxGeometry x="0" y="0.5" width="12" height="12" relative="1" as="geometry">
+            <mxPoint x="-6" y="-6" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vehicle_b-driveshaft-shaftPort_b-label" value="shaftPort_b : ShaftPort_b" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontSize=11;spacing=0;whiteSpace=nowrap;" vertex="1" parent="vehicle_b-driveshaft-shaftPort_b" connectable="0">
+          <mxGeometry x="-127" y="13" width="126" height="15" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_b-driveshaft-shaftPort_c" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=10;spacing=0;spacingTop=-2;" vertex="1" parent="vehicle_b-driveshaft">
+          <mxGeometry x="1" y="0.5" width="12" height="12" relative="1" as="geometry">
+            <mxPoint x="-6" y="-6" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vehicle_b-driveshaft-shaftPort_c-label" value="shaftPort_c : ShaftPort_c" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=11;spacing=0;whiteSpace=nowrap;" vertex="1" parent="vehicle_b-driveshaft-shaftPort_c" connectable="0">
+          <mxGeometry x="13" y="13" width="125" height="15" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_b-vehicleSoftware" value="«part»&lt;br&gt;&lt;b&gt;vehicleSoftware : VehicleSoftware&lt;/b&gt;" style="rounded=1;arcSize=22;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="vehicle_b">
+          <mxGeometry x="771" y="603.5" width="213" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_b-vehicleSoftware--parts-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="vehicle_b-vehicleSoftware" connectable="0">
+          <mxGeometry x="0" y="47" width="213" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_b-vehicleSoftware--parts" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;parts&lt;/div&gt;&lt;div&gt;vehicleController : VehicleController&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="vehicle_b-vehicleSoftware" connectable="0">
+          <mxGeometry x="0" y="49" width="213" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_b-vehicleSoftware-vehicleController.controlPort" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=10;spacing=0;spacingTop=-2;" vertex="1" parent="vehicle_b-vehicleSoftware">
+          <mxGeometry x="1" y="0.5333" width="12" height="12" relative="1" as="geometry">
+            <mxPoint x="-6" y="-6" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vehicle_b-vehicleSoftware-vehicleController.controlPort-label" value="vehicleController.controlPort : ControlPort" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=11;spacing=0;whiteSpace=nowrap;" vertex="1" parent="vehicle_b-vehicleSoftware-vehicleController.controlPort" connectable="0">
+          <mxGeometry x="13" y="13" width="205" height="15" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_b-vehicleSoftware-vehicleController.cruiseController.speedSensorPort" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=10;spacing=0;spacingTop=-2;" vertex="1" parent="vehicle_b-vehicleSoftware">
+          <mxGeometry x="0" y="0.5333" width="12" height="12" relative="1" as="geometry">
+            <mxPoint x="-6" y="-6" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vehicle_b-vehicleSoftware-vehicleController.cruiseController.speedSensorPort-label" value="vehicleController.cruiseController.speedSensorPort : ~SpeedSensorPort" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontSize=11;spacing=0;whiteSpace=nowrap;" vertex="1" parent="vehicle_b-vehicleSoftware-vehicleController.cruiseController.speedSensorPort" connectable="0">
+          <mxGeometry x="-356" y="13" width="355" height="15" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_b-vehicleSoftware-vehicleController.cruiseController.cruiseControlPort" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=10;spacing=0;spacingTop=-2;" vertex="1" parent="vehicle_b-vehicleSoftware">
+          <mxGeometry x="0.5" y="0" width="12" height="12" relative="1" as="geometry">
+            <mxPoint x="-6" y="-6" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vehicle_b-vehicleSoftware-vehicleController.cruiseController.cruiseControlPort-label" value="vehicleController.cruiseController.cruiseControlPort : CruiseControlPort" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=11;spacing=0;whiteSpace=nowrap;" vertex="1" parent="vehicle_b-vehicleSoftware-vehicleController.cruiseController.cruiseControlPort" connectable="0">
+          <mxGeometry x="13" y="-16" width="349" height="15" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_b-speedSensor" value="«part»&lt;br&gt;&lt;b&gt;speedSensor : SpeedSensor&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="vehicle_b">
+          <mxGeometry x="16" y="628" width="183" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_b-speedSensor-speedSensorPort" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=10;spacing=0;spacingTop=-2;" vertex="1" parent="vehicle_b-speedSensor">
+          <mxGeometry x="1" y="0.5" width="12" height="12" relative="1" as="geometry">
+            <mxPoint x="-6" y="-6" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vehicle_b-speedSensor-speedSensorPort-label" value="speedSensorPort : SpeedSensorPort" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=11;spacing=0;whiteSpace=nowrap;" vertex="1" parent="vehicle_b-speedSensor-speedSensorPort" connectable="0">
+          <mxGeometry x="13" y="13" width="183" height="15" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_b-bodyAssy" value="«part»&lt;br&gt;&lt;b&gt;bodyAssy : BodyAssy&lt;/b&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="vehicle_b">
+          <mxGeometry x="131" y="695" width="143" height="122" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_b-bodyAssy--parts-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="vehicle_b-bodyAssy" connectable="0">
+          <mxGeometry x="0" y="47" width="143" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_b-bodyAssy--parts" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;parts&lt;/div&gt;&lt;div&gt;body : Body&lt;/div&gt;&lt;div&gt;bumper&lt;/div&gt;&lt;div&gt;keylessEntry&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="vehicle_b-bodyAssy" connectable="0">
+          <mxGeometry x="0" y="49" width="143" height="73" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_b-interior" value="«part»&lt;br&gt;&lt;b&gt;interior&lt;/b&gt;" style="rounded=1;arcSize=17;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="vehicle_b">
+          <mxGeometry x="142.5" y="837" width="120" height="138" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_b-interior--parts-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="vehicle_b-interior" connectable="0">
+          <mxGeometry x="0" y="47" width="120" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_b-interior--parts" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;parts&lt;/div&gt;&lt;div&gt;alarm&lt;/div&gt;&lt;div&gt;seatBelt [2]&lt;/div&gt;&lt;div&gt;frontSeat [2]&lt;/div&gt;&lt;div&gt;driverAirBag&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="vehicle_b-interior" connectable="0">
+          <mxGeometry x="0" y="49" width="120" height="89" as="geometry"/>
+        </mxCell>
+        <mxCell id="vehicle_b-anon_binding1" value="=" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="vehicle_b-engine-fuelCmdPort" target="vehicle_b-fuelCmdPort">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vehicle_b-engineToTransmissionInterface" value="«interface» engineToTransmissionInterface : EngineToTransmissionInterface" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="vehicle_b-engine-drivePwrPort" target="vehicle_b-transmission-clutchPort">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="41.1" y="10.5" as="offset"/>
+            <Array as="points">
+              <mxPoint x="1841.5" y="791"/>
+              <mxPoint x="1841.5" y="836.3"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vehicle_b-fuelInterface" value="«interface» fuelInterface : FuelInterface" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="vehicle_b-fuelTank-fuelOutPort" target="vehicle_b-engine-fuelInPort">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-138.4" y="10.5" as="offset"/>
+            <Array as="points">
+              <mxPoint x="1281.5" y="1153"/>
+              <mxPoint x="1281.5" y="855.3"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vehicle_b-anon_binding2" value="=" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="vehicle_b-engine-ignitionCmdPort" target="vehicle_b-ignitionCmdPort">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1841.5" y="855.3"/>
+              <mxPoint x="1841.5" y="944.8"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vehicle_b-anon_connection1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="vehicle_b-starterMotor-gearPort" target="vehicle_b-engine-flyWheelPort">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vehicle_b-anon_connection2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="vehicle_b-vehicleSoftware-vehicleController.controlPort" target="vehicle_b-engine-engineControlPort">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1281.5" y="705.5"/>
+              <mxPoint x="1281.5" y="726.8"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vehicle_b-anon_connection3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="vehicle_b-speedSensor-speedSensorPort" target="vehicle_b-vehicleSoftware-vehicleController.cruiseController.speedSensorPort">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vehicle_b-anon_binding4" value="=" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=none;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="vehicle_b-vehicleSoftware-vehicleController.cruiseController.cruiseControlPort" target="vehicle_b-vehicleSoftware-vehicleController.controlPort">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="905.5" y="625.5"/>
+              <mxPoint x="1271.5" y="625.5"/>
+              <mxPoint x="1271.5" y="705.5"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vehicle_b-anon_connection4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="vehicle_b-transmission-shaftPort_a" target="vehicle_b-driveshaft-shaftPort_b">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vehicle_b-anon_connection5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="vehicle_b-driveshaft-shaftPort_c" target="vehicle_b-rearAxleAssembly-shaftPort_d">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,114 @@
+<mxfile host="sysml-v2-render" agent="sysml-v2-render" version="24.7.17" compressed="false">
+  <diagram id="VariabilityTest" name="VariabilityTest">
+    <mxGraphModel dx="0" dy="0" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="600" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="frame" value="&lt;b&gt;gv [package] VariabilityTest&lt;/b&gt;" style="shape=umlFrame;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=4;width=180;height=26;fillColor=none;strokeColor=#000000;fontSize=12;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="0" y="0" width="576" height="827" as="geometry"/>
+        </mxCell>
+        <mxCell id="VariabilityTest-P" value="«part def»&lt;br&gt;&lt;b&gt;P&lt;/b&gt;" style="rounded=0;arcSize=22;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="106" y="54" width="120" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="VariabilityTest-P--attributes-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="VariabilityTest-P" connectable="0">
+          <mxGeometry x="0" y="47" width="120" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="VariabilityTest-P--attributes" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;attributes&lt;/div&gt;&lt;div&gt;a&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="VariabilityTest-P" connectable="0">
+          <mxGeometry x="0" y="49" width="120" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="VariabilityTest-Q" value="«part def»&lt;br&gt;&lt;b&gt;Q&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="389" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="VariabilityTest-B" value="«attribute def»&lt;br&gt;&lt;b&gt;B&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="579" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="VariabilityTest-V" value="«variation» «part def»&lt;br&gt;&lt;b&gt;V&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="92" y="241.5" width="127" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="VariabilityTest-q" value="«part»&lt;br&gt;&lt;b&gt;q : Q&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="496" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="VariabilityTest-v" value="«variation» «part»&lt;br&gt;&lt;b&gt;v : P&lt;/b&gt;" style="rounded=1;arcSize=22;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="259" y="220" width="120" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="VariabilityTest-v--items-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="VariabilityTest-v" connectable="0">
+          <mxGeometry x="0" y="47" width="120" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="VariabilityTest-v--items" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;items&lt;/div&gt;&lt;div&gt;q&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="VariabilityTest-v" connectable="0">
+          <mxGeometry x="0" y="49" width="120" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="VariabilityTest-y" value="«part»&lt;br&gt;&lt;b&gt;y : P&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="419" y="220" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="VariabilityTest-A" value="«variation» «action def»&lt;br&gt;&lt;b&gt;A&lt;/b&gt;" style="rounded=0;arcSize=19;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="172" y="579" width="137" height="106" as="geometry"/>
+        </mxCell>
+        <mxCell id="VariabilityTest-A--actions-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="VariabilityTest-A" connectable="0">
+          <mxGeometry x="0" y="47" width="137" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="VariabilityTest-A--actions" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;actions&lt;/div&gt;&lt;div&gt;a1&lt;/div&gt;&lt;div&gt;a2&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="VariabilityTest-A" connectable="0">
+          <mxGeometry x="0" y="49" width="137" height="57" as="geometry"/>
+        </mxCell>
+        <mxCell id="VariabilityTest-uc1" value="«variation» «use case»&lt;br&gt;&lt;b&gt;uc1&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="333" y="579" width="134" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="VariabilityTest-a1" value="«variation» «analysis case»&lt;br&gt;&lt;b&gt;a1&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="709" width="156" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="VariabilityTest-v1" value="«variation» «verification case»&lt;br&gt;&lt;b&gt;v1&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="208" y="709" width="168" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="VariabilityTest-r" value="«variation» «requirement»&lt;br&gt;&lt;b&gt;r&lt;/b&gt;" style="rounded=1;arcSize=22;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="400" y="709" width="148" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="VariabilityTest-r--requirements-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="VariabilityTest-r" connectable="0">
+          <mxGeometry x="0" y="47" width="148" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="VariabilityTest-r--requirements" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;requirements&lt;/div&gt;&lt;div&gt;r1&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="VariabilityTest-r" connectable="0">
+          <mxGeometry x="0" y="49" width="148" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="specialization-VariabilityTest-Q-VariabilityTest-P" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;exitX=0.3583;exitY=0;exitDx=0;exitDy=0;entryX=0.2417;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="VariabilityTest-Q" target="VariabilityTest-P">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="71" y="174"/>
+              <mxPoint x="135" y="174"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="specialization-VariabilityTest-V-VariabilityTest-P" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;exitX=0.5039;exitY=0;exitDx=0;exitDy=0;entryX=0.4167;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="VariabilityTest-V" target="VariabilityTest-P">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-VariabilityTest-V-VariabilityTest-Q-x" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;exitX=0.3031;exitY=1;exitDx=0;exitDy=0;entryX=0.8542;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="VariabilityTest-V" target="VariabilityTest-Q">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-VariabilityTest-V-VariabilityTest-Q-x-endlabel" value="x" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="composition-VariabilityTest-V-VariabilityTest-Q-x">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="9" y="-13.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="typing-VariabilityTest-q-VariabilityTest-Q" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;dashed=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="VariabilityTest-q" target="VariabilityTest-Q">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="typing-VariabilityTest-v-VariabilityTest-P" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;dashed=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5833;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="VariabilityTest-v" target="VariabilityTest-P">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="319" y="190"/>
+              <mxPoint x="176" y="190"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="typing-VariabilityTest-y-VariabilityTest-P" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;dashed=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.7583;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="VariabilityTest-y" target="VariabilityTest-P">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="479" y="174"/>
+              <mxPoint x="197" y="174"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

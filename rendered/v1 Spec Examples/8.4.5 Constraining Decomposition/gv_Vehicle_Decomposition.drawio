@@ -1,0 +1,142 @@
+<mxfile host="sysml-v2-render" agent="sysml-v2-render" version="24.7.17" compressed="false">
+  <diagram id="Vehicle Decomposition" name="Vehicle Decomposition">
+    <mxGraphModel dx="0" dy="0" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="840" pageHeight="620" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="frame" value="&lt;b&gt;gv [package] Vehicle Decomposition&lt;/b&gt;" style="shape=umlFrame;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=4;width=230;height=26;fillColor=none;strokeColor=#000000;fontSize=12;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="0" y="0" width="817" height="598" as="geometry"/>
+        </mxCell>
+        <mxCell id="Vehicle_Decomposition-Vehicle" value="«part def»&lt;br&gt;&lt;b&gt;Vehicle&lt;/b&gt;" style="rounded=0;arcSize=16;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="338" y="54" width="174" height="122" as="geometry"/>
+        </mxCell>
+        <mxCell id="Vehicle_Decomposition-Vehicle--parts-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="Vehicle_Decomposition-Vehicle" connectable="0">
+          <mxGeometry x="0" y="47" width="174" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="Vehicle_Decomposition-Vehicle--parts" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;parts&lt;/div&gt;&lt;div&gt;cylinderBR [*] = eng.cyl&lt;/div&gt;&lt;div&gt;rollBarBR [*] = chs.rb&lt;/div&gt;&lt;div&gt;lugBoltBR [24..32] = chs.w.lb&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="Vehicle_Decomposition-Vehicle" connectable="0">
+          <mxGeometry x="0" y="49" width="174" height="73" as="geometry"/>
+        </mxCell>
+        <mxCell id="Vehicle_Decomposition-Chassis_Assembly" value="«part def»&lt;br&gt;&lt;b&gt;Chassis Assembly&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="185" y="271" width="124" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="Vehicle_Decomposition-Wheel" value="«part def»&lt;br&gt;&lt;b&gt;Wheel&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="397" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="Vehicle_Decomposition-LugBolt" value="«part def»&lt;br&gt;&lt;b&gt;LugBolt&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="523" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="Vehicle_Decomposition-RollBar" value="«part def»&lt;br&gt;&lt;b&gt;RollBar&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="205" y="397" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="Vehicle_Decomposition-HeavyRollBar" value="«part def»&lt;br&gt;&lt;b&gt;HeavyRollBar&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="188" y="523" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="Vehicle_Decomposition-LightRollBar" value="«part def»&lt;br&gt;&lt;b&gt;LightRollBar&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="348" y="523" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="Vehicle_Decomposition-Engine" value="«part def»&lt;br&gt;&lt;b&gt;Engine&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="349" y="271" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="Vehicle_Decomposition-Cylinder" value="«part def»&lt;br&gt;&lt;b&gt;Cylinder&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="365" y="397" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="Vehicle_Decomposition-Vehicle_Model_1" value="«part def»&lt;br&gt;&lt;b&gt;Vehicle Model 1&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="509" y="271" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="Vehicle_Decomposition-Vehicle_Model_2" value="«part def»&lt;br&gt;&lt;b&gt;Vehicle Model 2&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="669" y="271" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="composition-Vehicle_Decomposition-Vehicle-Vehicle_Decomposition-Chassis_Assembly-chs__1_" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;exitX=0.2299;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="Vehicle_Decomposition-Vehicle" target="Vehicle_Decomposition-Chassis_Assembly">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="378" y="206"/>
+              <mxPoint x="247" y="206"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-Vehicle_Decomposition-Vehicle-Vehicle_Decomposition-Chassis_Assembly-chs__1_-endlabel" value="chs [1]" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="composition-Vehicle_Decomposition-Vehicle-Vehicle_Decomposition-Chassis_Assembly-chs__1_">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="22.5" y="-13.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-Vehicle_Decomposition-Vehicle-Vehicle_Decomposition-Engine-eng__1_" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;exitX=0.408;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="Vehicle_Decomposition-Vehicle" target="Vehicle_Decomposition-Engine">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-Vehicle_Decomposition-Vehicle-Vehicle_Decomposition-Engine-eng__1_-endlabel" value="eng [1]" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="composition-Vehicle_Decomposition-Vehicle-Vehicle_Decomposition-Engine-eng__1_">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="23" y="-13.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-Vehicle_Decomposition-Chassis_Assembly-Vehicle_Decomposition-Wheel-w__4_" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;exitX=0.3548;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="Vehicle_Decomposition-Chassis_Assembly" target="Vehicle_Decomposition-Wheel">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="229" y="348"/>
+              <mxPoint x="88" y="348"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-Vehicle_Decomposition-Chassis_Assembly-Vehicle_Decomposition-Wheel-w__4_-endlabel" value="w [4]" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="composition-Vehicle_Decomposition-Chassis_Assembly-Vehicle_Decomposition-Wheel-w__4_">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="18" y="-13.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-Vehicle_Decomposition-Chassis_Assembly-Vehicle_Decomposition-RollBar-rb__0..1_" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;exitX=0.6452;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="Vehicle_Decomposition-Chassis_Assembly" target="Vehicle_Decomposition-RollBar">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-Vehicle_Decomposition-Chassis_Assembly-Vehicle_Decomposition-RollBar-rb__0..1_-endlabel" value="rb [0..1]" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="composition-Vehicle_Decomposition-Chassis_Assembly-Vehicle_Decomposition-RollBar-rb__0..1_">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="25" y="-13.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-Vehicle_Decomposition-Wheel-Vehicle_Decomposition-LugBolt-lb__6..10_" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="Vehicle_Decomposition-Wheel" target="Vehicle_Decomposition-LugBolt">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-Vehicle_Decomposition-Wheel-Vehicle_Decomposition-LugBolt-lb__6..10_-endlabel" value="lb [6..10]" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="composition-Vehicle_Decomposition-Wheel-Vehicle_Decomposition-LugBolt-lb__6..10_">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="27.5" y="-13.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="specialization-Vehicle_Decomposition-HeavyRollBar-Vehicle_Decomposition-RollBar" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.3583;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="Vehicle_Decomposition-HeavyRollBar" target="Vehicle_Decomposition-RollBar">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="specialization-Vehicle_Decomposition-LightRollBar-Vehicle_Decomposition-RollBar" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.6417;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="Vehicle_Decomposition-LightRollBar" target="Vehicle_Decomposition-RollBar">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="408" y="474"/>
+              <mxPoint x="282" y="474"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-Vehicle_Decomposition-Engine-Vehicle_Decomposition-Cylinder-cyl__4..8_" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;exitX=0.5667;exitY=1;exitDx=0;exitDy=0;entryX=0.4333;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="Vehicle_Decomposition-Engine" target="Vehicle_Decomposition-Cylinder">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-Vehicle_Decomposition-Engine-Vehicle_Decomposition-Cylinder-cyl__4..8_-endlabel" value="cyl [4..8]" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="composition-Vehicle_Decomposition-Engine-Vehicle_Decomposition-Cylinder-cyl__4..8_">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="26.5" y="-13.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="specialization-Vehicle_Decomposition-Vehicle_Model_1-Vehicle_Decomposition-Vehicle" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.592;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="Vehicle_Decomposition-Vehicle_Model_1" target="Vehicle_Decomposition-Vehicle">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="569" y="222"/>
+              <mxPoint x="441" y="222"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="specialization-Vehicle_Decomposition-Vehicle_Model_2-Vehicle_Decomposition-Vehicle" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.7701;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="Vehicle_Decomposition-Vehicle_Model_2" target="Vehicle_Decomposition-Vehicle">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="729" y="206"/>
+              <mxPoint x="472" y="206"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

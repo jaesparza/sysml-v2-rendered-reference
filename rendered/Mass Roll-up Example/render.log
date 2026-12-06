@@ -1,0 +1,16 @@
+$ sysml-render <all 96 example files> --gv "MassConstraintExample" --gv "MassRollup" --gv "VehicleMasses" --out "rendered/Mass Roll-up Example" --format drawio,svg,png --check --quiet
+
+gv_MassConstraintExample: 11 top-level nodes, 9 edges, layout 6 warnings, repeatable → gv_MassConstraintExample.svg, gv_MassConstraintExample.png, gv_MassConstraintExample.drawio
+gv_MassRollup: 4 top-level nodes, 4 edges, layout ok, repeatable → gv_MassRollup.svg, gv_MassRollup.png, gv_MassRollup.drawio
+gv_VehicleMasses: 3 top-level nodes, 3 edges, layout ok, repeatable → gv_VehicleMasses.svg, gv_VehicleMasses.png, gv_VehicleMasses.drawio
+note: --check covers layout geometry and repeatability only; it does not confirm that every model element or relationship is drawn. Compare the diagrams with the model.
+
+--- stderr ---
+warning: gv_MassConstraintExample: edges 'eng' and 'trans' cross
+warning: gv_MassConstraintExample: edges 'trans' and 'eng' cross
+warning: gv_MassConstraintExample: edges 'trans' and 'eng' cross
+warning: gv_MassConstraintExample: edges 'eng' and 'trans' cross
+warning: gv_MassConstraintExample: edges 'eng' and 'trans' cross
+warning: gv_MassConstraintExample: edges 'eng' and 'trans' cross
+
+exit 0

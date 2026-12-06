@@ -1,0 +1,55 @@
+<mxfile host="sysml-v2-render" agent="sysml-v2-render" version="24.7.17" compressed="false">
+  <diagram id="Wheel Package::WheelAssembly" name="Wheel Package::WheelAssembly">
+    <mxGraphModel dx="0" dy="0" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="730" pageHeight="300" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="frame" value="&lt;b&gt;iv [part def] Wheel Package::WheelAssembly&lt;/b&gt;" style="shape=umlFrame;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=4;width=278;height=26;fillColor=none;strokeColor=#000000;fontSize=12;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="0" y="0" width="701" height="275" as="geometry"/>
+        </mxCell>
+        <mxCell id="WheelAssembly" value="«part def»&lt;br&gt;&lt;b&gt;WheelAssembly&lt;/b&gt;" style="rounded=0;arcSize=10;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#fafafa;strokeColor=#000000;fontSize=12;container=1;collapsible=0;recursiveResize=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="54" width="645" height="193" as="geometry"/>
+        </mxCell>
+        <mxCell id="WheelAssembly-t" value="«part»&lt;br&gt;&lt;b&gt;t : Tire [1]&lt;/b&gt;" style="rounded=1;arcSize=22;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="WheelAssembly">
+          <mxGeometry x="16" y="71" width="120" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="WheelAssembly-t--actions-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="WheelAssembly-t" connectable="0">
+          <mxGeometry x="0" y="47" width="120" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="WheelAssembly-t--actions" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;actions&lt;/div&gt;&lt;div&gt;^mountTire&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="WheelAssembly-t" connectable="0">
+          <mxGeometry x="0" y="49" width="120" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="WheelAssembly-t-bead" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=10;spacing=0;spacingTop=-2;" vertex="1" parent="WheelAssembly-t">
+          <mxGeometry x="1" y="0.5" width="12" height="12" relative="1" as="geometry">
+            <mxPoint x="-6" y="-6" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WheelAssembly-t-bead-label" value="bead" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=11;spacing=0;whiteSpace=nowrap;" vertex="1" parent="WheelAssembly-t-bead" connectable="0">
+          <mxGeometry x="13" y="13" width="27" height="15" as="geometry"/>
+        </mxCell>
+        <mxCell id="WheelAssembly-w" value="«part»&lt;br&gt;&lt;b&gt;w : Wheel [1]&lt;/b&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="WheelAssembly">
+          <mxGeometry x="381" y="55" width="248" height="122" as="geometry"/>
+        </mxCell>
+        <mxCell id="WheelAssembly-w--parts-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="WheelAssembly-w" connectable="0">
+          <mxGeometry x="0" y="47" width="248" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="WheelAssembly-w--parts" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;parts&lt;/div&gt;&lt;div&gt;^v : InflationValve [1]&lt;/div&gt;&lt;div&gt;^weight : BalanceWeight [0..6]&lt;/div&gt;&lt;div&gt;^mountingHoles : LugBoltMountingHole [5]&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="WheelAssembly-w" connectable="0">
+          <mxGeometry x="0" y="49" width="248" height="73" as="geometry"/>
+        </mxCell>
+        <mxCell id="WheelAssembly-w-rim" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=10;spacing=0;spacingTop=-2;" vertex="1" parent="WheelAssembly-w">
+          <mxGeometry x="0" y="0.5" width="12" height="12" relative="1" as="geometry">
+            <mxPoint x="-6" y="-6" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WheelAssembly-w-rim-label" value="rim" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontSize=11;spacing=0;whiteSpace=nowrap;" vertex="1" parent="WheelAssembly-w-rim" connectable="0">
+          <mxGeometry x="-19" y="13" width="18" height="15" as="geometry"/>
+        </mxCell>
+        <mxCell id="WheelAssembly-anon_connection1" value="«connection» : PressureSeat" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="WheelAssembly-t-bead" target="WheelAssembly-w-rim">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="4.5" y="10.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

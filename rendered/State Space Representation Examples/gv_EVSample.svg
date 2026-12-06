@@ -1,0 +1,225 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2510" height="1015" viewBox="0 0 2510 1015" font-family="Helvetica, Arial, sans-serif" font-size="12">
+<rect x="0" y="0" width="2510" height="1015" fill="#ffffff"/>
+<g id="frame" class="frame"><rect x="1" y="1" width="2508" height="1013" fill="none" stroke="#000000" stroke-width="1"/>
+<path d="M1 27 H151 L161 17 V1" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="9" y="19" font-weight="bold" font-size="12">gv [package] EVSample</text></g>
+<g id="content" class="content" transform="translate(17,43)">
+<g id="EVSample-ampere_hour" class="node usage">
+<rect x="12" y="805" width="209" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="116.5" y="825" text-anchor="middle" font-size="11">«attribute»</text>
+<text x="116.5" y="841" text-anchor="middle" font-weight="bold">ampere hour : ElectricChargeUnit</text>
+</g>
+<g id="EVSample-Vehicle" class="node def">
+<rect x="646" y="12" width="122" height="90" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="707" y="32" text-anchor="middle" font-size="11">«part def»</text>
+<text x="707" y="48" text-anchor="middle" font-weight="bold">Vehicle</text>
+<line x1="646" y1="59" x2="768" y2="59" stroke="#000000" stroke-width="1"/>
+<text x="707" y="75" text-anchor="middle" font-size="11" font-style="italic">attributes</text>
+<text x="654" y="91">mass :&gt; ISQ::mass</text>
+</g>
+<g id="EVSample-Battery" class="node def">
+<rect x="12" y="438" width="218" height="138" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="121" y="458" text-anchor="middle" font-size="11">«part def»</text>
+<text x="121" y="474" text-anchor="middle" font-weight="bold">Battery</text>
+<line x1="12" y1="485" x2="230" y2="485" stroke="#000000" stroke-width="1"/>
+<text x="121" y="501" text-anchor="middle" font-size="11" font-style="italic">attributes</text>
+<text x="20" y="517">baseVoltage :&gt; ISQ::electricPotential</text>
+<text x="20" y="533">socInit : ScalarValues::Real</text>
+<text x="20" y="549">capacity :&gt; ISQ::electricCharge</text>
+<text x="20" y="565">internalResistance :&gt; ISQ::resistance</text>
+</g>
+<g id="EVSample-Motor" class="node def">
+<rect x="270" y="438" width="150" height="106" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="345" y="458" text-anchor="middle" font-size="11">«part def»</text>
+<text x="345" y="474" text-anchor="middle" font-weight="bold">Motor</text>
+<line x1="270" y1="485" x2="420" y2="485" stroke="#000000" stroke-width="1"/>
+<text x="345" y="501" text-anchor="middle" font-size="11" font-style="italic">attributes</text>
+<text x="278" y="517">motR :&gt; ISQ::resistance</text>
+<text x="278" y="533">motL :&gt; ISQ::inductance</text>
+</g>
+<g id="EVSample-Tire" class="node def">
+<rect x="460" y="438" width="198" height="106" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="559" y="458" text-anchor="middle" font-size="11">«part def»</text>
+<text x="559" y="474" text-anchor="middle" font-weight="bold">Tire</text>
+<line x1="460" y1="485" x2="658" y2="485" stroke="#000000" stroke-width="1"/>
+<text x="559" y="501" text-anchor="middle" font-size="11" font-style="italic">attributes</text>
+<text x="468" y="517">radius :&gt; ISQ::length</text>
+<text x="468" y="533">moment :&gt; ISQ::momentOfInertia</text>
+</g>
+<g id="EVSample-VehicleRequirement" class="node def">
+<rect x="1115" y="55" width="135" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="1182.5" y="75" text-anchor="middle" font-size="11">«requirement def»</text>
+<text x="1182.5" y="91" text-anchor="middle" font-weight="bold">VehicleRequirement</text>
+</g>
+<g id="EVSample-VehicleAnalysis" class="node def">
+<rect x="1853" y="12" width="245" height="90" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="1975.5" y="32" text-anchor="middle" font-size="11">«analysis case def»</text>
+<text x="1975.5" y="48" text-anchor="middle" font-weight="bold">VehicleAnalysis</text>
+<line x1="1853" y1="59" x2="2098" y2="59" stroke="#000000" stroke-width="1"/>
+<text x="1975.5" y="75" text-anchor="middle" font-size="11" font-style="italic">requirements</text>
+<text x="1861" y="91">vehicleRequirement : VehicleRequirement</text>
+</g>
+<g id="EVSample-RangeRequirement" class="node def">
+<rect x="892" y="162" width="177" height="106" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="980.5" y="182" text-anchor="middle" font-size="11">«requirement def»</text>
+<text x="980.5" y="198" text-anchor="middle" font-weight="bold">RangeRequirement</text>
+<line x1="892" y1="209" x2="1069" y2="209" stroke="#000000" stroke-width="1"/>
+<text x="980.5" y="225" text-anchor="middle" font-size="11" font-style="italic">attributes</text>
+<text x="900" y="241">actualRange : LengthValue</text>
+<text x="900" y="257">requiredRange : LengthValue</text>
+</g>
+<g id="EVSample-RangeAnalysis" class="node def">
+<rect x="1536" y="162" width="255" height="90" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="1663.5" y="182" text-anchor="middle" font-size="11">«analysis case def»</text>
+<text x="1663.5" y="198" text-anchor="middle" font-weight="bold">RangeAnalysis</text>
+<line x1="1536" y1="209" x2="1791" y2="209" stroke="#000000" stroke-width="1"/>
+<text x="1663.5" y="225" text-anchor="middle" font-size="11" font-style="italic">requirements</text>
+<text x="1544" y="241">:&gt;&gt; rangeRequirement : RangeRequirement</text>
+</g>
+<g id="EVSample-EfficiencyRequirement" class="node def">
+<rect x="1109" y="162" width="148" height="106" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="1183" y="182" text-anchor="middle" font-size="11">«requirement def»</text>
+<text x="1183" y="198" text-anchor="middle" font-weight="bold">EfficiencyRequirement</text>
+<line x1="1109" y1="209" x2="1257" y2="209" stroke="#000000" stroke-width="1"/>
+<text x="1183" y="225" text-anchor="middle" font-size="11" font-style="italic">attributes</text>
+<text x="1117" y="241">actualEfficiency</text>
+<text x="1117" y="257">requiredEfficiency</text>
+</g>
+<g id="EVSample-EfficiencyAnalysis" class="node def">
+<rect x="1831" y="162" width="290" height="90" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="1976" y="182" text-anchor="middle" font-size="11">«analysis case def»</text>
+<text x="1976" y="198" text-anchor="middle" font-weight="bold">EfficiencyAnalysis</text>
+<line x1="1831" y1="209" x2="2121" y2="209" stroke="#000000" stroke-width="1"/>
+<text x="1976" y="225" text-anchor="middle" font-size="11" font-style="italic">requirements</text>
+<text x="1839" y="241">:&gt;&gt; efficiencyRequirement : EfficiencyRequirement</text>
+</g>
+<g id="EVSample-MaxSpeedRequirement" class="node def">
+<rect x="1297" y="162" width="199" height="106" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="1396.5" y="182" text-anchor="middle" font-size="11">«requirement def»</text>
+<text x="1396.5" y="198" text-anchor="middle" font-weight="bold">MaxSpeedRequirement</text>
+<line x1="1297" y1="209" x2="1496" y2="209" stroke="#000000" stroke-width="1"/>
+<text x="1396.5" y="225" text-anchor="middle" font-size="11" font-style="italic">attributes</text>
+<text x="1305" y="241">actualMaxSpeed :&gt; ISQ::speed</text>
+<text x="1305" y="257">requiredMaxSpeed :&gt; ISQ::speed</text>
+</g>
+<g id="EVSample-MaxSpeedAnalysis" class="node def">
+<rect x="2161" y="162" width="303" height="90" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="2312.5" y="182" text-anchor="middle" font-size="11">«analysis case def»</text>
+<text x="2312.5" y="198" text-anchor="middle" font-weight="bold">MaxSpeedAnalysis</text>
+<line x1="2161" y1="209" x2="2464" y2="209" stroke="#000000" stroke-width="1"/>
+<text x="2312.5" y="225" text-anchor="middle" font-size="11" font-style="italic">requirements</text>
+<text x="2169" y="241">:&gt;&gt; maxSpeedRequirement : MaxSpeedRequirement</text>
+</g>
+<g id="EVSample-vehicle" class="node usage">
+<rect x="561" y="162" width="291" height="165" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="706.5" y="182" text-anchor="middle" font-size="11">«part»</text>
+<text x="706.5" y="198" text-anchor="middle" font-weight="bold">vehicle : Vehicle</text>
+<line x1="561" y1="209" x2="852" y2="209" stroke="#000000" stroke-width="1"/>
+<text x="706.5" y="225" text-anchor="middle" font-size="11" font-style="italic">attributes</text>
+<text x="569" y="241">:&gt;&gt; mass = 1000 [kg]</text>
+<text x="569" y="257">airFrictionCoefficient = 0.2</text>
+<text x="569" y="273">efficiency</text>
+<line x1="561" y1="284" x2="852" y2="284" stroke="#000000" stroke-width="1"/>
+<text x="706.5" y="300" text-anchor="middle" font-size="11" font-style="italic">actions</text>
+<text x="569" y="316">vehicleBehavior : ContinuousStateSpaceDynamics</text>
+</g>
+<g id="EVSample-vehicle_compact" class="node usage">
+<rect x="689" y="636" width="126" height="133" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="752" y="656" text-anchor="middle" font-size="11">«part»</text>
+<text x="752" y="672" text-anchor="middle" font-weight="bold">vehicle_compact</text>
+<line x1="689" y1="683" x2="815" y2="683" stroke="#000000" stroke-width="1"/>
+<text x="752" y="699" text-anchor="middle" font-size="11" font-style="italic">parts</text>
+<text x="697" y="715">:&gt;&gt; tire</text>
+<line x1="689" y1="726" x2="815" y2="726" stroke="#000000" stroke-width="1"/>
+<text x="752" y="742" text-anchor="middle" font-size="11" font-style="italic">attributes</text>
+<text x="697" y="758">:&gt;&gt; mass = 800 [kg]</text>
+</g>
+<g id="EVSample-smallEVRangeContext" class="node usage">
+<rect x="245" y="805" width="442" height="138" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="466" y="825" text-anchor="middle" font-size="11">«part»</text>
+<text x="466" y="841" text-anchor="middle" font-weight="bold">smallEVRangeContext</text>
+<line x1="245" y1="852" x2="687" y2="852" stroke="#000000" stroke-width="1"/>
+<text x="466" y="868" text-anchor="middle" font-size="11" font-style="italic">requirements</text>
+<text x="253" y="884">smallEVRequirement : VehicleRequirement</text>
+<text x="253" y="900">rangeRequirementSmall : RangeRequirement :&gt; smallEVRequirement</text>
+<text x="253" y="916">efficiencyRequirementSmall : EfficiencyRequirement :&gt; smallEVRequirement</text>
+<text x="253" y="932">maxSpeedRequirementSmall : MaxSpeedRequirement :&gt; smallEVRequirement</text>
+</g>
+<g id="EVSample-vehicle_large" class="node usage">
+<rect x="855" y="636" width="133" height="133" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="921.5" y="656" text-anchor="middle" font-size="11">«part»</text>
+<text x="921.5" y="672" text-anchor="middle" font-weight="bold">vehicle_large</text>
+<line x1="855" y1="683" x2="988" y2="683" stroke="#000000" stroke-width="1"/>
+<text x="921.5" y="699" text-anchor="middle" font-size="11" font-style="italic">parts</text>
+<text x="863" y="715">:&gt;&gt; tire</text>
+<line x1="855" y1="726" x2="988" y2="726" stroke="#000000" stroke-width="1"/>
+<text x="921.5" y="742" text-anchor="middle" font-size="11" font-style="italic">attributes</text>
+<text x="863" y="758">:&gt;&gt; mass = 1100 [kg]</text>
+</g>
+<g id="EVSample-largeEVRangeContext" class="node usage">
+<rect x="711" y="805" width="442" height="138" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="932" y="825" text-anchor="middle" font-size="11">«part»</text>
+<text x="932" y="841" text-anchor="middle" font-weight="bold">largeEVRangeContext</text>
+<line x1="711" y1="852" x2="1153" y2="852" stroke="#000000" stroke-width="1"/>
+<text x="932" y="868" text-anchor="middle" font-size="11" font-style="italic">requirements</text>
+<text x="719" y="884">largeEVRequirement : VehicleRequirement</text>
+<text x="719" y="900">rangeRequirementLarge : RangeRequirement :&gt; largeEVRequirement</text>
+<text x="719" y="916">efficiencyRequirementLarge : EfficiencyRequirement :&gt; largeEVRequirement</text>
+<text x="719" y="932">maxSpeedRequirementLarge : MaxSpeedRequirement :&gt; largeEVRequirement</text>
+</g>
+<g id="specialization-EVSample-RangeRequirement-EVSample-VehicleRequirement" class="edge specialization">
+<polyline points="981,162 981,132 1153,132 1153,102" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="1153,102 1159,114 1147,114" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+<g id="specialization-EVSample-RangeAnalysis-EVSample-VehicleAnalysis" class="edge specialization">
+<polyline points="1664,162 1664,132 1918,132 1918,102" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="1918,102 1924,114 1912,114" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+<g id="specialization-EVSample-EfficiencyRequirement-EVSample-VehicleRequirement" class="edge specialization">
+<polyline points="1183,162 1183,102" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="1183,102 1189,114 1177,114" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+<g id="specialization-EVSample-EfficiencyAnalysis-EVSample-VehicleAnalysis" class="edge specialization">
+<polyline points="1976,162 1976,102" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="1976,102 1982,114 1970,114" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+<g id="specialization-EVSample-MaxSpeedRequirement-EVSample-VehicleRequirement" class="edge specialization">
+<polyline points="1397,162 1397,132 1212,132 1212,102" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="1212,102 1218,114 1206,114" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+<g id="specialization-EVSample-MaxSpeedAnalysis-EVSample-VehicleAnalysis" class="edge specialization">
+<polyline points="2313,162 2313,132 2033,132 2033,102" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="2033,102 2039,114 2027,114" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+<g id="typing-EVSample-vehicle-EVSample-Vehicle" class="edge typing">
+<polyline points="707,162 707,102" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="6,4"/>
+<polygon points="707,102 713,114 701,114" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+<g id="composition-EVSample-vehicle-EVSample-Battery-battery" class="edge composition">
+<polyline points="615,327 615,357 121,357 121,438" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="615,327 620,333 615,339 610,333" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="144" y="429" text-anchor="middle" font-size="11">battery</text>
+</g>
+<g id="composition-EVSample-vehicle-EVSample-Motor-motor" class="edge composition">
+<polyline points="661,327 661,373 345,373 345,438" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="661,327 666,333 661,339 656,333" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="365.5" y="429" text-anchor="middle" font-size="11">motor</text>
+</g>
+<g id="composition-EVSample-vehicle-EVSample-Tire-tire" class="edge composition">
+<polyline points="707,327 707,389 559,389 559,438" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="707,327 712,333 707,339 702,333" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="573" y="429" text-anchor="middle" font-size="11">tire</text>
+</g>
+<g id="subsetting-EVSample-vehicle_compact-EVSample-vehicle" class="edge subsetting">
+<polyline points="752,636 752,327" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="752,327 758,339 746,339" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="698" y="490" width="50" height="15" fill="#ffffff" stroke="none"/>
+<text x="723" y="502" text-anchor="middle" font-size="11">{subsets}</text>
+</g>
+<g id="subsetting-EVSample-vehicle_large-EVSample-vehicle" class="edge subsetting">
+<polyline points="922,636 922,606 798,606 798,327" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="798,327 804,339 792,339" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="803" y="490" width="50" height="15" fill="#ffffff" stroke="none"/>
+<text x="828" y="502" text-anchor="middle" font-size="11">{subsets}</text>
+</g>
+</g></svg>

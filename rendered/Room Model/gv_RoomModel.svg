@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1345" height="796" viewBox="0 0 1345 796" font-family="Helvetica, Arial, sans-serif" font-size="12">
+<rect x="0" y="0" width="1345" height="796" fill="#ffffff"/>
+<g id="frame" class="frame"><rect x="1" y="1" width="1343" height="794" fill="none" stroke="#000000" stroke-width="1"/>
+<path d="M1 27 H160 L170 17 V1" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="9" y="19" font-weight="bold" font-size="12">gv [package] RoomModel</text></g>
+<g id="content" class="content" transform="translate(17,43)">
+<g id="RoomModel-RoomDefinitionModelLibrary" class="node package">
+<rect x="12" y="219" width="40" height="10" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<rect x="12" y="229" width="1287" height="495" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<text x="655.5" y="249" text-anchor="middle" font-size="11">«package»</text>
+<text x="655.5" y="265" text-anchor="middle" font-weight="bold">RoomDefinitionModelLibrary</text>
+</g>
+<g id="RoomModel-RoomDefinitionModelLibrary-Part_Definitions" class="node package">
+<rect x="435" y="289" width="40" height="10" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<rect x="435" y="299" width="848" height="194" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<text x="859" y="319" text-anchor="middle" font-size="11">«package»</text>
+<text x="859" y="335" text-anchor="middle" font-weight="bold">Part_Definitions</text>
+</g>
+<g id="RoomModel-RoomDefinitionModelLibrary-Part_Definitions-Classroom" class="node def">
+<rect x="785" y="371" width="219" height="90" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="894.5" y="391" text-anchor="middle" font-size="11">«part def»</text>
+<text x="894.5" y="407" text-anchor="middle" font-weight="bold">Classroom</text>
+<line x1="785" y1="418" x2="1004" y2="418" stroke="#000000" stroke-width="1"/>
+<text x="894.5" y="434" text-anchor="middle" font-size="11" font-style="italic">ports</text>
+<text x="793" y="450">classEntry : EntryWay_to_Classroom</text>
+</g>
+<g id="RoomModel-RoomDefinitionModelLibrary-Part_Definitions-Storageroom" class="node def">
+<rect x="1024" y="371" width="243" height="90" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="1145.5" y="391" text-anchor="middle" font-size="11">«part def»</text>
+<text x="1145.5" y="407" text-anchor="middle" font-weight="bold">Storageroom</text>
+<line x1="1024" y1="418" x2="1267" y2="418" stroke="#000000" stroke-width="1"/>
+<text x="1145.5" y="434" text-anchor="middle" font-size="11" font-style="italic">ports</text>
+<text x="1032" y="450">storageEntry : EntryWay_to_Storageroom</text>
+</g>
+<g id="RoomModel-RoomDefinitionModelLibrary-Part_Definitions-Hallway" class="node def">
+<rect x="451" y="371" width="314" height="106" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="608" y="391" text-anchor="middle" font-size="11">«part def»</text>
+<text x="608" y="407" text-anchor="middle" font-weight="bold">Hallway</text>
+<line x1="451" y1="418" x2="765" y2="418" stroke="#000000" stroke-width="1"/>
+<text x="608" y="434" text-anchor="middle" font-size="11" font-style="italic">ports</text>
+<text x="459" y="450">hallExit_to_Classroom : ~EntryWay_to_Classroom</text>
+<text x="459" y="466">hallExit_to_Storageroom : ~EntryWay_to_Storageroom</text>
+</g>
+<g id="RoomModel-RoomDefinitionModelLibrary-Port_Definitions" class="node package">
+<rect x="28" y="360" width="40" height="10" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<rect x="28" y="370" width="387" height="118" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<text x="221.5" y="390" text-anchor="middle" font-size="11">«package»</text>
+<text x="221.5" y="406" text-anchor="middle" font-weight="bold">Port_Definitions</text>
+</g>
+<g id="RoomModel-RoomDefinitionModelLibrary-Port_Definitions-EntryWay_to_Classroom" class="node def">
+<rect x="238" y="425" width="161" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="318.5" y="445" text-anchor="middle" font-size="11">«port def»</text>
+<text x="318.5" y="461" text-anchor="middle" font-weight="bold">EntryWay_to_Classroom</text>
+</g>
+<g id="RoomModel-RoomDefinitionModelLibrary-Port_Definitions-EntryWay_to_Storageroom" class="node def">
+<rect x="44" y="425" width="174" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="131" y="445" text-anchor="middle" font-size="11">«port def»</text>
+<text x="131" y="461" text-anchor="middle" font-weight="bold">EntryWay_to_Storageroom</text>
+</g>
+<g id="RoomModel-RoomDefinitionModelLibrary-Flow_Definitions" class="node package">
+<rect x="46" y="528" width="40" height="10" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<rect x="46" y="538" width="580" height="170" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<text x="336" y="558" text-anchor="middle" font-size="11">«package»</text>
+<text x="336" y="574" text-anchor="middle" font-weight="bold">Flow_Definitions</text>
+</g>
+<g id="RoomModel-RoomDefinitionModelLibrary-Flow_Definitions-Air" class="node def">
+<rect x="62" y="645" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="122" y="665" text-anchor="middle" font-size="11">«part def»</text>
+<text x="122" y="681" text-anchor="middle" font-weight="bold">Air</text>
+</g>
+<g id="RoomModel-RoomDefinitionModelLibrary-Flow_Definitions-Furniture" class="node def">
+<rect x="202" y="645" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="262" y="665" text-anchor="middle" font-size="11">«part def»</text>
+<text x="262" y="681" text-anchor="middle" font-weight="bold">Furniture</text>
+</g>
+<g id="RoomModel-RoomDefinitionModelLibrary-Flow_Definitions-Student" class="node def">
+<rect x="350" y="645" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="410" y="665" text-anchor="middle" font-size="11">«part def»</text>
+<text x="410" y="681" text-anchor="middle" font-weight="bold">Student</text>
+</g>
+<g id="RoomModel-RoomDefinitionModelLibrary-Flow_Definitions-Teacher" class="node def">
+<rect x="490" y="645" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="550" y="665" text-anchor="middle" font-size="11">«part def»</text>
+<text x="550" y="681" text-anchor="middle" font-weight="bold">Teacher</text>
+</g>
+<g id="RoomModel-Room_Configuration" class="node package">
+<rect x="819" y="12" width="40" height="10" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<rect x="819" y="22" width="152" height="127" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<text x="895" y="42" text-anchor="middle" font-size="11">«package»</text>
+<text x="895" y="58" text-anchor="middle" font-weight="bold">Room_Configuration</text>
+</g>
+<g id="RoomModel-Room_Configuration-roomContext" class="node usage">
+<rect x="835" y="77" width="120" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="895" y="97" text-anchor="middle" font-size="11">«part»</text>
+<text x="895" y="113" text-anchor="middle" font-weight="bold">roomContext</text>
+</g>
+<g id="reference-RoomModel-RoomDefinitionModelLibrary-Port_Definitions-EntryWay_to_Classroom-RoomModel-RoomDefinitionModelLibrary-Flow_Definitions-Student-student" class="edge reference">
+<polyline points="334.6,472 334.6,513 410,513 410,645" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="334.6,472 339.6,478 334.6,484 329.6,478" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="434.5" y="636" text-anchor="middle" font-size="11">student</text>
+</g>
+<g id="reference-RoomModel-RoomDefinitionModelLibrary-Port_Definitions-EntryWay_to_Classroom-RoomModel-RoomDefinitionModelLibrary-Flow_Definitions-Teacher-teacher" class="edge reference">
+<polyline points="366.8,472 366.8,503 550,503 550,645" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="366.8,472 371.8,478 366.8,484 361.8,478" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="574.5" y="636" text-anchor="middle" font-size="11">teacher</text>
+</g>
+<g id="reference-RoomModel-RoomDefinitionModelLibrary-Port_Definitions-EntryWay_to_Classroom-RoomModel-RoomDefinitionModelLibrary-Flow_Definitions-Furniture-furniture" class="edge reference">
+<polyline points="292.2,472 292.2,645" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="292.2,472 297.2,478 292.2,484 287.2,478" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="318.7" y="636" text-anchor="middle" font-size="11">furniture</text>
+</g>
+<g id="reference-RoomModel-RoomDefinitionModelLibrary-Port_Definitions-EntryWay_to_Classroom-RoomModel-RoomDefinitionModelLibrary-Flow_Definitions-Air-air" class="edge reference">
+<polyline points="270.2,472 270.2,553 142,553 142,645" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="270.2,472 275.2,478 270.2,484 265.2,478" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="154.5" y="636" text-anchor="middle" font-size="11">air</text>
+</g>
+<g id="reference-RoomModel-RoomDefinitionModelLibrary-Port_Definitions-EntryWay_to_Storageroom-RoomModel-RoomDefinitionModelLibrary-Flow_Definitions-Furniture-furniture" class="edge reference">
+<polyline points="160,472 160,503 231.2,503 231.2,645" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="160,472 165,478 160,484 155,478" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="257.7" y="636" text-anchor="middle" font-size="11">furniture</text>
+</g>
+<g id="reference-RoomModel-RoomDefinitionModelLibrary-Port_Definitions-EntryWay_to_Storageroom-RoomModel-RoomDefinitionModelLibrary-Flow_Definitions-Air-air" class="edge reference">
+<polyline points="102,472 102,645" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="102,472 107,478 102,484 97,478" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="114.5" y="636" text-anchor="middle" font-size="11">air</text>
+</g>
+<g id="composition-RoomModel-Room_Configuration-roomContext-RoomModel-RoomDefinitionModelLibrary-Part_Definitions-Classroom-c" class="edge composition">
+<polyline points="894.75,124 894.75,371" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="894.75,124 899.75,130 894.75,136 889.75,130" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="903.75" y="362" text-anchor="middle" font-size="11">c</text>
+</g>
+<g id="composition-RoomModel-Room_Configuration-roomContext-RoomModel-RoomDefinitionModelLibrary-Part_Definitions-Storageroom-s" class="edge composition">
+<polyline points="925,124 925,184 1146,184 1145.5,214 1145.5,371" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="925,124 930,130 925,136 920,130" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="1154.5" y="362" text-anchor="middle" font-size="11">s</text>
+</g>
+<g id="composition-RoomModel-Room_Configuration-roomContext-RoomModel-RoomDefinitionModelLibrary-Part_Definitions-Hallway-h" class="edge composition">
+<polyline points="865,124 865,184 608,184 608,371" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="865,124 870,130 865,136 860,130" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="617.5" y="362" text-anchor="middle" font-size="11">h</text>
+</g>
+</g></svg>

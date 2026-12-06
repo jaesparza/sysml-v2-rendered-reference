@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="466" height="805" viewBox="0 0 466 805" font-family="Helvetica, Arial, sans-serif" font-size="12">
+<rect x="0" y="0" width="466" height="805" fill="#ffffff"/>
+<g id="frame" class="frame"><rect x="1" y="1" width="464" height="803" fill="none" stroke="#000000" stroke-width="1"/>
+<path d="M1 27 H180 L190 17 V1" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="9" y="19" font-weight="bold" font-size="12">gv [package] ConnectionTest</text></g>
+<g id="content" class="content" transform="translate(17,43)">
+<g id="ConnectionTest-p" class="node usage">
+<rect x="12" y="221" width="120" height="90" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="72" y="241" text-anchor="middle" font-size="11">«part»</text>
+<text x="72" y="257" text-anchor="middle" font-weight="bold">p</text>
+<line x1="12" y1="268" x2="132" y2="268" stroke="#000000" stroke-width="1"/>
+<text x="72" y="284" text-anchor="middle" font-size="11" font-style="italic">parts</text>
+<text x="20" y="300">x</text>
+</g>
+<g id="ConnectionTest-P" class="node def">
+<rect x="156" y="221" width="120" height="138" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="216" y="241" text-anchor="middle" font-size="11">«part def»</text>
+<text x="216" y="257" text-anchor="middle" font-weight="bold">P</text>
+<line x1="156" y1="268" x2="276" y2="268" stroke="#000000" stroke-width="1"/>
+<text x="216" y="284" text-anchor="middle" font-size="11" font-style="italic">parts</text>
+<text x="164" y="300">y</text>
+<text x="164" y="316">p1 :&gt; p</text>
+<text x="164" y="332">a</text>
+<text x="164" y="348">b</text>
+</g>
+<g id="ConnectionTest-C" class="node def">
+<rect x="12" y="383" width="120" height="165" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="72" y="403" text-anchor="middle" font-size="11">«connection def»</text>
+<text x="72" y="419" text-anchor="middle" font-weight="bold" font-style="italic">C</text>
+<line x1="12" y1="430" x2="132" y2="430" stroke="#000000" stroke-width="1"/>
+<text x="72" y="446" text-anchor="middle" font-size="11" font-style="italic">parts</text>
+<text x="20" y="462">p</text>
+<line x1="12" y1="473" x2="132" y2="473" stroke="#000000" stroke-width="1"/>
+<text x="72" y="489" text-anchor="middle" font-size="11" font-style="italic">ends</text>
+<text x="20" y="505">end1</text>
+<text x="20" y="521">end2</text>
+<text x="20" y="537">end3</text>
+</g>
+<g id="ConnectionTest-d1" class="node usage">
+<rect x="156" y="383" width="120" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="216" y="403" text-anchor="middle" font-size="11">«part»</text>
+<text x="216" y="419" text-anchor="middle" font-weight="bold">d1</text>
+</g>
+<g id="ConnectionTest-d2" class="node usage">
+<rect x="156" y="454" width="120" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="216" y="474" text-anchor="middle" font-size="11">«part»</text>
+<text x="216" y="490" text-anchor="middle" font-weight="bold">d2</text>
+</g>
+<g id="ConnectionTest-d3" class="node usage">
+<rect x="12" y="572" width="120" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="72" y="592" text-anchor="middle" font-size="11">«part»</text>
+<text x="72" y="608" text-anchor="middle" font-weight="bold">d3</text>
+</g>
+<g id="ConnectionTest-d4" class="node usage">
+<rect x="156" y="572" width="120" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="216" y="592" text-anchor="middle" font-size="11">«part»</text>
+<text x="216" y="608" text-anchor="middle" font-weight="bold">d4</text>
+</g>
+<g id="ConnectionTest-F" class="node def">
+<rect x="300" y="572" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="360" y="592" text-anchor="middle" font-size="11">«flow def»</text>
+<text x="360" y="608" text-anchor="middle" font-weight="bold" font-style="italic">F</text>
+</g>
+<g id="ConnectionTest-A" class="node def">
+<rect x="12" y="12" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="72" y="32" text-anchor="middle" font-size="11">«part def»</text>
+<text x="72" y="48" text-anchor="middle" font-weight="bold">A</text>
+</g>
+<g id="ConnectionTest-B" class="node def">
+<rect x="12" y="138" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="72" y="158" text-anchor="middle" font-size="11">«part def»</text>
+<text x="72" y="174" text-anchor="middle" font-weight="bold">B</text>
+</g>
+<g id="ConnectionTest-AB" class="node def">
+<rect x="12" y="643" width="120" height="90" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="72" y="663" text-anchor="middle" font-size="11">«connection def»</text>
+<text x="72" y="679" text-anchor="middle" font-weight="bold">AB</text>
+<line x1="12" y1="690" x2="132" y2="690" stroke="#000000" stroke-width="1"/>
+<text x="72" y="706" text-anchor="middle" font-size="11" font-style="italic">ends</text>
+<text x="20" y="722">b : B</text>
+</g>
+<g id="ConnectionTest-M" class="node def">
+<rect x="156" y="643" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="216" y="663" text-anchor="middle" font-size="11">«metadata def»</text>
+<text x="216" y="679" text-anchor="middle" font-weight="bold">M</text>
+</g>
+<g id="reference-ConnectionTest-A-ConnectionTest-B-b" class="edge reference">
+<polyline points="72,59 72,138" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="72,59 77,65 72,71 67,65" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="81.5" y="129" text-anchor="middle" font-size="11">b</text>
+</g>
+</g></svg>

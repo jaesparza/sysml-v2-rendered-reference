@@ -1,0 +1,182 @@
+<mxfile host="sysml-v2-render" agent="sysml-v2-render" version="24.7.17" compressed="false">
+  <diagram id="RoomModel" name="RoomModel">
+    <mxGraphModel dx="0" dy="0" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1370" pageHeight="820" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="frame" value="&lt;b&gt;gv [package] RoomModel&lt;/b&gt;" style="shape=umlFrame;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=4;width=169;height=26;fillColor=none;strokeColor=#000000;fontSize=12;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="0" y="0" width="1343" height="794" as="geometry"/>
+        </mxCell>
+        <mxCell id="RoomModel-RoomDefinitionModelLibrary" value="«package»&lt;br&gt;&lt;b&gt;RoomDefinitionModelLibrary&lt;/b&gt;" style="shape=folder;tabWidth=40;tabHeight=10;tabPosition=left;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=14;fillColor=#fafafa;strokeColor=#000000;fontSize=12;container=1;collapsible=0;recursiveResize=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="261" width="1287" height="505" as="geometry"/>
+        </mxCell>
+        <mxCell id="RoomModel-RoomDefinitionModelLibrary-Part_Definitions" value="«package»&lt;br&gt;&lt;b&gt;Part_Definitions&lt;/b&gt;" style="shape=folder;tabWidth=40;tabHeight=10;tabPosition=left;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=14;fillColor=#fafafa;strokeColor=#000000;fontSize=12;container=1;collapsible=0;recursiveResize=0;" vertex="1" parent="RoomModel-RoomDefinitionModelLibrary">
+          <mxGeometry x="423" y="70" width="848" height="204" as="geometry"/>
+        </mxCell>
+        <mxCell id="RoomModel-RoomDefinitionModelLibrary-Part_Definitions-Classroom" value="«part def»&lt;br&gt;&lt;b&gt;Classroom&lt;/b&gt;" style="rounded=0;arcSize=22;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="RoomModel-RoomDefinitionModelLibrary-Part_Definitions">
+          <mxGeometry x="350" y="82" width="219" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="RoomModel-RoomDefinitionModelLibrary-Part_Definitions-Classroom--ports-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="RoomModel-RoomDefinitionModelLibrary-Part_Definitions-Classroom" connectable="0">
+          <mxGeometry x="0" y="47" width="219" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="RoomModel-RoomDefinitionModelLibrary-Part_Definitions-Classroom--ports" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;ports&lt;/div&gt;&lt;div&gt;classEntry : EntryWay_to_Classroom&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="RoomModel-RoomDefinitionModelLibrary-Part_Definitions-Classroom" connectable="0">
+          <mxGeometry x="0" y="49" width="219" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="RoomModel-RoomDefinitionModelLibrary-Part_Definitions-Storageroom" value="«part def»&lt;br&gt;&lt;b&gt;Storageroom&lt;/b&gt;" style="rounded=0;arcSize=22;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="RoomModel-RoomDefinitionModelLibrary-Part_Definitions">
+          <mxGeometry x="589" y="82" width="243" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="RoomModel-RoomDefinitionModelLibrary-Part_Definitions-Storageroom--ports-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="RoomModel-RoomDefinitionModelLibrary-Part_Definitions-Storageroom" connectable="0">
+          <mxGeometry x="0" y="47" width="243" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="RoomModel-RoomDefinitionModelLibrary-Part_Definitions-Storageroom--ports" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;ports&lt;/div&gt;&lt;div&gt;storageEntry : EntryWay_to_Storageroom&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="RoomModel-RoomDefinitionModelLibrary-Part_Definitions-Storageroom" connectable="0">
+          <mxGeometry x="0" y="49" width="243" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="RoomModel-RoomDefinitionModelLibrary-Part_Definitions-Hallway" value="«part def»&lt;br&gt;&lt;b&gt;Hallway&lt;/b&gt;" style="rounded=0;arcSize=19;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="RoomModel-RoomDefinitionModelLibrary-Part_Definitions">
+          <mxGeometry x="16" y="82" width="314" height="106" as="geometry"/>
+        </mxCell>
+        <mxCell id="RoomModel-RoomDefinitionModelLibrary-Part_Definitions-Hallway--ports-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="RoomModel-RoomDefinitionModelLibrary-Part_Definitions-Hallway" connectable="0">
+          <mxGeometry x="0" y="47" width="314" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="RoomModel-RoomDefinitionModelLibrary-Part_Definitions-Hallway--ports" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;ports&lt;/div&gt;&lt;div&gt;hallExit_to_Classroom : ~EntryWay_to_Classroom&lt;/div&gt;&lt;div&gt;hallExit_to_Storageroom : ~EntryWay_to_Storageroom&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="RoomModel-RoomDefinitionModelLibrary-Part_Definitions-Hallway" connectable="0">
+          <mxGeometry x="0" y="49" width="314" height="57" as="geometry"/>
+        </mxCell>
+        <mxCell id="RoomModel-RoomDefinitionModelLibrary-Port_Definitions" value="«package»&lt;br&gt;&lt;b&gt;Port_Definitions&lt;/b&gt;" style="shape=folder;tabWidth=40;tabHeight=10;tabPosition=left;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=14;fillColor=#fafafa;strokeColor=#000000;fontSize=12;container=1;collapsible=0;recursiveResize=0;" vertex="1" parent="RoomModel-RoomDefinitionModelLibrary">
+          <mxGeometry x="16" y="141" width="387" height="128" as="geometry"/>
+        </mxCell>
+        <mxCell id="RoomModel-RoomDefinitionModelLibrary-Port_Definitions-EntryWay_to_Classroom" value="«port def»&lt;br&gt;&lt;b&gt;EntryWay_to_Classroom&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="RoomModel-RoomDefinitionModelLibrary-Port_Definitions">
+          <mxGeometry x="210" y="65" width="161" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="RoomModel-RoomDefinitionModelLibrary-Port_Definitions-EntryWay_to_Storageroom" value="«port def»&lt;br&gt;&lt;b&gt;EntryWay_to_Storageroom&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="RoomModel-RoomDefinitionModelLibrary-Port_Definitions">
+          <mxGeometry x="16" y="65" width="174" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="RoomModel-RoomDefinitionModelLibrary-Flow_Definitions" value="«package»&lt;br&gt;&lt;b&gt;Flow_Definitions&lt;/b&gt;" style="shape=folder;tabWidth=40;tabHeight=10;tabPosition=left;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=14;fillColor=#fafafa;strokeColor=#000000;fontSize=12;container=1;collapsible=0;recursiveResize=0;" vertex="1" parent="RoomModel-RoomDefinitionModelLibrary">
+          <mxGeometry x="34" y="309" width="580" height="180" as="geometry"/>
+        </mxCell>
+        <mxCell id="RoomModel-RoomDefinitionModelLibrary-Flow_Definitions-Air" value="«part def»&lt;br&gt;&lt;b&gt;Air&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="RoomModel-RoomDefinitionModelLibrary-Flow_Definitions">
+          <mxGeometry x="16" y="117" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="RoomModel-RoomDefinitionModelLibrary-Flow_Definitions-Furniture" value="«part def»&lt;br&gt;&lt;b&gt;Furniture&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="RoomModel-RoomDefinitionModelLibrary-Flow_Definitions">
+          <mxGeometry x="156" y="117" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="RoomModel-RoomDefinitionModelLibrary-Flow_Definitions-Student" value="«part def»&lt;br&gt;&lt;b&gt;Student&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="RoomModel-RoomDefinitionModelLibrary-Flow_Definitions">
+          <mxGeometry x="304" y="117" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="RoomModel-RoomDefinitionModelLibrary-Flow_Definitions-Teacher" value="«part def»&lt;br&gt;&lt;b&gt;Teacher&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="RoomModel-RoomDefinitionModelLibrary-Flow_Definitions">
+          <mxGeometry x="444" y="117" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="RoomModel-Room_Configuration" value="«package»&lt;br&gt;&lt;b&gt;Room_Configuration&lt;/b&gt;" style="shape=folder;tabWidth=40;tabHeight=10;tabPosition=left;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=14;fillColor=#fafafa;strokeColor=#000000;fontSize=12;container=1;collapsible=0;recursiveResize=0;" vertex="1" parent="1">
+          <mxGeometry x="835" y="54" width="152" height="137" as="geometry"/>
+        </mxCell>
+        <mxCell id="RoomModel-Room_Configuration-roomContext" value="«part»&lt;br&gt;&lt;b&gt;roomContext&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="RoomModel-Room_Configuration">
+          <mxGeometry x="16" y="65" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="reference-RoomModel-RoomDefinitionModelLibrary-Port_Definitions-EntryWay_to_Classroom-RoomModel-RoomDefinitionModelLibrary-Flow_Definitions-Student-student" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=diamondThin;startFill=0;startSize=14;endArrow=none;exitX=0.6;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="RoomModel-RoomDefinitionModelLibrary-Port_Definitions-EntryWay_to_Classroom" target="RoomModel-RoomDefinitionModelLibrary-Flow_Definitions-Student">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="350.6" y="555"/>
+              <mxPoint x="426" y="555"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="reference-RoomModel-RoomDefinitionModelLibrary-Port_Definitions-EntryWay_to_Classroom-RoomModel-RoomDefinitionModelLibrary-Flow_Definitions-Student-student-endlabel" value="student" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="reference-RoomModel-RoomDefinitionModelLibrary-Port_Definitions-EntryWay_to_Classroom-RoomModel-RoomDefinitionModelLibrary-Flow_Definitions-Student-student">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="24.5" y="-13.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="reference-RoomModel-RoomDefinitionModelLibrary-Port_Definitions-EntryWay_to_Classroom-RoomModel-RoomDefinitionModelLibrary-Flow_Definitions-Teacher-teacher" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=diamondThin;startFill=0;startSize=14;endArrow=none;exitX=0.8;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="RoomModel-RoomDefinitionModelLibrary-Port_Definitions-EntryWay_to_Classroom" target="RoomModel-RoomDefinitionModelLibrary-Flow_Definitions-Teacher">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="382.8" y="545"/>
+              <mxPoint x="566" y="545"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="reference-RoomModel-RoomDefinitionModelLibrary-Port_Definitions-EntryWay_to_Classroom-RoomModel-RoomDefinitionModelLibrary-Flow_Definitions-Teacher-teacher-endlabel" value="teacher" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="reference-RoomModel-RoomDefinitionModelLibrary-Port_Definitions-EntryWay_to_Classroom-RoomModel-RoomDefinitionModelLibrary-Flow_Definitions-Teacher-teacher">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="24.5" y="-13.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="reference-RoomModel-RoomDefinitionModelLibrary-Port_Definitions-EntryWay_to_Classroom-RoomModel-RoomDefinitionModelLibrary-Flow_Definitions-Furniture-furniture" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=diamondThin;startFill=0;startSize=14;endArrow=none;exitX=0.3366;exitY=1;exitDx=0;exitDy=0;entryX=0.7517;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="RoomModel-RoomDefinitionModelLibrary-Port_Definitions-EntryWay_to_Classroom" target="RoomModel-RoomDefinitionModelLibrary-Flow_Definitions-Furniture">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="reference-RoomModel-RoomDefinitionModelLibrary-Port_Definitions-EntryWay_to_Classroom-RoomModel-RoomDefinitionModelLibrary-Flow_Definitions-Furniture-furniture-endlabel" value="furniture" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="reference-RoomModel-RoomDefinitionModelLibrary-Port_Definitions-EntryWay_to_Classroom-RoomModel-RoomDefinitionModelLibrary-Flow_Definitions-Furniture-furniture">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="26.5" y="-13.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="reference-RoomModel-RoomDefinitionModelLibrary-Port_Definitions-EntryWay_to_Classroom-RoomModel-RoomDefinitionModelLibrary-Flow_Definitions-Air-air" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=diamondThin;startFill=0;startSize=14;endArrow=none;exitX=0.2;exitY=1;exitDx=0;exitDy=0;entryX=0.6667;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="RoomModel-RoomDefinitionModelLibrary-Port_Definitions-EntryWay_to_Classroom" target="RoomModel-RoomDefinitionModelLibrary-Flow_Definitions-Air">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="286.2" y="595"/>
+              <mxPoint x="158" y="595"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="reference-RoomModel-RoomDefinitionModelLibrary-Port_Definitions-EntryWay_to_Classroom-RoomModel-RoomDefinitionModelLibrary-Flow_Definitions-Air-air-endlabel" value="air" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="reference-RoomModel-RoomDefinitionModelLibrary-Port_Definitions-EntryWay_to_Classroom-RoomModel-RoomDefinitionModelLibrary-Flow_Definitions-Air-air">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="12.5" y="-13.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="reference-RoomModel-RoomDefinitionModelLibrary-Port_Definitions-EntryWay_to_Storageroom-RoomModel-RoomDefinitionModelLibrary-Flow_Definitions-Furniture-furniture" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=diamondThin;startFill=0;startSize=14;endArrow=none;exitX=0.6667;exitY=1;exitDx=0;exitDy=0;entryX=0.2433;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="RoomModel-RoomDefinitionModelLibrary-Port_Definitions-EntryWay_to_Storageroom" target="RoomModel-RoomDefinitionModelLibrary-Flow_Definitions-Furniture">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="176" y="545"/>
+              <mxPoint x="247.2" y="545"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="reference-RoomModel-RoomDefinitionModelLibrary-Port_Definitions-EntryWay_to_Storageroom-RoomModel-RoomDefinitionModelLibrary-Flow_Definitions-Furniture-furniture-endlabel" value="furniture" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="reference-RoomModel-RoomDefinitionModelLibrary-Port_Definitions-EntryWay_to_Storageroom-RoomModel-RoomDefinitionModelLibrary-Flow_Definitions-Furniture-furniture">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="26.5" y="-13.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="reference-RoomModel-RoomDefinitionModelLibrary-Port_Definitions-EntryWay_to_Storageroom-RoomModel-RoomDefinitionModelLibrary-Flow_Definitions-Air-air" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=diamondThin;startFill=0;startSize=14;endArrow=none;exitX=0.3333;exitY=1;exitDx=0;exitDy=0;entryX=0.3333;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="RoomModel-RoomDefinitionModelLibrary-Port_Definitions-EntryWay_to_Storageroom" target="RoomModel-RoomDefinitionModelLibrary-Flow_Definitions-Air">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="reference-RoomModel-RoomDefinitionModelLibrary-Port_Definitions-EntryWay_to_Storageroom-RoomModel-RoomDefinitionModelLibrary-Flow_Definitions-Air-air-endlabel" value="air" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="reference-RoomModel-RoomDefinitionModelLibrary-Port_Definitions-EntryWay_to_Storageroom-RoomModel-RoomDefinitionModelLibrary-Flow_Definitions-Air-air">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="12.5" y="-13.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-RoomModel-Room_Configuration-roomContext-RoomModel-RoomDefinitionModelLibrary-Part_Definitions-Classroom-c" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;exitX=0.4979;exitY=1;exitDx=0;exitDy=0;entryX=0.5011;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="RoomModel-Room_Configuration-roomContext" target="RoomModel-RoomDefinitionModelLibrary-Part_Definitions-Classroom">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-RoomModel-Room_Configuration-roomContext-RoomModel-RoomDefinitionModelLibrary-Part_Definitions-Classroom-c-endlabel" value="c" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="composition-RoomModel-Room_Configuration-roomContext-RoomModel-RoomDefinitionModelLibrary-Part_Definitions-Classroom-c">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="9" y="-13.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-RoomModel-Room_Configuration-roomContext-RoomModel-RoomDefinitionModelLibrary-Part_Definitions-Storageroom-s" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="RoomModel-Room_Configuration-roomContext" target="RoomModel-RoomDefinitionModelLibrary-Part_Definitions-Storageroom">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="941" y="226"/>
+              <mxPoint x="1162" y="226"/>
+              <mxPoint x="1161.5" y="256"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-RoomModel-Room_Configuration-roomContext-RoomModel-RoomDefinitionModelLibrary-Part_Definitions-Storageroom-s-endlabel" value="s" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="composition-RoomModel-Room_Configuration-roomContext-RoomModel-RoomDefinitionModelLibrary-Part_Definitions-Storageroom-s">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="9" y="-13.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-RoomModel-Room_Configuration-roomContext-RoomModel-RoomDefinitionModelLibrary-Part_Definitions-Hallway-h" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="RoomModel-Room_Configuration-roomContext" target="RoomModel-RoomDefinitionModelLibrary-Part_Definitions-Hallway">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="881" y="226"/>
+              <mxPoint x="624" y="226"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-RoomModel-Room_Configuration-roomContext-RoomModel-RoomDefinitionModelLibrary-Part_Definitions-Hallway-h-endlabel" value="h" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="composition-RoomModel-Room_Configuration-roomContext-RoomModel-RoomDefinitionModelLibrary-Part_Definitions-Hallway-h">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="9.5" y="-13.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

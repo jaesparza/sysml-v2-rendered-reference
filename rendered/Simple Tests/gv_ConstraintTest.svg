@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1136" height="719" viewBox="0 0 1136 719" font-family="Helvetica, Arial, sans-serif" font-size="12">
+<rect x="0" y="0" width="1136" height="719" fill="#ffffff"/>
+<g id="frame" class="frame"><rect x="1" y="1" width="1134" height="717" fill="none" stroke="#000000" stroke-width="1"/>
+<path d="M1 27 H174 L184 17 V1" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="9" y="19" font-weight="bold" font-size="12">gv [package] ConstraintTest</text></g>
+<g id="content" class="content" transform="translate(17,43)">
+<g id="ConstraintTest-MassAnalysis" class="node def">
+<rect x="12" y="541" width="219" height="106" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="121.5" y="561" text-anchor="middle" font-size="11">«constraint def»</text>
+<text x="121.5" y="577" text-anchor="middle" font-weight="bold">MassAnalysis</text>
+<line x1="12" y1="588" x2="231" y2="588" stroke="#000000" stroke-width="1"/>
+<text x="121.5" y="604" text-anchor="middle" font-size="11" font-style="italic">attributes</text>
+<text x="20" y="620">totalMass : MassValue</text>
+<text x="20" y="636">componentMasses : MassValue [0..*]</text>
+</g>
+<g id="ConstraintTest-Component" class="node def">
+<rect x="12" y="276" width="328" height="90" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="176" y="296" text-anchor="middle" font-size="11">«part def»</text>
+<text x="176" y="312" text-anchor="middle" font-weight="bold">Component</text>
+<line x1="12" y1="323" x2="340" y2="323" stroke="#000000" stroke-width="1"/>
+<text x="176" y="339" text-anchor="middle" font-size="11" font-style="italic">attributes</text>
+<text x="20" y="355">mass : MassValue</text>
+</g>
+<g id="ConstraintTest-vehicle" class="node usage">
+<rect x="406" y="71" width="136" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="474" y="91" text-anchor="middle" font-size="11">«part»</text>
+<text x="474" y="107" text-anchor="middle" font-weight="bold">vehicle : Component</text>
+</g>
+<g id="ConstraintTest-vehicle1a" class="node usage">
+<rect x="170" y="458" width="120" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="230" y="478" text-anchor="middle" font-size="11">«part»</text>
+<text x="230" y="494" text-anchor="middle" font-weight="bold">vehicle1a</text>
+</g>
+<g id="ConstraintTest-vehicle1b" class="node usage">
+<rect x="330" y="458" width="120" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="390" y="478" text-anchor="middle" font-size="11">«part»</text>
+<text x="390" y="494" text-anchor="middle" font-weight="bold">vehicle1b</text>
+</g>
+<g id="ConstraintTest-MassAnalysis2" class="node def">
+<rect x="255" y="541" width="231" height="106" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="370.5" y="561" text-anchor="middle" font-size="11">«constraint def»</text>
+<text x="370.5" y="577" text-anchor="middle" font-weight="bold">MassAnalysis2</text>
+<line x1="255" y1="588" x2="486" y2="588" stroke="#000000" stroke-width="1"/>
+<text x="370.5" y="604" text-anchor="middle" font-size="11" font-style="italic">items</text>
+<text x="263" y="620">in totalMass : MassValue</text>
+<text x="263" y="636">in componentMasses : MassValue [0..*]</text>
+</g>
+<g id="ConstraintTest-vehicle2a" class="node usage">
+<rect x="490" y="458" width="120" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="550" y="478" text-anchor="middle" font-size="11">«part»</text>
+<text x="550" y="494" text-anchor="middle" font-weight="bold">vehicle2a</text>
+</g>
+<g id="ConstraintTest-vehicle2b" class="node usage">
+<rect x="650" y="458" width="120" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="710" y="478" text-anchor="middle" font-size="11">«part»</text>
+<text x="710" y="494" text-anchor="middle" font-weight="bold">vehicle2b</text>
+</g>
+<g id="ConstraintTest-MassAnalysis3" class="node def">
+<rect x="858" y="12" width="231" height="106" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="973.5" y="32" text-anchor="middle" font-size="11">«constraint def»</text>
+<text x="973.5" y="48" text-anchor="middle" font-weight="bold">MassAnalysis3</text>
+<line x1="858" y1="59" x2="1089" y2="59" stroke="#000000" stroke-width="1"/>
+<text x="973.5" y="75" text-anchor="middle" font-size="11" font-style="italic">items</text>
+<text x="866" y="91">in totalMass : MassValue</text>
+<text x="866" y="107">in componentMasses : MassValue [0..*]</text>
+</g>
+<g id="ConstraintTest-massAnalysis3" class="node usage">
+<rect x="858" y="260" width="231" height="106" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="973.5" y="280" text-anchor="middle" font-size="11">«constraint»</text>
+<text x="973.5" y="296" text-anchor="middle" font-weight="bold">massAnalysis3 : MassAnalysis3</text>
+<line x1="858" y1="307" x2="1089" y2="307" stroke="#000000" stroke-width="1"/>
+<text x="973.5" y="323" text-anchor="middle" font-size="11" font-style="italic">items</text>
+<text x="866" y="339">in totalMass : MassValue</text>
+<text x="866" y="355">in componentMasses : MassValue [0..*]</text>
+</g>
+<g id="ConstraintTest-vehicle3" class="node usage">
+<rect x="810" y="458" width="120" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="870" y="478" text-anchor="middle" font-size="11">«part»</text>
+<text x="870" y="494" text-anchor="middle" font-weight="bold">vehicle3</text>
+</g>
+<g id="ConstraintTest-vehicle4" class="node usage">
+<rect x="970" y="458" width="120" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="1030" y="478" text-anchor="middle" font-size="11">«part»</text>
+<text x="1030" y="494" text-anchor="middle" font-weight="bold">vehicle4</text>
+</g>
+<g id="ConstraintTest-massLimitation" class="node usage">
+<rect x="510" y="541" width="120" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="570" y="561" text-anchor="middle" font-size="11">«constraint»</text>
+<text x="570" y="577" text-anchor="middle" font-weight="bold">massLimitation</text>
+</g>
+<g id="typing-ConstraintTest-vehicle-ConstraintTest-Component" class="edge typing">
+<polyline points="425,118 425,148 51.85,148 51.85,276" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="6,4"/>
+<polygon points="51.85,276 45.85,264 57.85,264" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+<g id="composition-ConstraintTest-vehicle-ConstraintTest-Component-engine" class="edge composition">
+<polyline points="436,118 436,164 105.5,164 105.5,276" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="436,118 441,124 436,130 431,124" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="128.5" y="267" text-anchor="middle" font-size="11">engine</text>
+</g>
+<g id="composition-ConstraintTest-vehicle-ConstraintTest-Component-frontAxleAssembly" class="edge composition">
+<polyline points="447,118 447,180 217.5,180 217.5,276" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="447,118 452,124 447,130 442,124" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="269.5" y="267" text-anchor="middle" font-size="11">frontAxleAssembly</text>
+</g>
+<g id="composition-ConstraintTest-vehicle-ConstraintTest-Component-rearAxleAssembly" class="edge composition">
+<polyline points="458,118 458,196 329.15,196 329.15,276" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="458,118 463,124 458,130 453,124" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="278.65" y="250" text-anchor="middle" font-size="11">rearAxleAssembly</text>
+</g>
+<g id="subsetting-ConstraintTest-vehicle1a-ConstraintTest-vehicle" class="edge subsetting">
+<polyline points="230,458 230,396 469,396 469,118" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="469,118 475,130 463,130" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="415" y="249.5" width="50" height="15" fill="#ffffff" stroke="none"/>
+<text x="440" y="261.5" text-anchor="middle" font-size="11">{subsets}</text>
+</g>
+<g id="subsetting-ConstraintTest-vehicle1b-ConstraintTest-vehicle" class="edge subsetting">
+<polyline points="390,458 390,412 479,412 479,118" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="479,118 485,130 473,130" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="484" y="296.5" width="50" height="15" fill="#ffffff" stroke="none"/>
+<text x="509" y="308.5" text-anchor="middle" font-size="11">{subsets}</text>
+</g>
+<g id="subsetting-ConstraintTest-vehicle2a-ConstraintTest-vehicle" class="edge subsetting">
+<polyline points="550,458 550,196 490,196 490,118" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="490,118 496,130 484,130" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="555" y="296.5" width="50" height="15" fill="#ffffff" stroke="none"/>
+<text x="580" y="308.5" text-anchor="middle" font-size="11">{subsets}</text>
+</g>
+<g id="subsetting-ConstraintTest-vehicle2b-ConstraintTest-vehicle" class="edge subsetting">
+<polyline points="710,458 710,428 621,428 621,180 501,180 501,118" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="501,118 507,130 495,130" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="626" y="296.5" width="50" height="15" fill="#ffffff" stroke="none"/>
+<text x="651" y="308.5" text-anchor="middle" font-size="11">{subsets}</text>
+</g>
+<g id="typing-ConstraintTest-massAnalysis3-ConstraintTest-MassAnalysis3" class="edge typing">
+<polyline points="974,260 974,118" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="6,4"/>
+<polygon points="974,118 980,130 968,130" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+<g id="subsetting-ConstraintTest-vehicle3-ConstraintTest-vehicle" class="edge subsetting">
+<polyline points="870,458 870,412 692,412 692,164 512,164 512,118" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="512,118 518,130 506,130" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="697" y="296.5" width="50" height="15" fill="#ffffff" stroke="none"/>
+<text x="722" y="308.5" text-anchor="middle" font-size="11">{subsets}</text>
+</g>
+<g id="subsetting-ConstraintTest-vehicle4-ConstraintTest-vehicle" class="edge subsetting">
+<polyline points="1030,458 1030,396 763,396 763,148 523,148 523,118" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="523,118 529,130 517,130" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="768" y="296.5" width="50" height="15" fill="#ffffff" stroke="none"/>
+<text x="793" y="308.5" text-anchor="middle" font-size="11">{subsets}</text>
+</g>
+</g></svg>

@@ -1,0 +1,7 @@
+$ sysml-render <all 96 example files> --gv "Flashlight Example" --iv "Flashlight Example::context" --out "rendered/Flashlight Example" --format drawio,svg,png --check --quiet
+
+gv_Flashlight_Example: 6 top-level nodes, 0 edges, layout ok, repeatable → gv_Flashlight_Example.svg, gv_Flashlight_Example.png, gv_Flashlight_Example.drawio
+iv_Flashlight_Example_context: 1 top-level nodes, 1 edges, layout ok, repeatable → iv_Flashlight_Example_context.svg, iv_Flashlight_Example_context.png, iv_Flashlight_Example_context.drawio
+note: --check covers layout geometry and repeatability only; it does not confirm that every model element or relationship is drawn. Compare the diagrams with the model.
+
+exit 0

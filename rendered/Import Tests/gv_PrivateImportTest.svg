@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="402" height="488" viewBox="0 0 402 488" font-family="Helvetica, Arial, sans-serif" font-size="12">
+<rect x="0" y="0" width="402" height="488" fill="#ffffff"/>
+<g id="frame" class="frame"><rect x="1" y="1" width="400" height="486" fill="none" stroke="#000000" stroke-width="1"/>
+<path d="M1 27 H192 L202 17 V1" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="9" y="19" font-weight="bold" font-size="12">gv [package] PrivateImportTest</text></g>
+<g id="content" class="content" transform="translate(17,43)">
+<g id="PrivateImportTest-P1" class="node package">
+<rect x="12" y="12" width="40" height="10" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<rect x="12" y="22" width="152" height="118" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<text x="88" y="42" text-anchor="middle" font-size="11">«package»</text>
+<text x="88" y="58" text-anchor="middle" font-weight="bold">P1</text>
+</g>
+<g id="PrivateImportTest-P1-A" class="node def">
+<rect x="28" y="77" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="88" y="97" text-anchor="middle" font-size="11">«part def»</text>
+<text x="88" y="113" text-anchor="middle" font-weight="bold">A</text>
+</g>
+<g id="PrivateImportTest-P2" class="node package">
+<rect x="12" y="288" width="40" height="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<rect x="12" y="298" width="120" height="47" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="72" y="318" text-anchor="middle" font-size="11">«package»</text>
+<text x="72" y="334" text-anchor="middle" font-weight="bold">P2</text>
+</g>
+<g id="PrivateImportTest-x" class="node usage">
+<rect x="28" y="205" width="120" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="88" y="225" text-anchor="middle" font-size="11">«part»</text>
+<text x="88" y="241" text-anchor="middle" font-weight="bold">x : P1::A</text>
+</g>
+<g id="PrivateImportTest-P3" class="node package">
+<rect x="204" y="12" width="40" height="10" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<rect x="204" y="22" width="152" height="118" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<text x="280" y="42" text-anchor="middle" font-size="11">«package»</text>
+<text x="280" y="58" text-anchor="middle" font-weight="bold">P3</text>
+</g>
+<g id="PrivateImportTest-P3-B" class="node def">
+<rect x="220" y="77" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="280" y="97" text-anchor="middle" font-size="11">«part def»</text>
+<text x="280" y="113" text-anchor="middle" font-weight="bold">B</text>
+</g>
+<g id="PrivateImportTest-z" class="node usage">
+<rect x="220" y="205" width="120" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="280" y="225" text-anchor="middle" font-size="11">«part»</text>
+<text x="280" y="241" text-anchor="middle" font-weight="bold">z : B</text>
+</g>
+<g id="PrivateImportTest-P4" class="node package">
+<rect x="156" y="288" width="40" height="10" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<rect x="156" y="298" width="152" height="118" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<text x="232" y="318" text-anchor="middle" font-size="11">«package»</text>
+<text x="232" y="334" text-anchor="middle" font-weight="bold">P4</text>
+</g>
+<g id="PrivateImportTest-P4-z1" class="node usage">
+<rect x="172" y="353" width="120" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="232" y="373" text-anchor="middle" font-size="11">«part»</text>
+<text x="232" y="389" text-anchor="middle" font-weight="bold">z1 : A</text>
+</g>
+<g id="typing-PrivateImportTest-x-PrivateImportTest-P1-A" class="edge typing">
+<polyline points="88,205 88,124" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="6,4"/>
+<polygon points="88,124 94,136 82,136" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+<g id="typing-PrivateImportTest-z-PrivateImportTest-P3-B" class="edge typing">
+<polyline points="280,205 280,124" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="6,4"/>
+<polygon points="280,124 286,136 274,136" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+</g></svg>

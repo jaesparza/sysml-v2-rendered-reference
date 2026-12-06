@@ -1,0 +1,6 @@
+$ sysml-render <all 96 example files> --gv "HSUVDynamics" --out "rendered/v1 Spec Examples/D.4.7.8 Dynamics" --format drawio,svg,png --check --quiet
+
+gv_HSUVDynamics: 11 top-level nodes, 0 edges, layout ok, repeatable → gv_HSUVDynamics.svg, gv_HSUVDynamics.png, gv_HSUVDynamics.drawio
+note: --check covers layout geometry and repeatability only; it does not confirm that every model element or relationship is drawn. Compare the diagrams with the model.
+
+exit 0

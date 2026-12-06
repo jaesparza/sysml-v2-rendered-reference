@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="518" height="502" viewBox="0 0 518 502" font-family="Helvetica, Arial, sans-serif" font-size="12">
+<rect x="0" y="0" width="518" height="502" fill="#ffffff"/>
+<g id="frame" class="frame"><rect x="1" y="1" width="516" height="500" fill="none" stroke="#000000" stroke-width="1"/>
+<path d="M1 27 H341 L351 17 V1" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="9" y="19" font-weight="bold" font-size="12">iv [part] Vehicle Analysis Demo::VehicleModel::vehicle_c1</text></g>
+<g id="content" class="content" transform="translate(17,43)">
+<g id="vehicle_c1" class="node usage">
+<rect x="12" y="12" width="460" height="418" rx="10" ry="10" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<text x="242" y="32" text-anchor="middle" font-size="11">«part»</text>
+<text x="242" y="48" text-anchor="middle" font-weight="bold">vehicle_c1 : Vehicle</text>
+<line x1="12" y1="59" x2="472" y2="59" stroke="#000000" stroke-width="1"/>
+<text x="242" y="75" text-anchor="middle" font-size="11" font-style="italic">ports</text>
+<text x="20" y="91">:&gt;&gt; fuelInPort</text>
+<line x1="12" y1="102" x2="472" y2="102" stroke="#000000" stroke-width="1"/>
+<text x="242" y="118" text-anchor="middle" font-size="11" font-style="italic">attributes</text>
+<text x="20" y="134">^mass : MassValue</text>
+<text x="20" y="150">^cargoMass : MassValue</text>
+<text x="20" y="166">^wheelDiameter : LengthValue</text>
+<text x="20" y="182">^driveTrainEfficiency : Real</text>
+<text x="20" y="198">^fuelEconomy_city : DistancePerVolumeValue</text>
+<text x="20" y="214">^fuelEconomy_highway : DistancePerVolumeValue</text>
+</g>
+<g id="vehicle_c1-fuelTank" class="node usage">
+<rect x="28" y="233" width="254" height="181" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="155" y="253" text-anchor="middle" font-size="11">«part»</text>
+<text x="155" y="269" text-anchor="middle" font-weight="bold">fuelTank : FuelTank</text>
+<line x1="28" y1="280" x2="282" y2="280" stroke="#000000" stroke-width="1"/>
+<text x="155" y="296" text-anchor="middle" font-size="11" font-style="italic">ports</text>
+<text x="36" y="312">:&gt;&gt; fuelInPort</text>
+<text x="36" y="328">^fuelOutPort : FuelPort</text>
+<line x1="28" y1="339" x2="282" y2="339" stroke="#000000" stroke-width="1"/>
+<text x="155" y="355" text-anchor="middle" font-size="11" font-style="italic">attributes</text>
+<text x="36" y="371">^volumeMax : VolumeValue</text>
+<text x="36" y="387">^fuelVolume : VolumeValue</text>
+<text x="36" y="403">^fuelLevel : Real = fuelVolume / volumeMax</text>
+</g>
+<g id="vehicle_c1-wheel" class="node usage">
+<rect x="306" y="233" width="150" height="90" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="381" y="253" text-anchor="middle" font-size="11">«part»</text>
+<text x="381" y="269" text-anchor="middle" font-weight="bold">wheel : Wheel [4]</text>
+<line x1="306" y1="280" x2="456" y2="280" stroke="#000000" stroke-width="1"/>
+<text x="381" y="296" text-anchor="middle" font-size="11" font-style="italic">attributes</text>
+<text x="314" y="312">^diameter : LengthValue</text>
+</g>
+</g></svg>

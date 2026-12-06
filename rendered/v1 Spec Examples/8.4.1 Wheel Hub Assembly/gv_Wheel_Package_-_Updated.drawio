@@ -1,0 +1,108 @@
+<mxfile host="sysml-v2-render" agent="sysml-v2-render" version="24.7.17" compressed="false">
+  <diagram id="Wheel Package - Updated" name="Wheel Package - Updated">
+    <mxGraphModel dx="0" dy="0" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="550" pageHeight="840" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="frame" value="&lt;b&gt;gv [package] Wheel Package - Updated&lt;/b&gt;" style="shape=umlFrame;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=4;width=249;height=26;fillColor=none;strokeColor=#000000;fontSize=12;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="0" y="0" width="523" height="815" as="geometry"/>
+        </mxCell>
+        <mxCell id="Wheel_Package_-_Updated-WheelHubAssembly" value="«part def»&lt;br&gt;&lt;b&gt;WheelHubAssembly&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="180" y="54" width="135" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="Wheel_Package_-_Updated-WheelAssembly" value="«part def»&lt;br&gt;&lt;b&gt;WheelAssembly&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="287" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="Wheel_Package_-_Updated-Tire" value="«part def»&lt;br&gt;&lt;b&gt;Tire&lt;/b&gt;" style="rounded=0;arcSize=22;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="370" width="120" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="Wheel_Package_-_Updated-Tire--actions-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="Wheel_Package_-_Updated-Tire" connectable="0">
+          <mxGeometry x="0" y="47" width="120" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="Wheel_Package_-_Updated-Tire--actions" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;actions&lt;/div&gt;&lt;div&gt;mountTire&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="Wheel_Package_-_Updated-Tire" connectable="0">
+          <mxGeometry x="0" y="49" width="120" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="Wheel_Package_-_Updated-TireBead" value="«part def»&lt;br&gt;&lt;b&gt;TireBead&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="172" y="370" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="Wheel_Package_-_Updated-PressureSeat" value="«connection def»&lt;br&gt;&lt;b&gt;PressureSeat&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="316" y="370" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="Wheel_Package_-_Updated-Wheel" value="«part def»&lt;br&gt;&lt;b&gt;Wheel&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="484" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="Wheel_Package_-_Updated-BandMount" value="«connection def»&lt;br&gt;&lt;b&gt;BandMount&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="172" y="484" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="Wheel_Package_-_Updated-WirelessTirePressureMonitor" value="«part def»&lt;br&gt;&lt;b&gt;WirelessTirePressureMonitor&lt;/b&gt;" style="rounded=0;arcSize=22;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="555" width="184" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="Wheel_Package_-_Updated-WirelessTirePressureMonitor--actions-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="Wheel_Package_-_Updated-WirelessTirePressureMonitor" connectable="0">
+          <mxGeometry x="0" y="47" width="184" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="Wheel_Package_-_Updated-WirelessTirePressureMonitor--actions" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;actions&lt;/div&gt;&lt;div&gt;transmitPressure&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="Wheel_Package_-_Updated-WirelessTirePressureMonitor" connectable="0">
+          <mxGeometry x="0" y="49" width="184" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="Wheel_Package_-_Updated-TireMountingRim" value="«part def»&lt;br&gt;&lt;b&gt;TireMountingRim&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="236" y="555" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="Wheel_Package_-_Updated-InflationValve" value="«part def»&lt;br&gt;&lt;b&gt;InflationValve&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="669" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="Wheel_Package_-_Updated-BalanceWeight" value="«part def»&lt;br&gt;&lt;b&gt;BalanceWeight&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="172" y="669" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="Wheel_Package_-_Updated-LugBoltMountingHole" value="«part def»&lt;br&gt;&lt;b&gt;LugBoltMountingHole&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="316" y="669" width="142" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="Wheel_Package_-_Updated-LugBoltJoint" value="«part def»&lt;br&gt;&lt;b&gt;LugBoltJoint&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="188" y="287" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="Wheel_Package_-_Updated-Hub" value="«part def»&lt;br&gt;&lt;b&gt;Hub&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="375" y="287" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="Wheel_Package_-_Updated-LugBoltThreadableHole" value="«part def»&lt;br&gt;&lt;b&gt;LugBoltThreadableHole&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="740" width="154" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="Wheel_Package_-_Updated-wheelHubAssembly" value="«part»&lt;br&gt;&lt;b&gt;wheelHubAssembly : WheelHubAssembly&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="119" y="161" width="257" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="typing-Wheel_Package_-_Updated-wheelHubAssembly-Wheel_Package_-_Updated-WheelHubAssembly" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;dashed=1;exitX=0.5019;exitY=0;exitDx=0;exitDy=0;entryX=0.5037;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="Wheel_Package_-_Updated-wheelHubAssembly" target="Wheel_Package_-_Updated-WheelHubAssembly">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-Wheel_Package_-_Updated-wheelHubAssembly-Wheel_Package_-_Updated-WheelAssembly-wheel__1_" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;exitX=0.072;exitY=1;exitDx=0;exitDy=0;entryX=0.9125;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="Wheel_Package_-_Updated-wheelHubAssembly" target="Wheel_Package_-_Updated-WheelAssembly">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-Wheel_Package_-_Updated-wheelHubAssembly-Wheel_Package_-_Updated-WheelAssembly-wheel__1_-endlabel" value="wheel [1]" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="composition-Wheel_Package_-_Updated-wheelHubAssembly-Wheel_Package_-_Updated-WheelAssembly-wheel__1_">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="28.5" y="-13.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-Wheel_Package_-_Updated-wheelHubAssembly-Wheel_Package_-_Updated-LugBoltJoint-lugBoltJoints__5_" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;exitX=0.5019;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="Wheel_Package_-_Updated-wheelHubAssembly" target="Wheel_Package_-_Updated-LugBoltJoint">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-Wheel_Package_-_Updated-wheelHubAssembly-Wheel_Package_-_Updated-LugBoltJoint-lugBoltJoints__5_-endlabel" value="lugBoltJoints [5]" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="composition-Wheel_Package_-_Updated-wheelHubAssembly-Wheel_Package_-_Updated-LugBoltJoint-lugBoltJoints__5_">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="45" y="-13.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-Wheel_Package_-_Updated-wheelHubAssembly-Wheel_Package_-_Updated-Hub-hub__1_" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;exitX=0.7354;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="Wheel_Package_-_Updated-wheelHubAssembly" target="Wheel_Package_-_Updated-Hub">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="308" y="238"/>
+              <mxPoint x="435" y="238"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-Wheel_Package_-_Updated-wheelHubAssembly-Wheel_Package_-_Updated-Hub-hub__1_-endlabel" value="hub [1]" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="composition-Wheel_Package_-_Updated-wheelHubAssembly-Wheel_Package_-_Updated-Hub-hub__1_">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="23" y="-13.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

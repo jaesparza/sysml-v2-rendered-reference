@@ -1,0 +1,275 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3763.5" height="1303" viewBox="0 0 3763.5 1303" font-family="Helvetica, Arial, sans-serif" font-size="12">
+<rect x="0" y="0" width="3763.5" height="1303" fill="#ffffff"/>
+<g id="frame" class="frame"><rect x="1" y="1" width="3761.5" height="1301" fill="none" stroke="#000000" stroke-width="1"/>
+<path d="M1 27 H569 L579 17 V1" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="9" y="19" font-weight="bold" font-size="12">iv [part] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b</text></g>
+<g id="content" class="content" transform="translate(17,43)">
+<g id="vehicle_b" class="node usage">
+<rect x="12" y="12" width="3526.5" height="1219" rx="10" ry="10" fill="#fafafa" stroke="#000000" stroke-width="1"/>
+<text x="1775.25" y="32" text-anchor="middle" font-size="11">«part»</text>
+<text x="1775.25" y="48" text-anchor="middle" font-weight="bold">vehicle_b : Vehicle</text>
+<line x1="12" y1="59" x2="3538.5" y2="59" stroke="#000000" stroke-width="1"/>
+<text x="1775.25" y="75" text-anchor="middle" font-size="11" font-style="italic">ports</text>
+<text x="20" y="91">setSpeedPort : ~SetSpeedPort</text>
+<text x="20" y="107">:&gt;&gt; vehicleToRoadPort</text>
+<text x="20" y="123">^statusPort : StatusPort</text>
+<line x1="12" y1="134" x2="3538.5" y2="134" stroke="#000000" stroke-width="1"/>
+<text x="1775.25" y="150" text-anchor="middle" font-size="11" font-style="italic">attributes</text>
+<text x="20" y="166">:&gt;&gt; mass = dryMass + cargoMass + fuelTank.fuel.fuelMass</text>
+<text x="20" y="182">:&gt;&gt; dryMass = sum (partMasses)</text>
+<text x="20" y="198">:&gt;&gt; cargoMass = 0 [kg]</text>
+<text x="20" y="214">partMasses = (fuelTank.mass, frontAxleAssembly.mass, rearAxleAssembly.mass, engine.mass, transmission.mass, driveshaft.mass)</text>
+<text x="20" y="230">avgFuelEconomy :&gt; distancePerVolume</text>
+<text x="20" y="246">^position :&gt; ISQ::length</text>
+<text x="20" y="262">^velocity :&gt; ISQ::speed</text>
+<text x="20" y="278">^acceleration :&gt; ISQ::acceleration</text>
+<text x="20" y="294">^electricalPower :&gt; ISQ::power</text>
+<text x="20" y="310">^Tmax :&gt; ISQ::temperature</text>
+<text x="20" y="326">^maintenanceTime : Time::DateTime</text>
+<text x="20" y="342">^brakePedalDepressed : Boolean</text>
+</g>
+<g id="vehicle_b-anon_item1" class="node usage">
+<rect x="154.5" y="361" width="120" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="214.5" y="381" text-anchor="middle" font-size="11">«item»</text>
+<text x="214.5" y="397" text-anchor="middle" font-weight="bold">: Box [1]</text>
+</g>
+<g id="vehicle_b-fuelTank" class="node usage">
+<rect x="49" y="1007" width="162" height="208" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="130" y="1027" text-anchor="middle" font-size="11">«part»</text>
+<text x="130" y="1043" text-anchor="middle" font-weight="bold">fuelTank : FuelTank</text>
+<line x1="49" y1="1054" x2="211" y2="1054" stroke="#000000" stroke-width="1"/>
+<text x="130" y="1070" text-anchor="middle" font-size="11" font-style="italic">items</text>
+<text x="57" y="1086">:&gt;&gt; fuel</text>
+<line x1="49" y1="1097" x2="211" y2="1097" stroke="#000000" stroke-width="1"/>
+<text x="130" y="1113" text-anchor="middle" font-size="11" font-style="italic">ports</text>
+<text x="57" y="1129">^fuelInPort : ~FuelPort</text>
+<line x1="49" y1="1140" x2="211" y2="1140" stroke="#000000" stroke-width="1"/>
+<text x="130" y="1156" text-anchor="middle" font-size="11" font-style="italic">attributes</text>
+<text x="57" y="1172">:&gt;&gt; mass = 75 [kg]</text>
+<text x="57" y="1188">:&gt;&gt; fuelMassMax = 60 [kg]</text>
+<text x="57" y="1204">^fuelKind : FuelKind</text>
+</g>
+<g id="vehicle_b-frontAxleAssembly" class="node usage">
+<rect x="106.5" y="428" width="216" height="192" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="214.5" y="448" text-anchor="middle" font-size="11">«part»</text>
+<text x="214.5" y="464" text-anchor="middle" font-weight="bold">frontAxleAssembly : AxleAssembly</text>
+<line x1="106.5" y1="475" x2="322.5" y2="475" stroke="#000000" stroke-width="1"/>
+<text x="214.5" y="491" text-anchor="middle" font-size="11" font-style="italic">parts</text>
+<text x="114.5" y="507">frontAxle : FrontAxle</text>
+<text x="114.5" y="523">frontWheels : Wheel [2]</text>
+<line x1="106.5" y1="534" x2="322.5" y2="534" stroke="#000000" stroke-width="1"/>
+<text x="214.5" y="550" text-anchor="middle" font-size="11" font-style="italic">ports</text>
+<text x="114.5" y="566">shaftPort_d : ShaftPort_d</text>
+<line x1="106.5" y1="577" x2="322.5" y2="577" stroke="#000000" stroke-width="1"/>
+<text x="214.5" y="593" text-anchor="middle" font-size="11" font-style="italic">attributes</text>
+<text x="114.5" y="609">mass :&gt; ISQ::mass = 800 [kg]</text>
+</g>
+<g id="vehicle_b-rearAxleAssembly" class="node usage">
+<rect x="3303.5" y="695.75" width="213" height="197" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="3410" y="715.75" text-anchor="middle" font-size="11">«part»</text>
+<text x="3410" y="731.75" text-anchor="middle" font-weight="bold">rearAxleAssembly : AxleAssembly</text>
+<line x1="3303.5" y1="742.75" x2="3516.5" y2="742.75" stroke="#000000" stroke-width="1"/>
+<text x="3410" y="758.75" text-anchor="middle" font-size="11" font-style="italic">parts</text>
+<text x="3311.5" y="774.75">rearWheel1 : Wheel</text>
+<text x="3311.5" y="790.75">rearWheel2 : Wheel</text>
+<text x="3311.5" y="806.75">differential : Differential</text>
+<text x="3311.5" y="822.75">rearAxle</text>
+<line x1="3303.5" y1="833.75" x2="3516.5" y2="833.75" stroke="#000000" stroke-width="1"/>
+<text x="3410" y="849.75" text-anchor="middle" font-size="11" font-style="italic">attributes</text>
+<text x="3311.5" y="865.75">mass :&gt; ISQ::mass = 875 [kg]</text>
+<text x="3311.5" y="881.75">driveTrainEfficiency : Real = 0.6</text>
+</g>
+<g id="vehicle_b-starterMotor" class="node usage">
+<rect x="826" y="725.5" width="170" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="911" y="745.5" text-anchor="middle" font-size="11">«part»</text>
+<text x="911" y="761.5" text-anchor="middle" font-weight="bold">starterMotor : StarterMotor</text>
+</g>
+<g id="vehicle_b-engine" class="node usage">
+<rect x="1444.5" y="642.5" width="195" height="213" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="1542" y="662.5" text-anchor="middle" font-size="11">«part»</text>
+<text x="1542" y="678.5" text-anchor="middle" font-weight="bold">engine : Engine</text>
+<line x1="1444.5" y1="689.5" x2="1639.5" y2="689.5" stroke="#000000" stroke-width="1"/>
+<text x="1542" y="705.5" text-anchor="middle" font-size="11" font-style="italic">parts</text>
+<text x="1452.5" y="721.5">cylinders : Cylinder [4..6]</text>
+<text x="1452.5" y="737.5">alternator</text>
+<line x1="1444.5" y1="748.5" x2="1639.5" y2="748.5" stroke="#000000" stroke-width="1"/>
+<text x="1542" y="764.5" text-anchor="middle" font-size="11" font-style="italic">attributes</text>
+<text x="1452.5" y="780.5">^mass :&gt; ISQ::mass</text>
+<text x="1452.5" y="796.5">^peakHorsePower :&gt; ISQ::power</text>
+<text x="1452.5" y="812.5">^fuelEfficiency : Real</text>
+<text x="1452.5" y="828.5">^cost : Real</text>
+<text x="1452.5" y="844.5">^displacement :&gt; ISQ::volume</text>
+</g>
+<g id="vehicle_b-transmission" class="node usage">
+<rect x="2374.5" y="741.25" width="179" height="106" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="2464" y="761.25" text-anchor="middle" font-size="11">«part»</text>
+<text x="2464" y="777.25" text-anchor="middle" font-weight="bold">transmission : Transmission</text>
+<line x1="2374.5" y1="788.25" x2="2553.5" y2="788.25" stroke="#000000" stroke-width="1"/>
+<text x="2464" y="804.25" text-anchor="middle" font-size="11" font-style="italic">attributes</text>
+<text x="2382.5" y="820.25">mass :&gt; ISQ::mass = 100 [kg]</text>
+<text x="2382.5" y="836.25">^gearRatio : Real</text>
+</g>
+<g id="vehicle_b-driveshaft" class="node usage">
+<rect x="2839.5" y="749.25" width="179" height="90" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="2929" y="769.25" text-anchor="middle" font-size="11">«part»</text>
+<text x="2929" y="785.25" text-anchor="middle" font-weight="bold">driveshaft : Driveshaft</text>
+<line x1="2839.5" y1="796.25" x2="3018.5" y2="796.25" stroke="#000000" stroke-width="1"/>
+<text x="2929" y="812.25" text-anchor="middle" font-size="11" font-style="italic">attributes</text>
+<text x="2847.5" y="828.25">mass :&gt; ISQ::mass = 100 [kg]</text>
+</g>
+<g id="vehicle_b-vehicleSoftware" class="node usage">
+<rect x="783" y="615.5" width="213" height="90" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="889.5" y="635.5" text-anchor="middle" font-size="11">«part»</text>
+<text x="889.5" y="651.5" text-anchor="middle" font-weight="bold">vehicleSoftware : VehicleSoftware</text>
+<line x1="783" y1="662.5" x2="996" y2="662.5" stroke="#000000" stroke-width="1"/>
+<text x="889.5" y="678.5" text-anchor="middle" font-size="11" font-style="italic">parts</text>
+<text x="791" y="694.5">vehicleController : VehicleController</text>
+</g>
+<g id="vehicle_b-speedSensor" class="node usage">
+<rect x="28" y="640" width="183" height="47" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="119.5" y="660" text-anchor="middle" font-size="11">«part»</text>
+<text x="119.5" y="676" text-anchor="middle" font-weight="bold">speedSensor : SpeedSensor</text>
+</g>
+<g id="vehicle_b-bodyAssy" class="node usage">
+<rect x="143" y="707" width="143" height="122" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="214.5" y="727" text-anchor="middle" font-size="11">«part»</text>
+<text x="214.5" y="743" text-anchor="middle" font-weight="bold">bodyAssy : BodyAssy</text>
+<line x1="143" y1="754" x2="286" y2="754" stroke="#000000" stroke-width="1"/>
+<text x="214.5" y="770" text-anchor="middle" font-size="11" font-style="italic">parts</text>
+<text x="151" y="786">body : Body</text>
+<text x="151" y="802">bumper</text>
+<text x="151" y="818">keylessEntry</text>
+</g>
+<g id="vehicle_b-interior" class="node usage">
+<rect x="154.5" y="849" width="120" height="138" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="214.5" y="869" text-anchor="middle" font-size="11">«part»</text>
+<text x="214.5" y="885" text-anchor="middle" font-weight="bold">interior</text>
+<line x1="154.5" y1="896" x2="274.5" y2="896" stroke="#000000" stroke-width="1"/>
+<text x="214.5" y="912" text-anchor="middle" font-size="11" font-style="italic">parts</text>
+<text x="162.5" y="928">alarm</text>
+<text x="162.5" y="944">seatBelt [2]</text>
+<text x="162.5" y="960">frontSeat [2]</text>
+<text x="162.5" y="976">driverAirBag</text>
+</g>
+<g id="vehicle_b-anon_binding1" class="edge binding">
+<polyline points="1645.5,684.75 3544.5,684.75" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="2595" y="681.75" text-anchor="middle" font-size="11">=</text>
+</g>
+<g id="vehicle_b-engineToTransmissionInterface" class="edge interface">
+<polyline points="1645.5,749 1825.5,749 1825.5,794.25 2368.5,794.25" fill="none" stroke="#000000" stroke-width="1"/>
+<rect x="1835.5" y="797.25" width="380" height="15" fill="#ffffff" stroke="none"/>
+<text x="2025.5" y="809.25" text-anchor="middle" font-size="11">«interface» engineToTransmissionInterface : EngineToTransmissionInterface</text>
+</g>
+<g id="vehicle_b-fuelInterface" class="edge interface">
+<polyline points="217,1111 1265.5,1111 1265.5,813.25 1438.5,813.25" fill="none" stroke="#000000" stroke-width="1"/>
+<rect x="740.25" y="1114" width="196" height="15" fill="#ffffff" stroke="none"/>
+<text x="838.25" y="1126" text-anchor="middle" font-size="11">«interface» fuelInterface : FuelInterface</text>
+</g>
+<g id="vehicle_b-anon_binding2" class="edge binding">
+<polyline points="1645.5,813.25 1825.5,813.25 1825.5,902.75 3544.5,902.75" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="2550.25" y="899.75" text-anchor="middle" font-size="11">=</text>
+</g>
+<g id="vehicle_b-anon_connection1" class="edge connection">
+<polyline points="1002,749 1438.5,749" fill="none" stroke="#000000" stroke-width="1"/>
+</g>
+<g id="vehicle_b-anon_connection2" class="edge connection">
+<polyline points="1002,663.5 1265.5,663.5 1265.5,684.75 1438.5,684.75" fill="none" stroke="#000000" stroke-width="1"/>
+</g>
+<g id="vehicle_b-anon_connection3" class="edge connection">
+<polyline points="217,663.5 777,663.5" fill="none" stroke="#000000" stroke-width="1"/>
+</g>
+<g id="vehicle_b-anon_binding4" class="edge binding">
+<polyline points="889.5,609.5 889.5,583.5 1255.5,583.5 1255.5,663.5 1002,663.5" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="1226.25" y="580.5" text-anchor="middle" font-size="11">=</text>
+</g>
+<g id="vehicle_b-anon_connection4" class="edge connection">
+<polyline points="2559.5,794.25 2833.5,794.25" fill="none" stroke="#000000" stroke-width="1"/>
+</g>
+<g id="vehicle_b-anon_connection5" class="edge connection">
+<polyline points="3024.5,794.25 3297.5,794.25" fill="none" stroke="#000000" stroke-width="1"/>
+</g>
+<g id="vehicle_b-fuelCmdPort" class="port">
+<rect x="3532.5" y="678.75" width="12" height="12" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="3538.5" y="688.25" text-anchor="middle" font-size="10">←</text>
+<text x="3548.5" y="673.75" text-anchor="start" font-size="11">fuelCmdPort : FuelCmdPort</text>
+</g>
+<g id="vehicle_b-ignitionCmdPort" class="port">
+<rect x="3532.5" y="896.75" width="12" height="12" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="3538.5" y="906.25" text-anchor="middle" font-size="10">←</text>
+<text x="3548.5" y="922.75" text-anchor="start" font-size="11">ignitionCmdPort : IgnitionCmdPort</text>
+</g>
+<g id="vehicle_b-fuelTank-fuelOutPort" class="port">
+<rect x="205" y="1105" width="12" height="12" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="211" y="1114.5" text-anchor="middle" font-size="10">→</text>
+<text x="218" y="1130" text-anchor="start" font-size="11">fuelOutPort : FuelPort</text>
+</g>
+<g id="vehicle_b-rearAxleAssembly-shaftPort_d" class="port">
+<rect x="3297.5" y="788.25" width="12" height="12" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="3296.5" y="813.25" text-anchor="end" font-size="11">shaftPort_d : ShaftPort_d</text>
+</g>
+<g id="vehicle_b-starterMotor-gearPort" class="port">
+<rect x="990" y="743" width="12" height="12" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="1003" y="768" text-anchor="start" font-size="11">gearPort : GearPort</text>
+</g>
+<g id="vehicle_b-engine-fuelCmdPort" class="port">
+<rect x="1633.5" y="678.75" width="12" height="12" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="1639.5" y="688.25" text-anchor="middle" font-size="10">←</text>
+<text x="1646.5" y="703.75" text-anchor="start" font-size="11">fuelCmdPort : FuelCmdPort</text>
+</g>
+<g id="vehicle_b-engine-drivePwrPort" class="port">
+<rect x="1633.5" y="743" width="12" height="12" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="1639.5" y="752.5" text-anchor="middle" font-size="10">→</text>
+<text x="1646.5" y="768" text-anchor="start" font-size="11">drivePwrPort : DrivePwrPort</text>
+</g>
+<g id="vehicle_b-engine-fuelInPort" class="port">
+<rect x="1438.5" y="807.25" width="12" height="12" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="1444.5" y="816.75" text-anchor="middle" font-size="10">→</text>
+<text x="1437.5" y="832.25" text-anchor="end" font-size="11">fuelInPort : ~FuelPort</text>
+</g>
+<g id="vehicle_b-engine-ignitionCmdPort" class="port">
+<rect x="1633.5" y="807.25" width="12" height="12" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="1639.5" y="816.75" text-anchor="middle" font-size="10">←</text>
+<text x="1646.5" y="832.25" text-anchor="start" font-size="11">ignitionCmdPort : IgnitionCmdPort</text>
+</g>
+<g id="vehicle_b-engine-flyWheelPort" class="port">
+<rect x="1438.5" y="743" width="12" height="12" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="1437.5" y="768" text-anchor="end" font-size="11">flyWheelPort</text>
+</g>
+<g id="vehicle_b-engine-engineControlPort" class="port">
+<rect x="1438.5" y="678.75" width="12" height="12" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="1437.5" y="703.75" text-anchor="end" font-size="11">engineControlPort : ~ControlPort</text>
+</g>
+<g id="vehicle_b-transmission-clutchPort" class="port">
+<rect x="2368.5" y="788.25" width="12" height="12" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="2374.5" y="797.75" text-anchor="middle" font-size="10">→</text>
+<text x="2367.5" y="813.25" text-anchor="end" font-size="11">clutchPort : ~DrivePwrPort</text>
+</g>
+<g id="vehicle_b-transmission-shaftPort_a" class="port">
+<rect x="2547.5" y="788.25" width="12" height="12" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="2560.5" y="813.25" text-anchor="start" font-size="11">shaftPort_a : ShaftPort_a</text>
+</g>
+<g id="vehicle_b-driveshaft-shaftPort_b" class="port">
+<rect x="2833.5" y="788.25" width="12" height="12" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="2832.5" y="813.25" text-anchor="end" font-size="11">shaftPort_b : ShaftPort_b</text>
+</g>
+<g id="vehicle_b-driveshaft-shaftPort_c" class="port">
+<rect x="3012.5" y="788.25" width="12" height="12" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="3025.5" y="813.25" text-anchor="start" font-size="11">shaftPort_c : ShaftPort_c</text>
+</g>
+<g id="vehicle_b-vehicleSoftware-vehicleController.controlPort" class="port">
+<rect x="990" y="657.5" width="12" height="12" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="1003" y="682.5" text-anchor="start" font-size="11">vehicleController.controlPort : ControlPort</text>
+</g>
+<g id="vehicle_b-vehicleSoftware-vehicleController.cruiseController.speedSensorPort" class="port">
+<rect x="777" y="657.5" width="12" height="12" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="776" y="682.5" text-anchor="end" font-size="11">vehicleController.cruiseController.speedSensorPort : ~SpeedSensorPort</text>
+</g>
+<g id="vehicle_b-vehicleSoftware-vehicleController.cruiseController.cruiseControlPort" class="port">
+<rect x="883.5" y="609.5" width="12" height="12" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="1071" y="605.5" text-anchor="middle" font-size="11">vehicleController.cruiseController.cruiseControlPort : CruiseControlPort</text>
+</g>
+<g id="vehicle_b-speedSensor-speedSensorPort" class="port">
+<rect x="205" y="657.5" width="12" height="12" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="218" y="682.5" text-anchor="start" font-size="11">speedSensorPort : SpeedSensorPort</text>
+</g>
+</g></svg>

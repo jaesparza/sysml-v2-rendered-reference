@@ -1,0 +1,137 @@
+<mxfile host="sysml-v2-render" agent="sysml-v2-render" version="24.7.17" compressed="false">
+  <diagram id="Turbojet Stage Analysis" name="Turbojet Stage Analysis">
+    <mxGraphModel dx="0" dy="0" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1090" pageHeight="1220" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="frame" value="&lt;b&gt;gv [package] Turbojet Stage Analysis&lt;/b&gt;" style="shape=umlFrame;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=4;width=234;height=26;fillColor=none;strokeColor=#000000;fontSize=12;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="0" y="0" width="1064.5" height="1199" as="geometry"/>
+        </mxCell>
+        <mxCell id="Turbojet_Stage_Analysis-Thermodynamic_Functions" value="«package»&lt;br&gt;&lt;b&gt;Thermodynamic Functions&lt;/b&gt;" style="shape=folder;tabWidth=40;tabHeight=10;tabPosition=left;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=14;fillColor=#fafafa;strokeColor=#000000;fontSize=12;container=1;collapsible=0;recursiveResize=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="54" width="676" height="527" as="geometry"/>
+        </mxCell>
+        <mxCell id="Turbojet_Stage_Analysis-Thermodynamic_Functions-Ideal_Gas_Law" value="«calc def»&lt;br&gt;&lt;b&gt;Ideal Gas Law&lt;/b&gt;" style="rounded=0;arcSize=17;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="Turbojet_Stage_Analysis-Thermodynamic_Functions">
+          <mxGeometry x="16" y="65" width="120" height="122" as="geometry"/>
+        </mxCell>
+        <mxCell id="Turbojet_Stage_Analysis-Thermodynamic_Functions-Ideal_Gas_Law--items-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="Turbojet_Stage_Analysis-Thermodynamic_Functions-Ideal_Gas_Law" connectable="0">
+          <mxGeometry x="0" y="47" width="120" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="Turbojet_Stage_Analysis-Thermodynamic_Functions-Ideal_Gas_Law--items" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;items&lt;/div&gt;&lt;div&gt;in rho&lt;/div&gt;&lt;div&gt;in R_bar&lt;/div&gt;&lt;div&gt;in T&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="Turbojet_Stage_Analysis-Thermodynamic_Functions-Ideal_Gas_Law" connectable="0">
+          <mxGeometry x="0" y="49" width="120" height="73" as="geometry"/>
+        </mxCell>
+        <mxCell id="Turbojet_Stage_Analysis-Thermodynamic_Functions-Reversible_Adiabatic_Compression_Density" value="«calc def»&lt;br&gt;&lt;b&gt;Reversible Adiabatic Compression Density&lt;/b&gt;" style="rounded=0;arcSize=14;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="Turbojet_Stage_Analysis-Thermodynamic_Functions">
+          <mxGeometry x="160" y="65" width="261" height="138" as="geometry"/>
+        </mxCell>
+        <mxCell id="Turbojet_Stage_Analysis-Thermodynamic_Functions-Reversible_Adiabatic_Compression_Density--items-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="Turbojet_Stage_Analysis-Thermodynamic_Functions-Reversible_Adiabatic_Compression_Density" connectable="0">
+          <mxGeometry x="0" y="47" width="261" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="Turbojet_Stage_Analysis-Thermodynamic_Functions-Reversible_Adiabatic_Compression_Density--items" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;items&lt;/div&gt;&lt;div&gt;in rho_1&lt;/div&gt;&lt;div&gt;in p_1&lt;/div&gt;&lt;div&gt;in p_2&lt;/div&gt;&lt;div&gt;in gamma&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="Turbojet_Stage_Analysis-Thermodynamic_Functions-Reversible_Adiabatic_Compression_Density" connectable="0">
+          <mxGeometry x="0" y="49" width="261" height="89" as="geometry"/>
+        </mxCell>
+        <mxCell id="Turbojet_Stage_Analysis-Thermodynamic_Functions-Reversible_Adiabatic_Compression_Temperature" value="«calc def»&lt;br&gt;&lt;b&gt;Reversible Adiabatic Compression Temperature&lt;/b&gt;" style="rounded=0;arcSize=14;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="Turbojet_Stage_Analysis-Thermodynamic_Functions">
+          <mxGeometry x="16" y="227" width="291" height="138" as="geometry"/>
+        </mxCell>
+        <mxCell id="Turbojet_Stage_Analysis-Thermodynamic_Functions-Reversible_Adiabatic_Compression_Temperature--items-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="Turbojet_Stage_Analysis-Thermodynamic_Functions-Reversible_Adiabatic_Compression_Temperature" connectable="0">
+          <mxGeometry x="0" y="47" width="291" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="Turbojet_Stage_Analysis-Thermodynamic_Functions-Reversible_Adiabatic_Compression_Temperature--items" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;items&lt;/div&gt;&lt;div&gt;in T_1&lt;/div&gt;&lt;div&gt;in p_1&lt;/div&gt;&lt;div&gt;in p_2&lt;/div&gt;&lt;div&gt;in gamma&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="Turbojet_Stage_Analysis-Thermodynamic_Functions-Reversible_Adiabatic_Compression_Temperature" connectable="0">
+          <mxGeometry x="0" y="49" width="291" height="89" as="geometry"/>
+        </mxCell>
+        <mxCell id="Turbojet_Stage_Analysis-Thermodynamic_Functions-Total_Pressure" value="«calc def»&lt;br&gt;&lt;b&gt;Total Pressure&lt;/b&gt;" style="rounded=0;arcSize=17;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="Turbojet_Stage_Analysis-Thermodynamic_Functions">
+          <mxGeometry x="331" y="227" width="120" height="122" as="geometry"/>
+        </mxCell>
+        <mxCell id="Turbojet_Stage_Analysis-Thermodynamic_Functions-Total_Pressure--items-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="Turbojet_Stage_Analysis-Thermodynamic_Functions-Total_Pressure" connectable="0">
+          <mxGeometry x="0" y="47" width="120" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="Turbojet_Stage_Analysis-Thermodynamic_Functions-Total_Pressure--items" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;items&lt;/div&gt;&lt;div&gt;in P_static&lt;/div&gt;&lt;div&gt;in rho&lt;/div&gt;&lt;div&gt;in V&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="Turbojet_Stage_Analysis-Thermodynamic_Functions-Total_Pressure" connectable="0">
+          <mxGeometry x="0" y="49" width="120" height="73" as="geometry"/>
+        </mxCell>
+        <mxCell id="Turbojet_Stage_Analysis-Thermodynamic_Functions-Total_Temperature" value="«calc def»&lt;br&gt;&lt;b&gt;Total Temperature&lt;/b&gt;" style="rounded=0;arcSize=16;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="Turbojet_Stage_Analysis-Thermodynamic_Functions">
+          <mxGeometry x="475" y="227" width="185" height="122" as="geometry"/>
+        </mxCell>
+        <mxCell id="Turbojet_Stage_Analysis-Thermodynamic_Functions-Total_Temperature--items-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="Turbojet_Stage_Analysis-Thermodynamic_Functions-Total_Temperature" connectable="0">
+          <mxGeometry x="0" y="47" width="185" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="Turbojet_Stage_Analysis-Thermodynamic_Functions-Total_Temperature--items" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;items&lt;/div&gt;&lt;div&gt;in T_static : TemperatureValue&lt;/div&gt;&lt;div&gt;in Cp : DimensionOneValue&lt;/div&gt;&lt;div&gt;in V : VolumeValue&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="Turbojet_Stage_Analysis-Thermodynamic_Functions-Total_Temperature" connectable="0">
+          <mxGeometry x="0" y="49" width="185" height="73" as="geometry"/>
+        </mxCell>
+        <mxCell id="Turbojet_Stage_Analysis-Thermodynamic_Functions-Total_Enthalpy" value="«calc def»&lt;br&gt;&lt;b&gt;Total Enthalpy&lt;/b&gt;" style="rounded=0;arcSize=17;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="Turbojet_Stage_Analysis-Thermodynamic_Functions">
+          <mxGeometry x="16" y="389" width="120" height="122" as="geometry"/>
+        </mxCell>
+        <mxCell id="Turbojet_Stage_Analysis-Thermodynamic_Functions-Total_Enthalpy--items-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="Turbojet_Stage_Analysis-Thermodynamic_Functions-Total_Enthalpy" connectable="0">
+          <mxGeometry x="0" y="47" width="120" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="Turbojet_Stage_Analysis-Thermodynamic_Functions-Total_Enthalpy--items" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;items&lt;/div&gt;&lt;div&gt;in h_total&lt;/div&gt;&lt;div&gt;in h_static&lt;/div&gt;&lt;div&gt;in V&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="Turbojet_Stage_Analysis-Thermodynamic_Functions-Total_Enthalpy" connectable="0">
+          <mxGeometry x="0" y="49" width="120" height="73" as="geometry"/>
+        </mxCell>
+        <mxCell id="Turbojet_Stage_Analysis-Thermodynamics_Structure" value="«package»&lt;br&gt;&lt;b&gt;Thermodynamics Structure&lt;/b&gt;" style="shape=folder;tabWidth=40;tabHeight=10;tabPosition=left;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=14;fillColor=#fafafa;strokeColor=#000000;fontSize=12;container=1;collapsible=0;recursiveResize=0;" vertex="1" parent="1">
+          <mxGeometry x="655" y="646" width="381.5" height="525" as="geometry"/>
+        </mxCell>
+        <mxCell id="Turbojet_Stage_Analysis-Thermodynamics_Structure-Ideal_Gas_Parcel" value="«part def»&lt;br&gt;&lt;b&gt;Ideal Gas Parcel&lt;/b&gt;" style="rounded=0;arcSize=14;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="Turbojet_Stage_Analysis-Thermodynamics_Structure">
+          <mxGeometry x="16" y="65" width="139" height="170" as="geometry"/>
+        </mxCell>
+        <mxCell id="Turbojet_Stage_Analysis-Thermodynamics_Structure-Ideal_Gas_Parcel--attributes-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="Turbojet_Stage_Analysis-Thermodynamics_Structure-Ideal_Gas_Parcel" connectable="0">
+          <mxGeometry x="0" y="47" width="139" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="Turbojet_Stage_Analysis-Thermodynamics_Structure-Ideal_Gas_Parcel--attributes" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;attributes&lt;/div&gt;&lt;div&gt;Molar Mass&lt;/div&gt;&lt;div&gt;Density&lt;/div&gt;&lt;div&gt;Pressure&lt;/div&gt;&lt;div&gt;Temperature&lt;/div&gt;&lt;div&gt;Enthalpy&lt;/div&gt;&lt;div&gt;Specific Gas Constant&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="Turbojet_Stage_Analysis-Thermodynamics_Structure-Ideal_Gas_Parcel" connectable="0">
+          <mxGeometry x="0" y="49" width="139" height="121" as="geometry"/>
+        </mxCell>
+        <mxCell id="Turbojet_Stage_Analysis-Thermodynamics_Structure-Moving_Ideal_Gas_Parcel" value="«part def»&lt;br&gt;&lt;b&gt;Moving Ideal Gas Parcel&lt;/b&gt;" style="rounded=0;arcSize=13;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="Turbojet_Stage_Analysis-Thermodynamics_Structure">
+          <mxGeometry x="32.5" y="272" width="159" height="170" as="geometry"/>
+        </mxCell>
+        <mxCell id="Turbojet_Stage_Analysis-Thermodynamics_Structure-Moving_Ideal_Gas_Parcel--attributes-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="Turbojet_Stage_Analysis-Thermodynamics_Structure-Moving_Ideal_Gas_Parcel" connectable="0">
+          <mxGeometry x="0" y="47" width="159" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="Turbojet_Stage_Analysis-Thermodynamics_Structure-Moving_Ideal_Gas_Parcel--attributes" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;attributes&lt;/div&gt;&lt;div&gt;Stagnation Pressure&lt;/div&gt;&lt;div&gt;Stagnation Temperature&lt;/div&gt;&lt;div&gt;Stagnation Enthalpy&lt;/div&gt;&lt;div&gt;:&amp;gt;&amp;gt; Static Pressure&lt;/div&gt;&lt;div&gt;:&amp;gt;&amp;gt; Static Temperature&lt;/div&gt;&lt;div&gt;:&amp;gt;&amp;gt; Static Enthalpy&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="Turbojet_Stage_Analysis-Thermodynamics_Structure-Moving_Ideal_Gas_Parcel" connectable="0">
+          <mxGeometry x="0" y="49" width="159" height="121" as="geometry"/>
+        </mxCell>
+        <mxCell id="Turbojet_Stage_Analysis-Thermodynamics_Structure-Thermodynamic_Process" value="«action def»&lt;br&gt;&lt;b&gt;Thermodynamic Process&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="Turbojet_Stage_Analysis-Thermodynamics_Structure">
+          <mxGeometry x="192" y="188" width="161" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="Turbojet_Stage_Analysis-Thermodynamics_Structure-Adiabatic_Process" value="«action def»&lt;br&gt;&lt;b&gt;Adiabatic Process&lt;/b&gt;" style="rounded=0;arcSize=19;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="Turbojet_Stage_Analysis-Thermodynamics_Structure">
+          <mxGeometry x="211.5" y="295.5" width="122" height="106" as="geometry"/>
+        </mxCell>
+        <mxCell id="Turbojet_Stage_Analysis-Thermodynamics_Structure-Adiabatic_Process--actions-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="Turbojet_Stage_Analysis-Thermodynamics_Structure-Adiabatic_Process" connectable="0">
+          <mxGeometry x="0" y="47" width="122" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="Turbojet_Stage_Analysis-Thermodynamics_Structure-Adiabatic_Process--actions" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;actions&lt;/div&gt;&lt;div&gt;:&amp;gt;&amp;gt; Stage 1&lt;/div&gt;&lt;div&gt;:&amp;gt;&amp;gt; Stage 2&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="Turbojet_Stage_Analysis-Thermodynamics_Structure-Adiabatic_Process" connectable="0">
+          <mxGeometry x="0" y="49" width="122" height="57" as="geometry"/>
+        </mxCell>
+        <mxCell id="Turbojet_Stage_Analysis-Thermodynamics_Structure-Reversible_Adiabatic_Process" value="«action def»&lt;br&gt;&lt;b&gt;Reversible Adiabatic Process&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="Turbojet_Stage_Analysis-Thermodynamics_Structure">
+          <mxGeometry x="179.5" y="462" width="186" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="Turbojet_Stage_Analysis-Low-Pressure_Compressor_Analysis" value="«package»&lt;br&gt;&lt;b&gt;Low-Pressure Compressor Analysis&lt;/b&gt;" style="shape=folder;tabWidth=40;tabHeight=10;tabPosition=left;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=14;fillColor=#fafafa;strokeColor=#000000;fontSize=12;container=1;collapsible=0;recursiveResize=0;" vertex="1" parent="1">
+          <mxGeometry x="744" y="353" width="152" height="223" as="geometry"/>
+        </mxCell>
+        <mxCell id="Turbojet_Stage_Analysis-Low-Pressure_Compressor_Analysis-Analysis_Context" value="«part»&lt;br&gt;&lt;b&gt;Analysis Context&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="Turbojet_Stage_Analysis-Low-Pressure_Compressor_Analysis">
+          <mxGeometry x="16" y="65" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="specialization-Turbojet_Stage_Analysis-Thermodynamics_Structure-Moving_Ideal_Gas_Parcel-Turbojet_Stage_Analysis-Thermodynamics_Structure-Ideal_Gas_Parcel" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;exitX=0.3333;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="Turbojet_Stage_Analysis-Thermodynamics_Structure-Moving_Ideal_Gas_Parcel" target="Turbojet_Stage_Analysis-Thermodynamics_Structure-Ideal_Gas_Parcel">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="specialization-Turbojet_Stage_Analysis-Thermodynamics_Structure-Adiabatic_Process-Turbojet_Stage_Analysis-Thermodynamics_Structure-Thermodynamic_Process" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="Turbojet_Stage_Analysis-Thermodynamics_Structure-Adiabatic_Process" target="Turbojet_Stage_Analysis-Thermodynamics_Structure-Thermodynamic_Process">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="specialization-Turbojet_Stage_Analysis-Thermodynamics_Structure-Reversible_Adiabatic_Process-Turbojet_Stage_Analysis-Thermodynamics_Structure-Adiabatic_Process" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="Turbojet_Stage_Analysis-Thermodynamics_Structure-Reversible_Adiabatic_Process" target="Turbojet_Stage_Analysis-Thermodynamics_Structure-Adiabatic_Process">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-Turbojet_Stage_Analysis-Low-Pressure_Compressor_Analysis-Analysis_Context-Turbojet_Stage_Analysis-Thermodynamics_Structure-Moving_Ideal_Gas_Parcel-Inlet_Gas" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.7421;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="Turbojet_Stage_Analysis-Low-Pressure_Compressor_Analysis-Analysis_Context" target="Turbojet_Stage_Analysis-Thermodynamics_Structure-Moving_Ideal_Gas_Parcel">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="820" y="891"/>
+              <mxPoint x="805.5" y="891"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-Turbojet_Stage_Analysis-Low-Pressure_Compressor_Analysis-Analysis_Context-Turbojet_Stage_Analysis-Thermodynamics_Structure-Moving_Ideal_Gas_Parcel-Inlet_Gas-endlabel" value="Inlet Gas" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="composition-Turbojet_Stage_Analysis-Low-Pressure_Compressor_Analysis-Analysis_Context-Turbojet_Stage_Analysis-Thermodynamics_Structure-Moving_Ideal_Gas_Parcel-Inlet_Gas">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="28.5" y="-13.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

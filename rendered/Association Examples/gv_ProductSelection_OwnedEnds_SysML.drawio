@@ -1,0 +1,106 @@
+<mxfile host="sysml-v2-render" agent="sysml-v2-render" version="24.7.17" compressed="false">
+  <diagram id="ProductSelection_OwnedEnds_SysML" name="ProductSelection_OwnedEnds_SysML">
+    <mxGraphModel dx="0" dy="0" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="930" pageHeight="300" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="frame" value="&lt;b&gt;gv [package] ProductSelection_OwnedEnds_SysML&lt;/b&gt;" style="shape=umlFrame;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=4;width=319;height=26;fillColor=none;strokeColor=#000000;fontSize=12;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="0" y="0" width="904" height="271" as="geometry"/>
+        </mxCell>
+        <mxCell id="ProductSelection_OwnedEnds_SysML-SelectionInfo" value="«item def»&lt;br&gt;&lt;b&gt;SelectionInfo&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="220" y="196" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="ProductSelection_OwnedEnds_SysML-ShoppingCart" value="«item def»&lt;br&gt;&lt;b&gt;ShoppingCart&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="579" y="196" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="ProductSelection_OwnedEnds_SysML-Product" value="«item def»&lt;br&gt;&lt;b&gt;Product&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="739" y="196" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="ProductSelection_OwnedEnds_SysML-ProductSelection" value="«connection def»&lt;br&gt;&lt;b&gt;ProductSelection&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="76" y="54" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="ProductSelection_OwnedEnds_SysML-ProductSelection1" value="«connection def»&lt;br&gt;&lt;b&gt;ProductSelection1&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="236" y="54" width="124" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="ProductSelection_OwnedEnds_SysML-SingleProductSelection" value="«connection def»&lt;br&gt;&lt;b&gt;SingleProductSelection&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="196" width="152" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="ProductSelection_OwnedEnds_SysML-SingleProductSelection1" value="«connection def»&lt;br&gt;&lt;b&gt;SingleProductSelection1&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="380" y="196" width="159" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="ProductSelection_OwnedEnds_SysML-OnlineCustomer" value="«item def»&lt;br&gt;&lt;b&gt;OnlineCustomer&lt;/b&gt;" style="rounded=0;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="579" y="54" width="120" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="composition-ProductSelection_OwnedEnds_SysML-ProductSelection-ProductSelection_OwnedEnds_SysML-SelectionInfo-info" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;exitX=0.6417;exitY=1;exitDx=0;exitDy=0;entryX=0.1833;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="ProductSelection_OwnedEnds_SysML-ProductSelection" target="ProductSelection_OwnedEnds_SysML-SelectionInfo">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="153" y="131"/>
+              <mxPoint x="242" y="131"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-ProductSelection_OwnedEnds_SysML-ProductSelection-ProductSelection_OwnedEnds_SysML-SelectionInfo-info-endlabel" value="info" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="composition-ProductSelection_OwnedEnds_SysML-ProductSelection-ProductSelection_OwnedEnds_SysML-SelectionInfo-info">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="15" y="-13.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-ProductSelection_OwnedEnds_SysML-ProductSelection1-ProductSelection_OwnedEnds_SysML-SelectionInfo-info" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;exitX=0.3548;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="ProductSelection_OwnedEnds_SysML-ProductSelection1" target="ProductSelection_OwnedEnds_SysML-SelectionInfo">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-ProductSelection_OwnedEnds_SysML-ProductSelection1-ProductSelection_OwnedEnds_SysML-SelectionInfo-info-endlabel" value="info" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="composition-ProductSelection_OwnedEnds_SysML-ProductSelection1-ProductSelection_OwnedEnds_SysML-SelectionInfo-info">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="15" y="-13.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="specialization-ProductSelection_OwnedEnds_SysML-SingleProductSelection-ProductSelection_OwnedEnds_SysML-ProductSelection" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;exitX=0.5493;exitY=0;exitDx=0;exitDy=0;entryX=0.2958;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="ProductSelection_OwnedEnds_SysML-SingleProductSelection" target="ProductSelection_OwnedEnds_SysML-ProductSelection">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="specialization-ProductSelection_OwnedEnds_SysML-SingleProductSelection1-ProductSelection_OwnedEnds_SysML-ProductSelection1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;exitX=0.5031;exitY=0;exitDx=0;exitDy=0;entryX=0.6452;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="ProductSelection_OwnedEnds_SysML-SingleProductSelection1" target="ProductSelection_OwnedEnds_SysML-ProductSelection1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="460" y="147"/>
+              <mxPoint x="316" y="147"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-ProductSelection_OwnedEnds_SysML-OnlineCustomer-ProductSelection_OwnedEnds_SysML-SelectionInfo-info1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;exitX=0.2833;exitY=1;exitDx=0;exitDy=0;entryX=0.8667;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="ProductSelection_OwnedEnds_SysML-OnlineCustomer" target="ProductSelection_OwnedEnds_SysML-SelectionInfo">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="613" y="131"/>
+              <mxPoint x="324" y="131"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-ProductSelection_OwnedEnds_SysML-OnlineCustomer-ProductSelection_OwnedEnds_SysML-SelectionInfo-info1-endlabel" value="info1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="composition-ProductSelection_OwnedEnds_SysML-OnlineCustomer-ProductSelection_OwnedEnds_SysML-SelectionInfo-info1">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="18" y="-13.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-ProductSelection_OwnedEnds_SysML-OnlineCustomer-ProductSelection_OwnedEnds_SysML-ShoppingCart-myCart__1_" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="ProductSelection_OwnedEnds_SysML-OnlineCustomer" target="ProductSelection_OwnedEnds_SysML-ShoppingCart">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-ProductSelection_OwnedEnds_SysML-OnlineCustomer-ProductSelection_OwnedEnds_SysML-ShoppingCart-myCart__1_-endlabel" value="myCart [1]" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="composition-ProductSelection_OwnedEnds_SysML-OnlineCustomer-ProductSelection_OwnedEnds_SysML-ShoppingCart-myCart__1_">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="31.5" y="-13.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-ProductSelection_OwnedEnds_SysML-OnlineCustomer-ProductSelection_OwnedEnds_SysML-Product-products__0..__" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;exitX=0.7167;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="ProductSelection_OwnedEnds_SysML-OnlineCustomer" target="ProductSelection_OwnedEnds_SysML-Product">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="665" y="131"/>
+              <mxPoint x="799" y="131"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="composition-ProductSelection_OwnedEnds_SysML-OnlineCustomer-ProductSelection_OwnedEnds_SysML-Product-products__0..__-endlabel" value="products [0..*]" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="composition-ProductSelection_OwnedEnds_SysML-OnlineCustomer-ProductSelection_OwnedEnds_SysML-Product-products__0..__">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="40" y="-13.5" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

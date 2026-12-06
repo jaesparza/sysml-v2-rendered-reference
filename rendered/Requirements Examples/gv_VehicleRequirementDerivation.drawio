@@ -1,0 +1,66 @@
+<mxfile host="sysml-v2-render" agent="sysml-v2-render" version="24.7.17" compressed="false">
+  <diagram id="VehicleRequirementDerivation" name="VehicleRequirementDerivation">
+    <mxGraphModel dx="0" dy="0" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="990" pageHeight="360" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="frame" value="&lt;b&gt;gv [package] VehicleRequirementDerivation&lt;/b&gt;" style="shape=umlFrame;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=4;width=272;height=26;fillColor=none;strokeColor=#000000;fontSize=12;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="0" y="0" width="969" height="338" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleRequirementDerivation-vehicle" value="«part»&lt;br&gt;&lt;b&gt;vehicle&lt;/b&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="249" y="54" width="122" height="149" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleRequirementDerivation-vehicle--parts-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="VehicleRequirementDerivation-vehicle" connectable="0">
+          <mxGeometry x="0" y="47" width="122" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleRequirementDerivation-vehicle--parts" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;parts&lt;/div&gt;&lt;div&gt;chassis&lt;/div&gt;&lt;div&gt;engine&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="VehicleRequirementDerivation-vehicle" connectable="0">
+          <mxGeometry x="0" y="49" width="122" height="57" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleRequirementDerivation-vehicle--attributes-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="VehicleRequirementDerivation-vehicle" connectable="0">
+          <mxGeometry x="0" y="106" width="122" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleRequirementDerivation-vehicle--attributes" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;attributes&lt;/div&gt;&lt;div&gt;mass :&amp;gt; ISQ::mass&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="VehicleRequirementDerivation-vehicle" connectable="0">
+          <mxGeometry x="0" y="108" width="122" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleRequirementDerivation-MassRequirement" value="«requirement def»&lt;br&gt;&lt;b&gt;MassRequirement&lt;/b&gt;" style="rounded=0;arcSize=22;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="411" y="113" width="148" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleRequirementDerivation-MassRequirement--attributes-sep" value="" style="line;strokeWidth=1;html=1;strokeColor=#000000;" vertex="1" parent="VehicleRequirementDerivation-MassRequirement" connectable="0">
+          <mxGeometry x="0" y="47" width="148" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleRequirementDerivation-MassRequirement--attributes" value="&lt;div style=&quot;text-align:left;line-height:16px&quot;&gt;&lt;div style=&quot;text-align:center;font-style:italic;font-size:11px;line-height:15px&quot;&gt;attributes&lt;/div&gt;&lt;div&gt;massLimit :&amp;gt; ISQ::mass&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=0;spacingBottom=0;strokeColor=none;fillColor=none;fontSize=12;whiteSpace=wrap;overflow=hidden;" vertex="1" parent="VehicleRequirementDerivation-MassRequirement" connectable="0">
+          <mxGeometry x="0" y="49" width="148" height="41" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleRequirementDerivation-vehicleMassRequirement" value="«requirement»&lt;br&gt;&lt;b&gt;vehicleMassRequirement : MassRequirement&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="263" width="277" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleRequirementDerivation-chassisMassRequirement" value="«requirement»&lt;br&gt;&lt;b&gt;chassisMassRequirement : MassRequirement&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="345" y="263" width="280" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="VehicleRequirementDerivation-engineMassRequirement" value="«requirement»&lt;br&gt;&lt;b&gt;engineMassRequirement : MassRequirement&lt;/b&gt;" style="rounded=1;arcSize=43;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="665" y="263" width="276" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="typing-VehicleRequirementDerivation-vehicleMassRequirement-VehicleRequirementDerivation-MassRequirement" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;dashed=1;exitX=0.5018;exitY=0;exitDx=0;exitDy=0;entryX=0.277;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="VehicleRequirementDerivation-vehicleMassRequirement" target="VehicleRequirementDerivation-MassRequirement">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="167" y="233"/>
+              <mxPoint x="452" y="233"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="typing-VehicleRequirementDerivation-chassisMassRequirement-VehicleRequirementDerivation-MassRequirement" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;dashed=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="VehicleRequirementDerivation-chassisMassRequirement" target="VehicleRequirementDerivation-MassRequirement">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="typing-VehicleRequirementDerivation-engineMassRequirement-VehicleRequirementDerivation-MassRequirement" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;labelBackgroundColor=#ffffff;fontSize=11;startArrow=none;endArrow=block;endFill=0;endSize=12;dashed=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.723;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="VehicleRequirementDerivation-engineMassRequirement" target="VehicleRequirementDerivation-MassRequirement">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="803" y="233"/>
+              <mxPoint x="518" y="233"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="874.2" height="821" viewBox="0 0 874.2 821" font-family="Helvetica, Arial, sans-serif" font-size="12">
+<rect x="0" y="0" width="874.2" height="821" fill="#ffffff"/>
+<g id="frame" class="frame"><rect x="1" y="1" width="872.2" height="819" fill="none" stroke="#000000" stroke-width="1"/>
+<path d="M1 27 H317 L327 17 V1" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="9" y="19" font-weight="bold" font-size="12">gv [package] VehicleGeometryAndCoordinateFrames</text></g>
+<g id="content" class="content" transform="translate(17,43)">
+<g id="VehicleGeometryAndCoordinateFrames-Vehicle" class="node def">
+<rect x="498" y="12" width="120" height="47" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="558" y="32" text-anchor="middle" font-size="11">«part def»</text>
+<text x="558" y="48" text-anchor="middle" font-weight="bold">Vehicle</text>
+</g>
+<g id="VehicleGeometryAndCoordinateFrames-Chassis" class="node def">
+<rect x="12" y="383" width="328" height="90" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="176" y="403" text-anchor="middle" font-size="11">«part def»</text>
+<text x="176" y="419" text-anchor="middle" font-weight="bold">Chassis</text>
+<line x1="12" y1="430" x2="340" y2="430" stroke="#000000" stroke-width="1"/>
+<text x="176" y="446" text-anchor="middle" font-size="11" font-style="italic">items</text>
+<text x="20" y="462">:&gt;&gt; shape = new Box (4800 [mm], 1840 [mm], 1350 [mm])</text>
+</g>
+<g id="VehicleGeometryAndCoordinateFrames-Wheel" class="node def">
+<rect x="380" y="383" width="440" height="197" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="600" y="403" text-anchor="middle" font-size="11">«part def»</text>
+<text x="600" y="419" text-anchor="middle" font-weight="bold">Wheel</text>
+<line x1="380" y1="430" x2="820" y2="430" stroke="#000000" stroke-width="1"/>
+<text x="600" y="446" text-anchor="middle" font-size="11" font-style="italic">items</text>
+<text x="388" y="462">:&gt;&gt; shape : Cylinder</text>
+<line x1="380" y1="473" x2="820" y2="473" stroke="#000000" stroke-width="1"/>
+<text x="600" y="489" text-anchor="middle" font-size="11" font-style="italic">attributes</text>
+<text x="388" y="505">wheelCoordinateFrame : CoordinateFrame</text>
+<text x="388" y="521">numberOfBolts : Natural = 5</text>
+<text x="388" y="537">:&gt;&gt; lugBoltPlacementRadius = 60 [mm]</text>
+<text x="388" y="553">:&gt;&gt; lugBoltDistributionAngle = 360 / numberOfBolts ['°']</text>
+<text x="388" y="569">lbda : Real = lugBoltDistributionAngle.num * (pi / 180)</text>
+</g>
+<g id="VehicleGeometryAndCoordinateFrames-LugBolt" class="node def">
+<rect x="536" y="659" width="128" height="90" rx="0" ry="0" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="600" y="679" text-anchor="middle" font-size="11">«part def»</text>
+<text x="600" y="695" text-anchor="middle" font-weight="bold">LugBolt</text>
+<line x1="536" y1="706" x2="664" y2="706" stroke="#000000" stroke-width="1"/>
+<text x="600" y="722" text-anchor="middle" font-size="11" font-style="italic">items</text>
+<text x="544" y="738">:&gt;&gt; shape : Cylinder</text>
+</g>
+<g id="VehicleGeometryAndCoordinateFrames-vehicle" class="node usage">
+<rect x="463" y="119" width="190" height="154" rx="10" ry="10" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="558" y="139" text-anchor="middle" font-size="11">«part»</text>
+<text x="558" y="155" text-anchor="middle" font-weight="bold">vehicle : Vehicle, SpatialItem</text>
+<line x1="463" y1="166" x2="653" y2="166" stroke="#000000" stroke-width="1"/>
+<text x="558" y="182" text-anchor="middle" font-size="11" font-style="italic">attributes</text>
+<text x="471" y="198">:&gt;&gt; datum</text>
+<text x="471" y="214">plusXAxis : Array</text>
+<text x="471" y="230">frontWheelXShift : Real = 1670</text>
+<text x="471" y="246">rearWheelXShift : Real = - 1820</text>
+<text x="471" y="262">wheelYShift : Real = 720</text>
+</g>
+<g id="composition-VehicleGeometryAndCoordinateFrames-Wheel-VehicleGeometryAndCoordinateFrames-LugBolt-lugBolts__1..numberOfBolts_" class="edge composition">
+<polyline points="600,580 600,659" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="600,580 605,586 600,592 595,586" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="673" y="650" text-anchor="middle" font-size="11">lugBolts [1..numberOfBolts]</text>
+</g>
+<g id="typing-VehicleGeometryAndCoordinateFrames-vehicle-VehicleGeometryAndCoordinateFrames-Vehicle" class="edge typing">
+<polyline points="558,119 558,59" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="6,4"/>
+<polygon points="558,59 564,71 552,71" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+</g>
+<g id="composition-VehicleGeometryAndCoordinateFrames-vehicle-VehicleGeometryAndCoordinateFrames-Chassis-chassis__1_" class="edge composition">
+<polyline points="500,273 500,303 176,303 176,383" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="500,273 505,279 500,285 495,279" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="208" y="374" text-anchor="middle" font-size="11">chassis [1]</text>
+</g>
+<g id="composition-VehicleGeometryAndCoordinateFrames-vehicle-VehicleGeometryAndCoordinateFrames-Wheel-leftFrontWheel__1_" class="edge composition">
+<polyline points="520,273 520,383" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="520,273 525,279 520,285 515,279" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="470.5" y="374" text-anchor="middle" font-size="11">leftFrontWheel [1]</text>
+</g>
+<g id="composition-VehicleGeometryAndCoordinateFrames-vehicle-VehicleGeometryAndCoordinateFrames-Wheel-rightFrontWheel__1_" class="edge composition">
+<polyline points="558,273 558,383" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="558,273 563,279 558,285 553,279" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="611" y="374" text-anchor="middle" font-size="11">rightFrontWheel [1]</text>
+</g>
+<g id="composition-VehicleGeometryAndCoordinateFrames-vehicle-VehicleGeometryAndCoordinateFrames-Wheel-leftRearWheel__1_" class="edge composition">
+<polyline points="596,273 596,383" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="596,273 601,279 596,285 591,279" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="644.5" y="374" text-anchor="middle" font-size="11">leftRearWheel [1]</text>
+</g>
+<g id="composition-VehicleGeometryAndCoordinateFrames-vehicle-VehicleGeometryAndCoordinateFrames-Wheel-rightRearWheel__1_" class="edge composition">
+<polyline points="643,273 643,383" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="643,273 648,279 643,285 638,279" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="695" y="357" text-anchor="middle" font-size="11">rightRearWheel [1]</text>
+</g>
+</g></svg>
